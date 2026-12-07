@@ -6,7 +6,7 @@ hide:
 
 # Slide trình chiếu theo đối tượng
 
-Mỗi bộ slide gồm phần tổng quan, sơ đồ từng quy trình (bước của cấp mình được tô đậm), một slide cho mỗi bước cấp mình làm (kèm ảnh màn hình) và câu hỏi ôn tập sau mỗi quy trình.
+Mỗi bộ slide gồm phần tổng quan dạng mô hình (4 cấp, dòng hàng – tiền – dữ liệu, quy tắc chung), rồi với mỗi quy trình: sơ đồ workflow (bước của cấp mình nổi bật), thẻ các bước của bạn kèm ảnh màn hình, và một câu hỏi nhanh có mã QR để học viên làm quiz.
 
 <div class="grid cards" markdown>
 
@@ -16,7 +16,7 @@ Mỗi bộ slide gồm phần tổng quan, sơ đồ từng quy trình (bước 
 
     Quản lý điểm bán, thu ngân, giao dịch viên, nhân viên kho tại điểm bán
 
-    <span class="meta">131 slide · 11 quy trình · 48 bước chi tiết</span>
+    <span class="meta">51 slide · 11 quy trình · 48 bước thao tác</span>
 
     <a class="md-button md-button--primary" href="../../slides/diem-ban/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-diem-ban">Bài kiểm tra cuối</a>
 
@@ -26,7 +26,7 @@ Mỗi bộ slide gồm phần tổng quan, sơ đồ từng quy trình (bước 
 
     Quản lý kinh doanh, mua hàng, kho, đối soát, kế toán, thủ quỹ, lãnh đạo Bưu điện tỉnh và Bưu điện xã
 
-    <span class="meta">161 slide · 12 quy trình · 73 bước chi tiết</span>
+    <span class="meta">62 slide · 12 quy trình · 73 bước thao tác</span>
 
     <a class="md-button md-button--primary" href="../../slides/tinh/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-tinh">Bài kiểm tra cuối</a>
 
@@ -36,7 +36,7 @@ Mỗi bộ slide gồm phần tổng quan, sơ đồ từng quy trình (bước 
 
     Lãnh đạo, các ban nghiệp vụ, kế toán, quản trị hệ thống Tổng công ty
 
-    <span class="meta">161 slide · 12 quy trình · 72 bước chi tiết</span>
+    <span class="meta">63 slide · 12 quy trình · 72 bước thao tác</span>
 
     <a class="md-button md-button--primary" href="../../slides/tct/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-tct">Bài kiểm tra cuối</a>
 

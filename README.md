@@ -100,8 +100,12 @@ Tham số thứ 4 (thư mục digest) dùng để sinh lại trang Hỏi đáp v
 
 - Mở: tab **Đào tạo › Slide trình chiếu**, hoặc trực tiếp `http://127.0.0.1:8000/slides/diem-ban/` (`tinh/`, `tct/`).
 - Phím: ←/→ chuyển slide, `F` toàn màn hình, `S` cửa sổ ghi chú giảng viên, `O` mục lục, `P` in/lưu PDF.
-- Mỗi bộ: bìa → tổng quan → mỗi quy trình (sơ đồ làn, 1 slide/bước cấp mình làm kèm ảnh, bảng "cấp khác làm gì",
-  3 câu hỏi ôn tập bấm để hiện đáp án, slide dẫn tới quiz) → bài kiểm tra cuối.
+- Mỗi bộ (~50–60 slide): bìa → bản đồ buổi học → tổng quan dạng mô hình (POS là gì, 4 cấp + việc của bạn,
+  hàng – tiền – dữ liệu, "Xác nhận thanh toán" cho điểm bán, 6 quy tắc) → mỗi quy trình: 1 slide workflow
+  (ô biểu tượng zig-zag, tô màu theo cấp, bước của mình nổi bật) + 1–4 slide thẻ "Các bước của bạn" (2–3 thẻ có ảnh)
+  + 1 câu hỏi nhanh kèm QR → bài kiểm tra cuối.
+- Bố cục và nội dung hình: `_tools/slide_design.py` (biểu tượng lấy từ bộ Material Design Icons của mkdocs-material,
+  bảng `STEP_ICON` gán biểu tượng theo từ khoá tên bước); ghi chú giảng viên (phím `S`) chứa đầy đủ mục đích, điều kiện, lưu ý, thao tác.
 - Quiz: `dao-tao/quiz/#qt-06` (quy trình 6, 10 câu), `#dt-diem-ban` / `#dt-tinh` / `#dt-tct` (bài cuối 20 câu); đạt từ 80%,
   lịch sử lưu trên trình duyệt, nút **Tải kết quả (CSV)** để nộp giảng viên (site tĩnh nên không thu điểm tập trung).
 - Câu hỏi = câu tự sinh từ dữ liệu quy trình (mục đích, kết quả, bước tiếp theo) + câu của ngân hàng hỏi đáp gán theo phân hệ.
