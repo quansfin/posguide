@@ -1,0 +1,60 @@
+---
+title: Slide trình chiếu
+hide:
+  - toc
+---
+
+# Slide trình chiếu theo đối tượng
+
+Mỗi bộ slide gồm phần tổng quan, sơ đồ từng quy trình (bước của cấp mình được tô đậm), một slide cho mỗi bước cấp mình làm (kèm ảnh màn hình) và câu hỏi ôn tập sau mỗi quy trình.
+
+<div class="grid cards" markdown>
+
+-   :material-presentation-play:{ .lg } **Điểm bán**
+
+    ---
+
+    Quản lý điểm bán, thu ngân, giao dịch viên, nhân viên kho tại điểm bán
+
+    <span class="meta">131 slide · 11 quy trình · 48 bước chi tiết</span>
+
+    <a class="md-button md-button--primary" href="../../slides/diem-ban/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-diem-ban">Bài kiểm tra cuối</a>
+
+-   :material-presentation-play:{ .lg } **Bưu điện tỉnh/xã**
+
+    ---
+
+    Quản lý kinh doanh, mua hàng, kho, đối soát, kế toán, thủ quỹ, lãnh đạo Bưu điện tỉnh và Bưu điện xã
+
+    <span class="meta">161 slide · 12 quy trình · 73 bước chi tiết</span>
+
+    <a class="md-button md-button--primary" href="../../slides/tinh/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-tinh">Bài kiểm tra cuối</a>
+
+-   :material-presentation-play:{ .lg } **Tổng công ty**
+
+    ---
+
+    Lãnh đạo, các ban nghiệp vụ, kế toán, quản trị hệ thống Tổng công ty
+
+    <span class="meta">161 slide · 12 quy trình · 72 bước chi tiết</span>
+
+    <a class="md-button md-button--primary" href="../../slides/tct/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-tct">Bài kiểm tra cuối</a>
+
+</div>
+
+## Cách trình chiếu
+
+| Phím | Tác dụng |
+|---|---|
+| ++right++ ++space++ ++page-down++ | Slide tiếp theo |
+| ++left++ ++page-up++ | Slide trước |
+| ++f++ | Toàn màn hình |
+| ++s++ | Mở cửa sổ ghi chú cho giảng viên (thao tác chi tiết, lưu ý đầy đủ, đồng hồ) |
+| ++o++ | Danh sách slide để nhảy nhanh |
+| ++p++ | In / lưu PDF (chọn khổ ngang, bỏ lề) |
+
+Trên slide câu hỏi: bấm vào một phương án để hiện đáp án đúng và giải thích. Trên điện thoại/máy tính bảng: vuốt trái/phải để chuyển slide.
+
+!!! tip "Gửi tài liệu trước buổi học"
+
+    Mở bộ slide, bấm ++p++ → **Lưu dưới dạng PDF** để có bản PDF gửi học viên.

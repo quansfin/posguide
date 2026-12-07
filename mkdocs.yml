@@ -1,0 +1,584 @@
+# TỆP SINH TỰ ĐỘNG – sửa mkdocs.base.yml rồi chạy lại _tools/build_site.py
+site_name: Hướng dẫn sử dụng hệ thống POS
+site_description: Bộ tài liệu hướng dẫn thao tác hệ thống POS cho Tổng công ty, Bưu điện tỉnh, Bưu điện xã và Điểm bán
+# Sửa 2 dòng dưới theo tài khoản/tên repo GitHub của bạn:
+site_url: !ENV [SITE_URL, 'https://quansfin.github.io/posguide/']
+repo_url: https://github.com/quansfin/posguide
+repo_name: quansfin/posguide
+edit_uri: ""
+
+theme:
+  name: material
+  language: vi
+  icon:
+    logo: material/storefront-outline
+    repo: fontawesome/brands/github
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.tooltips
+
+plugins:
+  - search:
+      lang: [vi, en]
+      separator: '[\s\-,:!=\[\]()"/]+'
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      zoomable: true
+      skip_classes: [no-zoom]
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  links:
+    not_found: warn
+    anchors: info
+
+markdown_extensions:
+  - tables
+  - sane_lists
+  - attr_list
+  - md_in_html
+  - admonition
+  - def_list
+  - footnotes
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+
+extra:
+  generator: false
+
+copyright: Tổng công ty Bưu điện Việt Nam · Tài liệu hướng dẫn sử dụng hệ thống POS
+
+nav:
+  - Trang chủ: index.md
+  - Đào tạo:
+    - "Giới thiệu": dao-tao/index.md
+    - "Tổng quan hệ thống": dao-tao/tong-quan.md
+    - "Lộ trình học": dao-tao/lo-trinh.md
+    - "Quy trình E2E":
+      - "1. Thiết lập mạng lưới, nhân sự và quầy bán": dao-tao/quy-trinh-01.md
+      - "2. Đưa sản phẩm, giá bán và khuyến mại xuống quầy": dao-tao/quy-trinh-02.md
+      - "3. Một ca bán hàng tại quầy": dao-tao/quy-trinh-03.md
+      - "4. Đổi trả hàng cho khách": dao-tao/quy-trinh-04.md
+      - "5. Bán chịu và thu hồi công nợ khách hàng": dao-tao/quy-trinh-05.md
+      - "6. Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty": dao-tao/quy-trinh-06.md
+      - "7. Đặt hàng nhà cung cấp → nhập kho → thanh toán": dao-tao/quy-trinh-07.md
+      - "8. Kho: nhập, chuyển, kiểm kho và chốt tồn": dao-tao/quy-trinh-08.md
+      - "9. Trả hàng nhà cung cấp": dao-tao/quy-trinh-09.md
+      - "10. Hàng ký gửi": dao-tao/quy-trinh-10.md
+      - "11. Giao hàng – vận chuyển": dao-tao/quy-trinh-11.md
+      - "12. Hoá đơn tổng, kế toán và đồng bộ sang CAS": dao-tao/quy-trinh-12.md
+      - "13. Chỉ tiêu và báo cáo điều hành": dao-tao/quy-trinh-13.md
+    - "Slide trình chiếu": dao-tao/slide.md
+    - "Quiz theo quy trình": dao-tao/quiz.md
+    - Hỏi đáp: hoi-dap.md
+    - Kiểm tra: kiem-tra.md
+  - Tra cứu thao tác:
+    - "Bán hàng tại điểm bán":
+      - "03b. Ca làm việc của nhân viên":
+        - 03b-ca-lam-viec-nhan-vien/index.md
+        - "Xem ca làm việc của mình trong ngày": 03b-ca-lam-viec-nhan-vien/xem-ca-trong-ngay.md
+        - "Chấm công đến và chấm công về": 03b-ca-lam-viec-nhan-vien/cham-cong.md
+        - "Mở ca bán hàng": 03b-ca-lam-viec-nhan-vien/mo-ca.md
+        - "Chốt ca và xử lý lệch quỹ tiền mặt": 03b-ca-lam-viec-nhan-vien/chot-ca.md
+        - "Xem báo cáo ca vừa chốt": 03b-ca-lam-viec-nhan-vien/xem-bao-cao-ca.md
+      - "17. Quản lý quầy thu ngân":
+        - 17-quan-ly-quay-thu-ngan/index.md
+        - "Khai báo một quầy thu ngân mới": 17-quan-ly-quay-thu-ngan/tao-quay-thu-ngan.md
+        - "Cập nhật tên quầy thu ngân": 17-quan-ly-quay-thu-ngan/cap-nhat-quay-thu-ngan.md
+        - "Ngừng hoạt động và kích hoạt lại quầy thu ngân": 17-quan-ly-quay-thu-ngan/ngung-kich-hoat-lai-quay.md
+        - "Theo dõi và cấp tiền cho quỹ của quầy": 17-quan-ly-quay-thu-ngan/theo-doi-cap-quy-cho-quay.md
+        - "Chuyển tiền giữa quỹ của hai quầy": 17-quan-ly-quay-thu-ngan/chuyen-quy-giua-hai-quay.md
+      - "18.1. Bán hàng tại quầy":
+        - 18-1-ban-hang-tai-quay/index.md
+        - "Mở màn hình bán hàng và phục vụ nhiều khách cùng lúc": 18-1-ban-hang-tai-quay/mo-man-hinh-ban-hang.md
+        - "Tìm và thêm sản phẩm vào đơn": 18-1-ban-hang-tai-quay/them-san-pham-vao-don.md
+        - "Quét mã vạch để thêm hàng vào đơn": 18-1-ban-hang-tai-quay/quet-ma-vach.md
+        - "Chọn lô và số sê-ri cho hàng bán": 18-1-ban-hang-tai-quay/chon-lo-serial.md
+        - "Điều chỉnh số lượng, giá bán và đơn vị của dòng hàng": 18-1-ban-hang-tai-quay/dieu-chinh-dong-hang.md
+        - "Lấy số cân từ cân điện tử vào đơn": 18-1-ban-hang-tai-quay/can-dien-tu.md
+        - "Dùng phím tắt để bán nhanh": 18-1-ban-hang-tai-quay/phim-tat.md
+      - "18.2. Khách hàng và ưu đãi trên đơn":
+        - 18-2-khach-hang-va-uu-dai/index.md
+        - "Chọn khách hàng cho đơn và ghi chú đơn hàng": 18-2-khach-hang-va-uu-dai/chon-khach-hang.md
+        - "Áp dụng chương trình khuyến mại cho đơn": 18-2-khach-hang-va-uu-dai/ap-dung-khuyen-mai.md
+        - "Áp mã coupon vào đơn": 18-2-khach-hang-va-uu-dai/ap-dung-coupon.md
+        - "Bật xuất hoá đơn điện tử và nhập thông tin xuất hoá đơn": 18-2-khach-hang-va-uu-dai/xuat-hoa-don-dien-tu.md
+      - "18.3. Thanh toán và biên lai":
+        - 18-3-thanh-toan-va-bien-lai/index.md
+        - "Mở màn hình thanh toán và chọn hình thức thu tiền": 18-3-thanh-toan-va-bien-lai/mo-man-hinh-thanh-toan.md
+        - "Thu tiền mặt và trả lại tiền thừa": 18-3-thanh-toan-va-bien-lai/thu-tien-mat.md
+        - "Thu bằng chuyển khoản": 18-3-thanh-toan-va-bien-lai/thu-chuyen-khoan.md
+        - "Thu bằng quét mã QR": 18-3-thanh-toan-va-bien-lai/thu-quet-qr.md
+        - "Thu bằng điểm tích luỹ của khách": 18-3-thanh-toan-va-bien-lai/thu-bang-diem.md
+        - "Thu bằng nhiều phương thức trong một đơn": 18-3-thanh-toan-va-bien-lai/thu-da-phuong-thuc.md
+        - "Thu một phần và ghi nợ phần còn lại": 18-3-thanh-toan-va-bien-lai/thu-mot-phan-ghi-no.md
+        - "Giữ đơn lại để xử lý sau bằng Đặt hàng trước": 18-3-thanh-toan-va-bien-lai/luu-don-nhap.md
+        - "Tạo đơn theo hình thức thanh toán sau": 18-3-thanh-toan-va-bien-lai/thanh-toan-sau.md
+      - "18.4. Quản lý đơn hàng":
+        - 18-4-quan-ly-don-hang/index.md
+        - "Tra cứu và lọc danh sách đơn hàng": 18-4-quan-ly-don-hang/tra-cuu-don-hang.md
+        - "Đọc thẻ thống kê và xuất danh sách ra Excel": 18-4-quan-ly-don-hang/thong-ke-xuat-excel.md
+        - "Xem chi tiết một đơn hàng": 18-4-quan-ly-don-hang/xem-chi-tiet-don.md
+        - "Ghi nhận thêm tiền khách trả cho đơn còn nợ": 18-4-quan-ly-don-hang/ghi-nhan-them-tien.md
+        - "In lại biên lai của một đơn đã bán": 18-4-quan-ly-don-hang/in-bien-lai.md
+        - "Cập nhật hoặc xoá đơn đặt hàng trước": 18-4-quan-ly-don-hang/cap-nhat-xoa-don-nhap.md
+        - "Phát hành hoá đơn điện tử cho đơn hàng": 18-4-quan-ly-don-hang/phat-hanh-hoa-don.md
+      - "18.5. Đổi trả hàng":
+        - 18-5-doi-tra-hang/index.md
+        - "Bắt đầu một đơn đổi trả từ đơn gốc": 18-5-doi-tra-hang/bat-dau-don-doi-tra.md
+        - "Chọn hàng khách trả lại và lý do trả": 18-5-doi-tra-hang/chon-hang-tra.md
+        - "Thêm hàng đổi mới và nhập phí trả hàng": 18-5-doi-tra-hang/them-hang-doi.md
+        - "Xử lý quà tặng khuyến mại khi khách trả hàng": 18-5-doi-tra-hang/xu-ly-qua-tang.md
+        - "Hoàn tiền cho khách và chốt đơn hoàn trả": 18-5-doi-tra-hang/hoan-tien-va-chot-don.md
+        - "Tra cứu danh sách đơn hàng hoàn trả": 18-5-doi-tra-hang/tra-cuu-don-hoan-tra.md
+        - "Duyệt hoặc từ chối đơn hoàn trả quá hạn": 18-5-doi-tra-hang/duyet-don-hoan-qua-han.md
+        - "Xem chi tiết một đơn hoàn trả": 18-5-doi-tra-hang/xem-chi-tiet-don-hoan-tra.md
+    - "Khách hàng, giá và khuyến mại":
+      - "19. Quản lý khách hàng":
+        - 19-quan-ly-khach-hang/index.md
+        - "Tra cứu và tìm kiếm khách hàng": 19-quan-ly-khach-hang/tra-cuu-khach-hang.md
+        - "Thêm khách hàng mới": 19-quan-ly-khach-hang/them-khach-hang.md
+        - "Cập nhật hồ sơ khách hàng": 19-quan-ly-khach-hang/cap-nhat-khach-hang.md
+        - "Xem hồ sơ và số liệu tổng hợp của khách hàng": 19-quan-ly-khach-hang/xem-ho-so-khach-hang.md
+        - "Ngừng hoạt động, kích hoạt lại và xoá khách hàng": 19-quan-ly-khach-hang/ngung-kich-hoat-xoa.md
+        - "Xem đơn hàng của khách hàng": 19-quan-ly-khach-hang/xem-don-hang.md
+        - "Xem ví điểm và lịch sử tích điểm của khách hàng": 19-quan-ly-khach-hang/xem-vi-diem.md
+        - "Xem sản phẩm khách hàng đã mua": 19-quan-ly-khach-hang/xem-san-pham-da-mua.md
+        - "Theo dõi và thu hồi công nợ khách hàng": 19-quan-ly-khach-hang/theo-doi-cong-no.md
+        - "Nhập khách hàng từ tệp Excel": 19-quan-ly-khach-hang/nhap-khach-hang-tu-excel.md
+        - "Xuất danh sách khách hàng ra tệp Excel": 19-quan-ly-khach-hang/xuat-danh-sach-ra-excel.md
+      - "20. Khách hàng thân thiết":
+        - 20-khach-hang-than-thiet/index.md
+        - "Tạo chương trình tích điểm": 20-khach-hang-than-thiet/tao-chuong-trinh-tich-diem.md
+        - "Tạo chương trình đổi điểm": 20-khach-hang-than-thiet/tao-chuong-trinh-doi-diem.md
+        - "Chọn phạm vi áp dụng của chương trình": 20-khach-hang-than-thiet/chon-pham-vi-ap-dung.md
+        - "Xem chi tiết, chỉnh sửa và tạm ngừng chương trình": 20-khach-hang-than-thiet/xem-chi-tiet-va-chinh-sua.md
+      - "11. Khuyến mại":
+        - 11-khuyen-mai/index.md
+        - "Tra cứu và theo dõi danh sách chương trình khuyến mại": 11-khuyen-mai/tra-cuu-chuong-trinh.md
+        - "Xem chi tiết chương trình và lịch sử đơn hàng đã dùng": 11-khuyen-mai/xem-chi-tiet-chuong-trinh.md
+        - "Lập chương trình khuyến mại theo đơn hàng": 11-khuyen-mai/tao-ctkm-theo-don-hang.md
+        - "Lập chương trình khuyến mại theo sản phẩm": 11-khuyen-mai/tao-ctkm-theo-san-pham.md
+        - "Cập nhật chương trình và tạo bản sao": 11-khuyen-mai/cap-nhat-va-tao-ban-sao.md
+        - "Bắt đầu sớm, dừng và tiếp tục chương trình": 11-khuyen-mai/doi-trang-thai-chuong-trinh.md
+        - "Quản lý nhóm đối tượng khách hàng áp dụng": 11-khuyen-mai/quan-ly-nhom-doi-tuong.md
+        - "Quản lý điều kiện đơn hàng": 11-khuyen-mai/quan-ly-dieu-kien.md
+        - "Tạo và phát hành đợt coupon": 11-khuyen-mai/tao-dot-coupon.md
+        - "Cập nhật đợt coupon, in và huỷ mã, xoá đợt phát hành": 11-khuyen-mai/cap-nhat-dot-coupon.md
+        - "Tạo và phát hành đợt voucher": 11-khuyen-mai/dot-voucher.md
+      - "10. Bảng giá bán sản phẩm":
+        - 10-bang-gia-ban-san-pham/index.md
+        - "Tra cứu, lọc danh sách bảng giá và xuất ra tệp Excel": 10-bang-gia-ban-san-pham/tra-cuu-bang-gia.md
+        - "Lập bảng giá mới": 10-bang-gia-ban-san-pham/lap-bang-gia-moi.md
+        - "Cập nhật bảng giá đã lập": 10-bang-gia-ban-san-pham/cap-nhat-bang-gia.md
+        - "Xem chi tiết bảng giá và lịch sử cập nhật": 10-bang-gia-ban-san-pham/xem-chi-tiet-bang-gia.md
+        - "Phê duyệt bảng giá, kích hoạt và ngừng kích hoạt": 10-bang-gia-ban-san-pham/phe-duyet-va-doi-trang-thai.md
+        - "Xoá bảng giá không còn dùng": 10-bang-gia-ban-san-pham/xoa-bang-gia.md
+    - "Sản phẩm và kho hàng":
+      - "08. Quản lý sản phẩm":
+        - 08-quan-ly-san-pham/index.md
+        - "Tra cứu và lọc danh sách sản phẩm": 08-quan-ly-san-pham/tra-cuu-san-pham.md
+        - "Thêm sản phẩm mới": 08-quan-ly-san-pham/them-san-pham.md
+        - "Xem chi tiết và cập nhật sản phẩm": 08-quan-ly-san-pham/cap-nhat-san-pham.md
+        - "Ngừng kích hoạt sản phẩm theo khu vực và kích hoạt lại": 08-quan-ly-san-pham/ngung-kich-hoat.md
+        - "Xoá sản phẩm": 08-quan-ly-san-pham/xoa-san-pham.md
+        - "Quản lý danh mục sản phẩm": 08-quan-ly-san-pham/quan-ly-danh-muc.md
+        - "Nhập sản phẩm từ tệp Excel": 08-quan-ly-san-pham/nhap-excel.md
+        - "In tem nhãn sản phẩm": 08-quan-ly-san-pham/in-tem-nhan.md
+        - "Quản lý sản phẩm gộp": 08-quan-ly-san-pham/san-pham-gop.md
+      - "09. Sản phẩm sản xuất":
+        - 09-san-pham-san-xuat/index.md
+        - "Tạo phiếu sản xuất": 09-san-pham-san-xuat/tao-phieu-san-xuat.md
+        - "Ghi mã lô, serial và phân bổ lô nguyên liệu": 09-san-pham-san-xuat/nhap-lo-serial.md
+        - "Xác nhận sản xuất": 09-san-pham-san-xuat/xac-nhan-san-xuat.md
+        - "Tra cứu và xem chi tiết phiếu sản xuất": 09-san-pham-san-xuat/tra-cuu-phieu-san-xuat.md
+      - "04.1. Cảnh báo tồn kho":
+        - 04-1-canh-bao-ton-kho/index.md
+        - "Theo dõi cảnh báo tồn kho": 04-1-canh-bao-ton-kho/theo-doi-canh-bao.md
+        - "Cài đặt định mức tồn tối thiểu và tối đa": 04-1-canh-bao-ton-kho/cau-hinh-dinh-muc.md
+        - "Nhập cấu hình định mức tồn từ tệp Excel": 04-1-canh-bao-ton-kho/nhap-cau-hinh-excel.md
+        - "Cài đặt ngưỡng cảnh báo hạn sử dụng": 04-1-canh-bao-ton-kho/canh-bao-han-su-dung.md
+        - "Tính và tạo đề xuất nhập hàng theo tốc độ bán": 04-1-canh-bao-ton-kho/de-xuat-nhap-hang.md
+        - "Theo dõi phiếu đề xuất do hệ thống tự tạo": 04-1-canh-bao-ton-kho/theo-doi-phieu-tu-dong.md
+      - "04.2. Tồn kho đầu kỳ":
+        - 04-2-ton-kho-dau-ky/index.md
+        - "Tải tệp mẫu và chuẩn bị dữ liệu tồn đầu kỳ": 04-2-ton-kho-dau-ky/tai-mau-va-chuan-bi.md
+        - "Khai báo tồn đầu kỳ từ tệp Excel": 04-2-ton-kho-dau-ky/khai-bao-ton-dau-ky.md
+        - "Tra cứu lượt khai báo và sản phẩm đã khai báo": 04-2-ton-kho-dau-ky/tra-cuu-luot-khai-bao.md
+      - "04.3. Nhập, xuất và chuyển kho":
+        - 04-3-nhap-xuat-chuyen-kho/index.md
+        - "Tra cứu danh sách phiếu nhập kho và phiếu xuất kho": 04-3-nhap-xuat-chuyen-kho/tra-cuu-phieu.md
+        - "Lập phiếu nhập kho": 04-3-nhap-xuat-chuyen-kho/lap-phieu-nhap-kho.md
+        - "Xuất huỷ hàng hết hạn, hư hỏng hoặc mất mát": 04-3-nhap-xuat-chuyen-kho/xuat-huy-hang.md
+        - "Sửa phiếu nhập kho đã ghi sổ": 04-3-nhap-xuat-chuyen-kho/sua-phieu-da-ghi-so.md
+        - "Huỷ phiếu nhập kho đã ghi sổ": 04-3-nhap-xuat-chuyen-kho/huy-phieu-nhap.md
+        - "Lập phiếu chuyển kho": 04-3-nhap-xuat-chuyen-kho/lap-phieu-chuyen-kho.md
+        - "Xác nhận nhận hàng chuyển kho": 04-3-nhap-xuat-chuyen-kho/xac-nhan-nhan-hang.md
+        - "Theo dõi trạng thái phiếu chuyển kho": 04-3-nhap-xuat-chuyen-kho/theo-doi-chuyen-kho.md
+      - "04.4. Kiểm kho":
+        - 04-4-kiem-kho/index.md
+        - "Mở phiên kiểm kho và lập phiếu kiểm": 04-4-kiem-kho/mo-phien-kiem-kho.md
+        - "Nhập số đếm theo sản phẩm, lô và serial": 04-4-kiem-kho/nhap-so-dem.md
+        - "Nhập số đếm hàng loạt từ tệp Excel": 04-4-kiem-kho/nhap-so-dem-excel.md
+        - "Điều hành phiên và chốt phiên kiểm kho": 04-4-kiem-kho/dieu-hanh-va-chot-phien.md
+        - "Tra cứu phiên và xuất báo cáo chênh lệch kiểm kho": 04-4-kiem-kho/tra-cuu-va-xuat-bao-cao.md
+      - "04.5. Quản lý tồn kho":
+        - 04-5-quan-ly-ton-kho/index.md
+        - "Xem thông tin tồn kho": 04-5-quan-ly-ton-kho/xem-ton-kho.md
+        - "Xem tồn theo lô và hạn sử dụng": 04-5-quan-ly-ton-kho/xem-ton-theo-lo.md
+        - "Xem thẻ kho của một sản phẩm": 04-5-quan-ly-ton-kho/xem-the-kho.md
+        - "Đọc thống kê nhập xuất và biến động tồn kho": 04-5-quan-ly-ton-kho/thong-ke-nhap-xuat.md
+        - "Xuất danh sách tồn kho ra Excel": 04-5-quan-ly-ton-kho/xuat-excel-ton-kho.md
+        - "Chuyển lô sắp hết hạn sang hàng xả kho": 04-5-quan-ly-ton-kho/chuyen-lo-sang-hang-xa-kho.md
+        - "Theo dõi và dọn danh sách hàng xả kho": 04-5-quan-ly-ton-kho/quan-ly-hang-xa-kho.md
+        - "Chốt tồn kho theo tháng": 04-5-quan-ly-ton-kho/chot-ton-kho.md
+        - "Đặt lô ưu tiên bán cho sản phẩm": 04-5-quan-ly-ton-kho/lo-uu-tien-ban.md
+      - "15. Quản lý vận chuyển":
+        - 15-quan-ly-van-chuyen/index.md
+        - "Khai báo đơn vị vận chuyển": 15-quan-ly-van-chuyen/don-vi-van-chuyen.md
+        - "Khai báo nhân viên vận chuyển": 15-quan-ly-van-chuyen/nhan-vien-van-chuyen.md
+        - "Tạo đơn vận chuyển cho phiếu chuyển kho": 15-quan-ly-van-chuyen/tao-don-van-chuyen.md
+        - "Theo dõi đơn vận chuyển và cập nhật trạng thái giao hàng": 15-quan-ly-van-chuyen/theo-doi-don.md
+        - "Thanh toán cước một đơn vận chuyển": 15-quan-ly-van-chuyen/thanh-toan-don.md
+        - "Xem công nợ và thanh toán nợ đơn vị vận chuyển": 15-quan-ly-van-chuyen/cong-no-thanh-toan.md
+        - "Ghi nhận bồi thường khi nhận hàng chuyển kho bị thiếu": 15-quan-ly-van-chuyen/ghi-nhan-boi-thuong.md
+        - "Thu hồi hoặc hủy phiếu bồi thường": 15-quan-ly-van-chuyen/thu-hoi-boi-thuong.md
+    - "Mua hàng và nhà cung cấp":
+      - "12.1. Hồ sơ nhà cung cấp":
+        - 12-1-ho-so-nha-cung-cap/index.md
+        - "Tra cứu danh sách nhà cung cấp": 12-1-ho-so-nha-cung-cap/tra-cuu-nha-cung-cap.md
+        - "Xem chi tiết nhà cung cấp và lịch sử giao dịch": 12-1-ho-so-nha-cung-cap/xem-chi-tiet-nha-cung-cap.md
+        - "Thêm nhà cung cấp mới": 12-1-ho-so-nha-cung-cap/them-nha-cung-cap.md
+        - "Cập nhật thông tin nhà cung cấp": 12-1-ho-so-nha-cung-cap/cap-nhat-nha-cung-cap.md
+        - "Ngừng kích hoạt và kích hoạt lại nhà cung cấp": 12-1-ho-so-nha-cung-cap/ngung-kich-hoat-nha-cung-cap.md
+        - "Khai báo hàng loạt nhà cung cấp từ tệp Excel": 12-1-ho-so-nha-cung-cap/nhap-ncc-tu-excel.md
+        - "Quản lý nhóm nhà cung cấp": 12-1-ho-so-nha-cung-cap/quan-ly-nhom-ncc.md
+      - "12.2. Sản phẩm và bảng giá nhà cung cấp":
+        - 12-2-san-pham-va-bang-gia-ncc/index.md
+        - "Tra cứu mặt hàng của nhà cung cấp": 12-2-san-pham-va-bang-gia-ncc/tra-cuu-san-pham-ncc.md
+        - "Gán thêm mặt hàng cho nhà cung cấp": 12-2-san-pham-va-bang-gia-ncc/gan-san-pham-cho-ncc.md
+        - "Gỡ mặt hàng khỏi nhà cung cấp và xem lịch sử giá": 12-2-san-pham-va-bang-gia-ncc/go-san-pham-va-lich-su-gia.md
+        - "Tra cứu bảng giá của nhà cung cấp": 12-2-san-pham-va-bang-gia-ncc/tra-cuu-bang-gia.md
+        - "Lập bảng giá nhà cung cấp": 12-2-san-pham-va-bang-gia-ncc/lap-bang-gia.md
+        - "Ban hành, huỷ và gia hạn bảng giá": 12-2-san-pham-va-bang-gia-ncc/ban-hanh-huy-gia-han.md
+      - "12.3. Công nợ nhà cung cấp":
+        - 12-3-cong-no-nha-cung-cap/index.md
+        - "Tra cứu số dư công nợ nhà cung cấp": 12-3-cong-no-nha-cung-cap/tra-cuu-cong-no.md
+        - "Xem công nợ nhà cung cấp theo kỳ": 12-3-cong-no-nha-cung-cap/cong-no-theo-ky.md
+        - "Xem lịch sử ghi nợ và thanh toán của một nhà cung cấp": 12-3-cong-no-nha-cung-cap/lich-su-cong-no-ncc.md
+        - "Thanh toán nợ cho nhà cung cấp": 12-3-cong-no-nha-cung-cap/thanh-toan-no-ncc.md
+        - "Lập chứng từ điều chỉnh công nợ": 12-3-cong-no-nha-cung-cap/lap-chung-tu-dieu-chinh.md
+        - "Duyệt, từ chối và đảo chứng từ điều chỉnh": 12-3-cong-no-nha-cung-cap/duyet-chung-tu-dieu-chinh.md
+        - "Theo dõi đơn đặt hàng sắp đến hạn và quá hạn thanh toán": 12-3-cong-no-nha-cung-cap/theo-doi-po-den-han.md
+      - "12.4. Hợp đồng và khuyến mại nhà cung cấp":
+        - 12-4-hop-dong-va-khuyen-mai-ncc/index.md
+        - "Tra cứu hợp đồng nhà cung cấp": 12-4-hop-dong-va-khuyen-mai-ncc/tra-cuu-hop-dong.md
+        - "Khai báo hợp đồng nhà cung cấp mới": 12-4-hop-dong-va-khuyen-mai-ncc/khai-bao-hop-dong.md
+        - "Phê duyệt, ngừng kích hoạt và kích hoạt lại hợp đồng": 12-4-hop-dong-va-khuyen-mai-ncc/phe-duyet-va-kich-hoat-hop-dong.md
+        - "Xem chi tiết hợp đồng và các đơn đặt hàng theo hợp đồng": 12-4-hop-dong-va-khuyen-mai-ncc/xem-chi-tiet-hop-dong.md
+        - "Tra cứu chương trình khuyến mãi đặt hàng": 12-4-hop-dong-va-khuyen-mai-ncc/tra-cuu-ctkm-ncc.md
+        - "Lập chương trình khuyến mãi đặt hàng": 12-4-hop-dong-va-khuyen-mai-ncc/lap-ctkm-ncc.md
+        - "Kích hoạt, ngừng và huỷ chương trình khuyến mãi": 12-4-hop-dong-va-khuyen-mai-ncc/kich-hoat-ngung-huy-ctkm.md
+      - "13.1. Phiếu đề xuất và phê duyệt":
+        - 13-1-phieu-de-xuat-va-phe-duyet/index.md
+        - "Khai báo hạn mức duyệt phiếu đề xuất": 13-1-phieu-de-xuat-va-phe-duyet/cau-hinh-han-muc-duyet.md
+        - "Tạo phiếu đề xuất từ gợi ý nhập hàng": 13-1-phieu-de-xuat-va-phe-duyet/goi-y-de-xuat-nhap-hang.md
+        - "Lập phiếu đề xuất đặt hàng và gửi phê duyệt": 13-1-phieu-de-xuat-va-phe-duyet/tao-phieu-de-xuat.md
+        - "Tra cứu, xem chi tiết và huỷ phiếu đề xuất": 13-1-phieu-de-xuat-va-phe-duyet/tra-cuu-phieu-de-xuat.md
+        - "Duyệt hoặc từ chối phiếu đề xuất": 13-1-phieu-de-xuat-va-phe-duyet/phe-duyet-phieu-de-xuat.md
+      - "13.2. Gộp, tách và điều phối đề xuất":
+        - 13-2-gop-tach-va-dieu-phoi/index.md
+        - "Xem tổng hợp nhu cầu bổ sung hàng": 13-2-gop-tach-va-dieu-phoi/xem-tong-hop-nhu-cau.md
+        - "Gộp nhiều phiếu đề xuất thành một phiếu": 13-2-gop-tach-va-dieu-phoi/gop-phieu-de-xuat.md
+        - "Tách phiếu đề xuất thành nhiều phiếu con": 13-2-gop-tach-va-dieu-phoi/tach-phieu-de-xuat.md
+        - "Kiểm tra tồn kho nội bộ và tạo phiếu chuyển kho": 13-2-gop-tach-va-dieu-phoi/kiem-tra-ton-kho-va-chuyen-kho.md
+        - "Gửi yêu cầu lên Tổng công ty": 13-2-gop-tach-va-dieu-phoi/gui-len-tong-cong-ty.md
+      - "13.3. Đặt hàng và nhập hàng":
+        - 13-3-dat-hang-va-nhap-hang/index.md
+        - "Tạo và gửi đơn đặt hàng nhà cung cấp": 13-3-dat-hang-va-nhap-hang/tao-don-dat-hang.md
+        - "Cấu hình mẫu thư đặt hàng và xem lịch sử gửi thư": 13-3-dat-hang-va-nhap-hang/mau-thu-dat-hang.md
+        - "Theo dõi đơn và ghi nhận số lượng nhà cung cấp xác nhận": 13-3-dat-hang-va-nhap-hang/theo-doi-don-dat-hang.md
+        - "Nhập hàng theo đơn đặt hàng, nhiều đợt": 13-3-dat-hang-va-nhap-hang/nhap-hang-theo-don.md
+        - "Xác nhận đơn giao thẳng và chuyển tiếp về kho yêu cầu": 13-3-dat-hang-va-nhap-hang/don-giao-thang.md
+      - "14.1. Lập và duyệt phiếu xuất trả":
+        - 14-1-lap-va-duyet-phieu-xuat-tra/index.md
+        - "Lập phiếu xuất trả nhà cung cấp": 14-1-lap-va-duyet-phieu-xuat-tra/tao-phieu-xuat-tra.md
+        - "Sửa và nộp phiếu xuất trả": 14-1-lap-va-duyet-phieu-xuat-tra/sua-va-nop-phieu.md
+        - "Tra cứu phiếu và xem chi tiết": 14-1-lap-va-duyet-phieu-xuat-tra/tra-cuu-va-xem-chi-tiet.md
+        - "Duyệt phiếu xuất trả": 14-1-lap-va-duyet-phieu-xuat-tra/duyet-phieu.md
+        - "Từ chối hoặc huỷ phiếu xuất trả": 14-1-lap-va-duyet-phieu-xuat-tra/tu-choi-hoac-huy-phieu.md
+        - "Chọn nhà cung cấp và đơn giá trả cho phiếu không theo lô": 14-1-lap-va-duyet-phieu-xuat-tra/chon-ncc-va-gia.md
+        - "Xác nhận xuất kho trả nhà cung cấp": 14-1-lap-va-duyet-phieu-xuat-tra/xac-nhan-xuat-kho.md
+      - "14.2. Gom, tách và xử lý hàng trả":
+        - 14-2-gom-tach-va-xu-ly-hang-tra/index.md
+        - "Theo dõi đợt trả và xử lý khi nhà cung cấp từ chối": 14-2-gom-tach-va-xu-ly-hang-tra/theo-doi-dot-tra.md
+      - "14.3. Hóa đơn hàng trả lại":
+        - 14-3-hoa-don-hang-tra-lai/index.md
+        - "Tiếp nhận hoá đơn điều chỉnh giảm của nhà cung cấp": 14-3-hoa-don-hang-tra-lai/tiep-nhan-hoa-don-ncc.md
+        - "Đối soát hoá đơn trả hàng, duyệt và gửi kế toán": 14-3-hoa-don-hang-tra-lai/doi-soat-va-chot-chung-tu.md
+        - "Kế toán duyệt bảng kê hoá đơn trả hàng": 14-3-hoa-don-hang-tra-lai/ke-toan-duyet.md
+        - "Xử lý khi đối soát lệch hoặc chưa xác định được tính chất điều chỉnh": 14-3-hoa-don-hang-tra-lai/xu-ly-khi-lech-hoac-chua-ro.md
+        - "Phát hành hoá đơn xuất trả hàng": 14-3-hoa-don-hang-tra-lai/phat-hanh-hoa-don-xuat-tra.md
+      - "16. Hàng ký gửi":
+        - 16-hang-ky-gui/index.md
+        - "Tra cứu công nợ hàng ký gửi": 16-hang-ky-gui/tra-cuu-cong-no-ky-gui.md
+        - "Tạo kỳ đối soát và theo dõi kỳ theo nhà cung cấp": 16-hang-ky-gui/sinh-ky-doi-soat.md
+        - "Đối soát với nhà cung cấp theo file và xác nhận số lượng": 16-hang-ky-gui/ra-soat-va-chot-ky.md
+        - "Ghi nhận hoá đơn nhà cung cấp cho kỳ": 16-hang-ky-gui/ghi-nhan-hoa-don-ncc.md
+        - "Ghi nợ chính thức cho kỳ": 16-hang-ky-gui/ghi-no-chinh-thuc.md
+        - "Xem, đối chiếu và xuất báo cáo hàng ký gửi": 16-hang-ky-gui/xem-bao-cao-ky-gui.md
+    - "Tiền, công nợ, hóa đơn và kế toán":
+      - "23. Công nợ điểm bán – tỉnh":
+        - 23-cong-no-diem-ban-tinh/index.md
+        - "Theo dõi tổng quan công nợ nộp tiền": 23-cong-no-diem-ban-tinh/tong-quan.md
+        - "Duyệt chênh lệch két cuối ca": 23-cong-no-diem-ban-tinh/duyet-chenh-lech-ket.md
+        - "Chốt ngày và tra soát giao dịch tạm nộp": 23-cong-no-diem-ban-tinh/chot-ngay.md
+        - "Lập và bàn giao phiếu nộp tiền mặt": 23-cong-no-diem-ban-tinh/phieu-nop-tien-mat.md
+        - "Lập chuyến bàn giao và xác nhận thực nhận tiền mặt": 23-cong-no-diem-ban-tinh/tinh-nhan-tien.md
+        - "Xác nhận phiếu nộp tiền điểm bán tự ghi": 23-cong-no-diem-ban-tinh/xac-nhan-phieu-tu-ghi.md
+        - "Khai và duyệt nợ đầu kỳ của điểm bán": 23-cong-no-diem-ban-tinh/no-dau-ky.md
+        - "Đối soát công nợ bán hàng theo tháng": 23-cong-no-diem-ban-tinh/doi-soat-cong-no.md
+        - "Theo dõi nợ đơn vị vận chuyển do túi tiền lệch": 23-cong-no-diem-ban-tinh/no-don-vi-van-chuyen.md
+        - "Tra cứu và in chứng từ thu, nộp tiền": 23-cong-no-diem-ban-tinh/chung-tu-thu-nop.md
+        - "Xem báo cáo công nợ nộp tiền": 23-cong-no-diem-ban-tinh/bao-cao.md
+      - "24. Công nợ nhân viên":
+        - 24-cong-no-nhan-vien/index.md
+        - "Tra cứu công nợ theo đơn hàng của nhân viên": 24-cong-no-nhan-vien/tra-cuu-cong-no-theo-don-hang.md
+        - "Kết xuất danh sách công nợ ra tệp Excel": 24-cong-no-nhan-vien/xuat-danh-sach-ra-excel.md
+        - "Xem chi tiết công nợ theo đơn hàng của một nhân viên": 24-cong-no-nhan-vien/xem-chi-tiet-cong-no-theo-don-hang.md
+        - "Ghi nhận tiền khách trả cho các phiếu còn nợ": 24-cong-no-nhan-vien/ghi-nhan-tien-khach-tra.md
+        - "Tra cứu công nợ nhân viên với cửa hàng": 24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md
+        - "Xem chi tiết công nợ nhân viên với cửa hàng": 24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md
+        - "Ghi nhận nhân viên nộp tiền trả nợ cửa hàng": 24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md
+      - "25. Công nợ tỉnh – Tổng công ty":
+        - 25-cong-no-tinh-va-tct/index.md
+        - "Theo dõi công nợ nội bộ của các tỉnh (Tổng công ty)": 25-cong-no-tinh-va-tct/theo-doi-tct.md
+        - "Theo dõi công nợ nội bộ của tỉnh": 25-cong-no-tinh-va-tct/theo-doi-tinh.md
+        - "Khai báo phiếu thanh toán công nợ nội bộ": 25-cong-no-tinh-va-tct/khai-bao-thanh-toan.md
+        - "Xác nhận hoặc từ chối phiếu thanh toán": 25-cong-no-tinh-va-tct/xac-nhan-thanh-toan.md
+        - "Xuất hoá đơn nội bộ": 25-cong-no-tinh-va-tct/hoa-don-noi-bo.md
+      - "34. Công nợ khách hàng":
+        - 34-cong-no-khach-hang/index.md
+        - "Tra cứu công nợ khách hàng của đơn vị": 34-cong-no-khach-hang/tra-cuu-cong-no-khach-hang.md
+        - "Xem công nợ chi tiết của một khách hàng": 34-cong-no-khach-hang/cong-no-chi-tiet-khach-hang.md
+        - "Xem lại chi tiết một phiếu công nợ": 34-cong-no-khach-hang/xem-chi-tiet-phieu-cong-no.md
+        - "Lập phiếu thanh toán thu hồi nợ khách hàng": 34-cong-no-khach-hang/thu-hoi-no-khach-hang.md
+      - "26. Phiếu thu":
+        - 26-phieu-thu/index.md
+        - "Tra cứu, lọc, in và xuất danh sách phiếu thu": 26-phieu-thu/tra-cuu-phieu-thu.md
+        - "Lập một phiếu thu mới": 26-phieu-thu/lap-phieu-thu.md
+        - "Xem chi tiết và chỉnh sửa phiếu thu": 26-phieu-thu/xem-va-sua-phieu-thu.md
+        - "Xoá một phiếu thu lập sai": 26-phieu-thu/xoa-phieu-thu.md
+        - "Quản lý danh mục phân loại phiếu thu": 26-phieu-thu/quan-ly-danh-muc.md
+      - "06. Hóa đơn điện tử":
+        - 06-hoa-don-dien-tu/index.md
+        - "Kết nối phần mềm hóa đơn điện tử cho đơn vị phát hành": 06-hoa-don-dien-tu/ket-noi-hoa-don-dien-tu.md
+        - "Khai báo chính sách phát hành hóa đơn": 06-hoa-don-dien-tu/chinh-sach-phat-hanh.md
+        - "Theo dõi và tra cứu hóa đơn điện tử": 06-hoa-don-dien-tu/theo-doi-hoa-don.md
+        - "Sửa thông tin và xuất lại hóa đơn lỗi phát hành": 06-hoa-don-dien-tu/xu-ly-hoa-don-loi.md
+        - "Xem chi tiết một hóa đơn điện tử": 06-hoa-don-dien-tu/xem-chi-tiet-hoa-don.md
+        - "Điều chỉnh hoặc thay thế hóa đơn đã phát hành": 06-hoa-don-dien-tu/dieu-chinh-thay-the.md
+        - "Theo dõi và phát hành hóa đơn tổng cuối ngày": 06-hoa-don-dien-tu/hoa-don-tong-cuoi-ngay.md
+        - "Theo dõi yêu cầu xuất hóa đơn của khách qua mã QR": 06-hoa-don-dien-tu/yeu-cau-cua-khach.md
+        - "Theo dõi hóa đơn điều chỉnh khi trả, đổi, bổ sung hàng": 06-hoa-don-dien-tu/hoa-don-dieu-chinh-tra-doi.md
+      - "27. Đối soát hóa đơn":
+        - 27-doi-soat-hoa-don/index.md
+        - "Tải hoá đơn điện tử của nhà cung cấp lên hệ thống": 27-doi-soat-hoa-don/tai-len-hoa-don-xml.md
+        - "Tra cứu tình trạng đối soát hoá đơn": 27-doi-soat-hoa-don/tra-cuu-doi-soat.md
+        - "Xem nội dung một hoá đơn và các hoá đơn cùng phiếu": 27-doi-soat-hoa-don/xem-nhanh-hoa-don.md
+        - "Xem đối soát chi tiết hoá đơn với phiếu đặt hàng và phiếu nhập kho": 27-doi-soat-hoa-don/xem-doi-soat-chi-tiet.md
+        - "Sửa lại thông tin hoá đơn và cho đối chiếu lại": 27-doi-soat-hoa-don/chinh-sua-hoa-don.md
+        - "Duyệt hoá đơn và gửi kế toán": 27-doi-soat-hoa-don/duyet-va-gui-ke-toan.md
+        - "Kế toán duyệt bảng kê hoá đơn nhà cung cấp": 27-doi-soat-hoa-don/ke-toan-duyet-bang-ke.md
+        - "Xác nhận thanh toán theo bảng kê": 27-doi-soat-hoa-don/bang-ke-thanh-toan.md
+      - "28. Kế toán":
+        - 28-ke-toan/index.md
+        - "Tra cứu nhật ký bút toán tự động": 28-ke-toan/nhat-ky-but-toan.md
+        - "Cấu hình định khoản theo bản chất nghiệp vụ": 28-ke-toan/quy-tac-ban-chat.md
+        - "Cấu hình tài khoản theo phương thức thu tiền và lý do xuất kho": 28-ke-toan/phuong-thuc-ly-do.md
+        - "Khai quy tắc định khoản còn thiếu": 28-ke-toan/quy-tac-con-thieu.md
+        - "Xử lý hàng đợi lỗi định khoản": 28-ke-toan/hang-doi-loi.md
+        - "Đồng bộ dữ liệu sang phần mềm kế toán": 28-ke-toan/dong-bo-ke-toan.md
+      - "37. Đồng bộ chứng từ sang CAS":
+        - 37-dong-bo-cas/index.md
+        - "Tra cứu chứng từ đã đồng bộ sang CAS": 37-dong-bo-cas/tra-cuu-chung-tu.md
+        - "Xem nội dung thông điệp gửi CAS": 37-dong-bo-cas/xem-noi-dung.md
+        - "Gửi lại hoặc huỷ chứng từ đã chọn": 37-dong-bo-cas/gui-lai-huy-da-chon.md
+        - "Gửi lại theo danh sách mã hoặc khoảng ngày": 37-dong-bo-cas/gui-lai-theo-ma-ngay.md
+        - "Xử lý chứng từ lỗi / hỏng": 37-dong-bo-cas/xu-ly-loi-hong.md
+        - "Gửi chứng từ chưa gửi": 37-dong-bo-cas/gui-chung-tu-chua-gui.md
+        - "Nhập file sai lệch CAS": 37-dong-bo-cas/nhap-file-sai-lech.md
+        - "Xem và gửi lại bảng kê, xem nhật ký thao tác": 37-dong-bo-cas/bang-ke-nhat-ky.md
+    - "Báo cáo":
+      - "36. Báo cáo kinh doanh ngày":
+        - 36-bao-cao-kinh-doanh-ngay/index.md
+        - "Xem Báo cáo ngày và Dashboard": 36-bao-cao-kinh-doanh-ngay/xem-bao-cao-ngay.md
+        - "Xem chỉ số kinh doanh chi tiết": 36-bao-cao-kinh-doanh-ngay/xem-chi-so-kinh-doanh.md
+        - "Xem tồn kho, xếp hạng cửa hàng, ngành hàng và xu hướng tháng": 36-bao-cao-kinh-doanh-ngay/ton-kho-xep-hang-nganh.md
+        - "Xem báo cáo tuần": 36-bao-cao-kinh-doanh-ngay/bao-cao-tuan.md
+        - "Kiểm tra số liệu và cấu hình ngưỡng giá vốn bất thường": 36-bao-cao-kinh-doanh-ngay/kiem-tra-so-lieu.md
+        - "Tính lại bản chốt của một ngày": 36-bao-cao-kinh-doanh-ngay/tinh-lai-ban-chot.md
+        - "Xuất báo cáo kinh doanh ngày ra Excel": 36-bao-cao-kinh-doanh-ngay/xuat-excel.md
+        - "Cấu hình ngành báo cáo": 36-bao-cao-kinh-doanh-ngay/cau-hinh-nganh.md
+        - "Khai chỉ tiêu doanh thu cửa hàng": 36-bao-cao-kinh-doanh-ngay/chi-tieu-cua-hang.md
+        - "Giao chỉ tiêu doanh thu đơn vị": 36-bao-cao-kinh-doanh-ngay/kh-don-vi.md
+      - "29. Báo cáo":
+        - 29-bao-cao/index.md
+        - "Xem báo cáo doanh thu theo kỳ, đơn vị và ngành hàng": 29-bao-cao/xem-bao-cao-doanh-thu.md
+        - "Xuất dữ liệu báo cáo doanh thu ra Excel": 29-bao-cao/xuat-du-lieu-doanh-thu.md
+        - "Xem báo cáo lãi lỗ của điểm bán hoặc toàn chuỗi": 29-bao-cao/xem-bao-cao-lai-lo.md
+        - "Chốt trị giá tồn kho theo tháng": 29-bao-cao/chot-tri-gia-ton-kho.md
+        - "Tra cứu trị giá tồn kho và đối soát với sổ cái": 29-bao-cao/tra-cuu-tri-gia-ton-kho.md
+        - "Theo dõi nhập - xuất - tồn theo mặt hàng": 29-bao-cao/theo-doi-nhap-xuat-ton.md
+        - "Xem sản lượng bán và hàng khách trả lại": 29-bao-cao/xem-san-luong-ban.md
+        - "Đánh giá vòng quay và số ngày tồn kho": 29-bao-cao/danh-gia-hieu-suat-hang-hoa.md
+        - "Tìm hàng bán chạy, chậm luân chuyển và hàng chết": 29-bao-cao/tim-hang-cham-luan-chuyen.md
+        - "Tra cứu tồn kho theo hạn sử dụng": 29-bao-cao/tra-cuu-ton-theo-han-su-dung.md
+        - "Xem báo cáo đối soát hoá đơn mua hàng và công nợ nhà cung cấp": 29-bao-cao/xem-bao-cao-doi-soat.md
+        - "Xem báo cáo nhân viên theo ca làm việc và hàng hoá đã bán": 29-bao-cao/xem-bao-cao-nhan-vien.md
+        - "Xem các báo cáo tuỳ chỉnh": 29-bao-cao/xem-bao-cao-tuy-chinh.md
+        - "Cấu hình danh mục báo cáo tuỳ chỉnh": 29-bao-cao/cau-hinh-danh-muc-bao-cao-tuy-chinh.md
+      - "30. Báo cáo chương trình khuyến mại":
+        - 30-bao-cao-ctkm/index.md
+        - "Tra cứu hiệu quả các chương trình khuyến mại trong kỳ": 30-bao-cao-ctkm/tra-cuu-hieu-qua-ctkm.md
+        - "Lọc báo cáo theo tiêu chí": 30-bao-cao-ctkm/loc-bao-cao-theo-tieu-chi.md
+        - "Xem chi tiết hiệu quả một chương trình": 30-bao-cao-ctkm/xem-chi-tiet-chuong-trinh.md
+        - "Xuất báo cáo hiệu quả ra tệp Excel": 30-bao-cao-ctkm/xuat-bao-cao-ra-excel.md
+    - "Tổ chức, nhân sự và phân quyền":
+      - "32. Mô hình tổ chức":
+        - 32-mo-hinh-to-chuc/index.md
+        - "Tra cứu cây tổ chức và xem chi tiết đơn vị": 32-mo-hinh-to-chuc/tra-cuu-cay-to-chuc.md
+        - "Thêm và cập nhật đơn vị tổ chức": 32-mo-hinh-to-chuc/them-va-cap-nhat-don-vi.md
+        - "Xoá đơn vị tổ chức": 32-mo-hinh-to-chuc/xoa-don-vi.md
+        - "Nhập cây tổ chức từ tệp Excel": 32-mo-hinh-to-chuc/nhap-cay-tu-excel.md
+        - "Tạo điểm bán hoặc kho hub từ cây tổ chức": 32-mo-hinh-to-chuc/tao-diem-ban-tu-cay.md
+        - "Gắn nhân viên vào đơn vị": 32-mo-hinh-to-chuc/gan-nhan-vien-vao-don-vi.md
+        - "Lập quyết định tách hoặc gộp đơn vị": 32-mo-hinh-to-chuc/lap-quyet-dinh-tach-gop.md
+        - "Trình duyệt, duyệt và áp dụng quyết định tách gộp": 32-mo-hinh-to-chuc/duyet-quyet-dinh-tach-gop.md
+      - "35. Tách, gộp đơn vị":
+        - 35-tach-gop-don-vi/index.md
+        - "Tra cứu quyết định tách / gộp": 35-tach-gop-don-vi/tra-cuu-quyet-dinh.md
+        - "Lập quyết định tách hoặc gộp đơn vị": 35-tach-gop-don-vi/lap-quyet-dinh.md
+        - "Trình duyệt quyết định tách / gộp": 35-tach-gop-don-vi/trinh-duyet.md
+        - "Duyệt hoặc từ chối quyết định tách / gộp": 35-tach-gop-don-vi/duyet-tu-choi.md
+        - "Huỷ quyết định tách / gộp": 35-tach-gop-don-vi/huy-quyet-dinh.md
+        - "Áp dụng quyết định và theo dõi kết quả": 35-tach-gop-don-vi/ap-dung-va-theo-doi.md
+        - "Làm việc với đơn vị đang đóng và tra cứu lịch sử tách / gộp": 35-tach-gop-don-vi/don-vi-dang-dong-va-lich-su.md
+      - "01. Quản lý điểm bán":
+        - 01-quan-ly-diem-ban/index.md
+        - "Tra cứu và lọc danh sách điểm bán": 01-quan-ly-diem-ban/tra-cuu-danh-sach.md
+        - "Thêm điểm bán hoặc hub mới": 01-quan-ly-diem-ban/them-diem-ban.md
+        - "Thiết lập điểm bán mới (tồn đầu kỳ, nhân viên, lịch làm việc)": 01-quan-ly-diem-ban/thiet-lap-diem-ban.md
+        - "Sửa thông tin điểm bán": 01-quan-ly-diem-ban/sua-diem-ban.md
+        - "Tạm ngừng hoặc khôi phục hoạt động điểm bán": 01-quan-ly-diem-ban/doi-trang-thai.md
+        - "Gắn nhân viên và vai trò cho điểm bán": 01-quan-ly-diem-ban/gan-nhan-vien.md
+        - "Cho nhân viên thôi việc tại điểm bán": 01-quan-ly-diem-ban/go-nhan-vien.md
+        - "Nhập danh sách điểm bán từ Excel": 01-quan-ly-diem-ban/nhap-excel.md
+        - "Xuất danh sách điểm bán ra Excel": 01-quan-ly-diem-ban/xuat-excel.md
+      - "02. Quản lý nhân viên":
+        - 02-quan-ly-nhan-vien/index.md
+        - "Tra cứu danh sách nhân viên": 02-quan-ly-nhan-vien/tra-cuu-danh-sach.md
+        - "Thêm nhân viên mới": 02-quan-ly-nhan-vien/them-nhan-vien.md
+        - "Xem chi tiết hồ sơ nhân viên": 02-quan-ly-nhan-vien/xem-chi-tiet.md
+        - "Sửa thông tin nhân viên": 02-quan-ly-nhan-vien/sua-nhan-vien.md
+        - "Điều chuyển nhân viên sang đơn vị khác": 02-quan-ly-nhan-vien/dieu-chuyen.md
+        - "Khoá và mở khoá tài khoản nhân viên": 02-quan-ly-nhan-vien/khoa-tai-khoan.md
+        - "Quản lý danh mục chức danh": 02-quan-ly-nhan-vien/quan-ly-chuc-danh.md
+        - "Nhập danh sách nhân viên từ tệp Excel": 02-quan-ly-nhan-vien/nhap-excel.md
+        - "Xuất danh sách nhân viên ra tệp Excel": 02-quan-ly-nhan-vien/xuat-excel.md
+        - "Đồng bộ nhân sự từ HRM": 02-quan-ly-nhan-vien/dong-bo-hrm.md
+        - "Theo dõi trạng thái đăng nhập của nhân viên": 02-quan-ly-nhan-vien/trang-thai-dang-nhap.md
+      - "03a. Quản lý ca và lịch làm việc":
+        - 03a-quan-ly-ca-lich-lam-viec/index.md
+        - "Khai báo ca làm việc": 03a-quan-ly-ca-lich-lam-viec/khai-bao-ca.md
+        - "Sửa, ngừng hoạt động và xoá ca làm việc": 03a-quan-ly-ca-lich-lam-viec/sua-xoa-ca.md
+        - "Cấu hình quy tắc chấm công": 03a-quan-ly-ca-lich-lam-viec/cau-hinh-cham-cong.md
+        - "Xếp lịch làm việc cho nhân viên": 03a-quan-ly-ca-lich-lam-viec/xep-lich.md
+        - "Huỷ lịch làm việc đã xếp": 03a-quan-ly-ca-lich-lam-viec/huy-lich.md
+        - "Tra cứu báo cáo chốt ca": 03a-quan-ly-ca-lich-lam-viec/bao-cao-chot-ca.md
+      - "31. Quản lý phân quyền":
+        - 31-quan-ly-phan-quyen/index.md
+        - "Tạo, sửa và xoá vai trò": 31-quan-ly-phan-quyen/tao-sua-xoa-vai-tro.md
+        - "Gán chức năng cho vai trò": 31-quan-ly-phan-quyen/gan-chuc-nang-cho-vai-tro.md
+        - "Gán nhân viên vào vai trò": 31-quan-ly-phan-quyen/gan-nhan-vien-vao-vai-tro.md
+        - "Xuất Excel ma trận phân quyền": 31-quan-ly-phan-quyen/xuat-excel-ma-tran-phan-quyen.md
+        - "Quản lý nhóm chức năng và chức năng": 31-quan-ly-phan-quyen/quan-ly-nhom-chuc-nang-va-chuc-nang.md
+        - "Gán quyền cho chức năng": 31-quan-ly-phan-quyen/gan-quyen-cho-chuc-nang.md
+        - "Gán vai trò cho chức năng": 31-quan-ly-phan-quyen/gan-vai-tro-cho-chuc-nang.md
+        - "Quản lý nhóm quyền và quyền": 31-quan-ly-phan-quyen/quan-ly-nhom-quyen-va-quyen.md
+        - "Gán chức năng cho quyền": 31-quan-ly-phan-quyen/gan-chuc-nang-cho-quyen.md
+        - "Xem chi tiết quyền và chức năng": 31-quan-ly-phan-quyen/xem-chi-tiet-quyen-va-chuc-nang.md
+      - "33. Lịch sử thao tác người dùng":
+        - 33-lich-su-thao-tac-nguoi-dung/index.md
+        - "Mở màn hình lịch sử và đọc hiểu bảng kết quả": 33-lich-su-thao-tac-nguoi-dung/mo-va-doc-danh-sach.md
+        - "Lọc để tìm đúng thao tác cần kiểm tra": 33-lich-su-thao-tac-nguoi-dung/loc-tim-thao-tac.md
+        - "Xem chi tiết một thao tác và đối chiếu thuộc tính đã đổi": 33-lich-su-thao-tac-nguoi-dung/xem-chi-tiet-thay-doi.md
+        - "Đối chiếu toàn văn dữ liệu trước và sau thay đổi": 33-lich-su-thao-tac-nguoi-dung/doi-chieu-toan-van.md
+        - "Theo dõi nhanh nhật ký thao tác ở Trang chủ": 33-lich-su-thao-tac-nguoi-dung/theo-doi-o-trang-chu.md
+    - "Cấu hình hệ thống":
+      - "07.1. Cấu hình chung":
+        - 07-1-cau-hinh-chung/index.md
+        - "Khai báo cách làm tròn tiền": 07-1-cau-hinh-chung/lam-tron-tien.md
+        - "Khai báo cách làm tròn số lượng": 07-1-cau-hinh-chung/lam-tron-so-luong.md
+        - "Khai báo loại tiền tệ của hệ thống": 07-1-cau-hinh-chung/tien-te.md
+        - "Khai báo thuế suất VAT mặc định": 07-1-cau-hinh-chung/vat-mac-dinh.md
+        - "Khai báo thời gian chờ tự động đăng xuất": 07-1-cau-hinh-chung/tu-dong-dang-xuat.md
+      - "07.2. Cấu hình kho":
+        - 07-2-cau-hinh-kho/index.md
+        - "Thêm một cấu hình khoá kho": 07-2-cau-hinh-kho/them-cau-hinh-khoa-kho.md
+        - "Xem chi tiết và bỏ khoá một cấu hình khoá kho": 07-2-cau-hinh-kho/xem-va-bo-khoa-kho.md
+        - "Khai báo cho phép bán tồn kho âm": 07-2-cau-hinh-kho/ban-ton-kho-am.md
+        - "Thêm một cấu hình cảnh báo hàng sắp hết hạn": 07-2-cau-hinh-kho/them-canh-bao-het-han.md
+        - "Tra cứu, sửa nhanh và xoá cấu hình cảnh báo hết hạn": 07-2-cau-hinh-kho/quan-ly-canh-bao-het-han.md
+      - "07.3. Cấu hình đơn hàng và thanh toán":
+        - 07-3-don-hang-va-thanh-toan/index.md
+        - "Khai báo chính sách đổi trả và ngưỡng hoàn trả bất thường": 07-3-don-hang-va-thanh-toan/cau-hinh-don-hang.md
+        - "Khai báo nội dung in trên hoá đơn bán hàng": 07-3-don-hang-va-thanh-toan/in-hoa-don-ban-hang.md
+        - "Liên kết và quản lý tài khoản thanh toán": 07-3-don-hang-va-thanh-toan/lien-ket-tai-khoan-thanh-toan.md
+        - "Bật tắt các phương thức thanh toán được phép dùng": 07-3-don-hang-va-thanh-toan/phuong-thuc-thanh-toan.md
+      - "07.4. Cấu hình vận hành":
+        - 07-4-van-hanh/index.md
+        - "Khai báo cho phép nhận đặt hàng trước": 07-4-van-hanh/nhan-dat-hang-truoc.md
+        - "Khai báo hạn mức duyệt và các bước duyệt theo khoảng tiền": 07-4-van-hanh/han-muc-duyet.md
+        - "Khai báo nội dung, kênh gửi và vai trò nhận thông báo": 07-4-van-hanh/cau-hinh-thong-bao.md
+        - "Khai báo và kiểm tra hòm mail nhận hoá đơn nhà cung cấp": 07-4-van-hanh/hom-mail-nhan-hoa-don.md
+  - Theo vai trò:
+    - vai-tro/index.md
+    - "Tổng công ty": vai-tro/tong-cong-ty.md
+    - "Bưu điện tỉnh": vai-tro/buu-dien-tinh.md
+    - "Bưu điện xã": vai-tro/buu-dien-xa.md
+    - "Điểm bán": vai-tro/diem-ban.md

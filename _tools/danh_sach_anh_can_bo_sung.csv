@@ -1,0 +1,1431 @@
+﻿thu_muc_dich (docs/<nhom>/img/),ten_file,mo_ta_anh,dung_trong_trang,da_co
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,tra-cuu-danh-sach,x
+docs/01-quan-ly-diem-ban/img/,hd_01_danh_sach.png,Màn hình danh sách điểm bán,tra-cuu-danh-sach,x
+docs/01-quan-ly-diem-ban/img/,hd_02_bo_loc.png,Vùng tìm kiếm và bộ lọc,tra-cuu-danh-sach,x
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,them-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_03_nut_them.png,Nút Thêm điểm bán trên màn hình danh sách,them-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_04_chon_cap.png,"Màn hình thêm điểm bán khi mới mở, chỉ có mục Cấp",them-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_04b_ngan_them.png,Màn hình thêm điểm bán sau khi đã chọn cấp Xã,them-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_05_ket_qua_them.png,Điểm bán mới xuất hiện đầu danh sách,them-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_14_nut_thiet_lap.png,Biểu tượng Thiết lập ở cột Hành động,thiet-lap-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_15_thiet_lap_ton_kho.png,Bước Tồn kho đầu kỳ,thiet-lap-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_16_thiet_lap_nhan_vien.png,Bước Nhân viên,thiet-lap-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_17_thiet_lap_xep_lich.png,Bước Xếp lịch đã điền sẵn,thiet-lap-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_18_thiet_lap_xong.png,Màn hình báo đã thiết lập xong điểm bán,thiet-lap-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,sua-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_06_nut_sua.png,Biểu tượng Sửa ở cột Hành động,sua-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_07_ngan_sua.png,Màn hình sửa điểm bán,sua-diem-ban,x
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,doi-trang-thai,x
+docs/01-quan-ly-diem-ban/img/,hd_09_danh_sach_trang_thai.png,Danh sách điểm bán với cột Trạng thái,doi-trang-thai,x
+docs/01-quan-ly-diem-ban/img/,hd_10_truong_trang_thai.png,Hai ô tròn Đang hoạt động và Tạm ngừng trong màn hình sửa điểm bán,doi-trang-thai,x
+docs/01-quan-ly-diem-ban/img/,hd_19_xac_nhan_ngung.png,Hộp xác nhận ngừng hoạt động điểm bán,doi-trang-thai,x
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,gan-nhan-vien,x
+docs/01-quan-ly-diem-ban/img/,hd_13_nut_gan_nhan_vien.png,Biểu tượng Gắn nhân viên ở cột Hành động,gan-nhan-vien,x
+docs/01-quan-ly-diem-ban/img/,hd_08_gan_nhan_vien.png,Màn hình gắn nhân viên,gan-nhan-vien,x
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,go-nhan-vien,x
+docs/01-quan-ly-diem-ban/img/,hd_13_nut_gan_nhan_vien.png,Biểu tượng Gắn nhân viên ở cột Hành động,go-nhan-vien,x
+docs/01-quan-ly-diem-ban/img/,hd_08_gan_nhan_vien.png,Màn hình gắn nhân viên,go-nhan-vien,x
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,nhap-excel,x
+docs/01-quan-ly-diem-ban/img/,hd_11_nhap_excel.png,Màn hình nhập điểm bán từ file excel,nhap-excel,x
+docs/01-quan-ly-diem-ban/img/,hd_00_menu.png,Đường vào chức năng: menu Vận hành rồi Quản lý cửa hàng,xuat-excel,x
+docs/01-quan-ly-diem-ban/img/,hd_12_xuat_excel.png,Màn hình xuất excel danh sách điểm bán,xuat-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_00_menu.png,Đường dẫn vào chức năng Quản lý nhân viên,tra-cuu-danh-sach,x
+docs/02-quan-ly-nhan-vien/img/,hd_01_danh_sach.png,Màn hình danh sách nhân viên,tra-cuu-danh-sach,x
+docs/02-quan-ly-nhan-vien/img/,hd_02_o_tim_kiem.png,Ô tìm kiếm trên màn hình danh sách nhân viên,tra-cuu-danh-sach,x
+docs/02-quan-ly-nhan-vien/img/,hd_03_bo_loc.png,Bốn bộ lọc trên màn hình danh sách nhân viên,tra-cuu-danh-sach,x
+docs/02-quan-ly-nhan-vien/img/,hd_04_mo_rong_dong.png,"Dòng nhân viên đã mở rộng, hiện danh sách vai trò và đơn vị",tra-cuu-danh-sach,x
+docs/02-quan-ly-nhan-vien/img/,hd_05_nut_them_moi.png,Nút Thêm mới trên màn hình danh sách nhân viên,them-nhan-vien,x
+docs/02-quan-ly-nhan-vien/img/,hd_06_man_hinh_them.png,Màn hình Thêm nhân viên,them-nhan-vien,x
+docs/02-quan-ly-nhan-vien/img/,hd_07_them_vai_tro.png,Mục Vai trò với nút Thêm vai trò và đơn vị quản lý,them-nhan-vien,x
+docs/02-quan-ly-nhan-vien/img/,hd_08_nut_luu.png,Nút Lưu trên màn hình Thêm nhân viên,them-nhan-vien,x
+docs/02-quan-ly-nhan-vien/img/,hd_09_ten_nhan_vien.png,Tên nhân viên trên bảng danh sách,xem-chi-tiet,x
+docs/02-quan-ly-nhan-vien/img/,hd_10_chi_tiet.png,"Màn hình chi tiết nhân viên, thẻ Thông tin cá nhân",xem-chi-tiet,x
+docs/02-quan-ly-nhan-vien/img/,hd_11_lich_su_lam_viec.png,Thẻ Lịch sử làm việc,xem-chi-tiet,x
+docs/02-quan-ly-nhan-vien/img/,hd_12_nut_chinh_sua.png,Nút Chỉnh sửa trên màn hình chi tiết nhân viên,sua-nhan-vien,x
+docs/02-quan-ly-nhan-vien/img/,hd_13_man_hinh_sua.png,Màn hình Chỉnh sửa nhân viên,sua-nhan-vien,x
+docs/02-quan-ly-nhan-vien/img/,hd_14_them_vai_tro_sua.png,Nút Thêm vai trò và đơn vị quản lý ở màn hình sửa,sua-nhan-vien,x
+docs/02-quan-ly-nhan-vien/img/,hd_11_lich_su_lam_viec.png,Thẻ Lịch sử làm việc trên màn hình chi tiết nhân viên,dieu-chuyen,x
+docs/02-quan-ly-nhan-vien/img/,hd_15_nut_dieu_chuyen.png,Nút Điều chuyển ở cột Thao tác,dieu-chuyen,x
+docs/02-quan-ly-nhan-vien/img/,hd_16_man_hinh_dieu_chuyen.png,Màn hình Điều chuyển nhân viên,dieu-chuyen,x
+docs/02-quan-ly-nhan-vien/img/,hd_17_xac_nhan_dieu_chuyen.png,Nút Điều chuyển trên màn hình Điều chuyển nhân viên,dieu-chuyen,x
+docs/02-quan-ly-nhan-vien/img/,hd_18_nut_khoa.png,Nút Khóa tài khoản trên màn hình chi tiết nhân viên,khoa-tai-khoan,x
+docs/02-quan-ly-nhan-vien/img/,hd_19_xac_nhan_khoa.png,Hộp thoại xác nhận khoá tài khoản,khoa-tai-khoan,x
+docs/02-quan-ly-nhan-vien/img/,hd_20_nut_mo_khoa.png,Nút Mở khóa tài khoản,khoa-tai-khoan,x
+docs/02-quan-ly-nhan-vien/img/,hd_21_nut_chuc_danh.png,Nút Quản lý chức danh trên màn hình danh sách nhân viên,quan-ly-chuc-danh,x
+docs/02-quan-ly-nhan-vien/img/,hd_22_man_hinh_chuc_danh.png,Màn hình Quản lý chức danh,quan-ly-chuc-danh,x
+docs/02-quan-ly-nhan-vien/img/,hd_23_nut_them_chuc_danh.png,Nút Thêm mới trên màn hình Quản lý chức danh,quan-ly-chuc-danh,x
+docs/02-quan-ly-nhan-vien/img/,hd_24_sua_chuc_danh.png,Biểu tượng Sửa chức danh ở cột Hành động,quan-ly-chuc-danh,x
+docs/02-quan-ly-nhan-vien/img/,hd_25_nut_nhap_excel.png,Nút Nhập từ excel trên màn hình danh sách nhân viên,nhap-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_26_man_hinh_nhap.png,Màn hình Nhập nhân viên từ file excel,nhap-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_27_tai_file_mau.png,Nút Tải về file mẫu,nhap-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_28_keo_tha_file.png,Vùng kéo thả tệp,nhap-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_29_xac_nhan_nhap.png,Nút Xác nhận nhập,nhap-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_30_lich_su_nhap.png,Thẻ Lịch sử nhập,nhap-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_31_nut_xuat_excel.png,Nút Xuất Excel trên màn hình danh sách nhân viên,xuat-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_32_man_hinh_xuat.png,Màn hình Xuất excel danh sách nhân viên,xuat-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_33_nut_xuat_file.png,Nút Xuất file excel,xuat-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_34_cap_nhat_trang_thai.png,Nút Cập nhật trạng thái ở mục Lịch sử xuất excel,xuat-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_35_tai_xuong.png,Nút Tải xuống ở cột Hành động,xuat-excel,x
+docs/02-quan-ly-nhan-vien/img/,hd_36_nut_dong_bo_hrm.png,Nút Đồng bộ nhân sự HRM trên màn hình danh sách nhân viên,dong-bo-hrm,x
+docs/02-quan-ly-nhan-vien/img/,hd_37_hop_dong_bo.png,Hộp Đồng bộ nhân sự HRM,dong-bo-hrm,x
+docs/02-quan-ly-nhan-vien/img/,hd_38_lich_su_dong_bo.png,"Màn hình Đồng bộ từ HRM, thẻ Lịch sử đồng bộ",dong-bo-hrm,x
+docs/02-quan-ly-nhan-vien/img/,hd_39_chi_tiet_phien.png,Thông tin một phiên đồng bộ,dong-bo-hrm,x
+docs/02-quan-ly-nhan-vien/img/,hd_40_dong_bo_ngay.png,Hộp Đồng bộ dữ liệu HRM với lựa chọn Nhân sự hoặc Đơn vị,dong-bo-hrm,x
+docs/02-quan-ly-nhan-vien/img/,hd_41_trang_thai_dang_nhap.png,Màn hình Trạng thái đăng nhập,trang-thai-dang-nhap,x
+docs/02-quan-ly-nhan-vien/img/,hd_42_loc_bi_khoa.png,Danh sách lọc theo trạng thái Bị khóa,trang-thai-dang-nhap,x
+docs/02-quan-ly-nhan-vien/img/,hd_43_chi_tiet_phien.png,Màn hình Chi tiết phiên đăng nhập,trang-thai-dang-nhap,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_00_menu.png,Đường dẫn vào nhóm chức năng Nhân viên,khai-bao-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_02_nut_them_ca.png,Nút Thêm ca làm việc,khai-bao-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_03_man_hinh_them_ca.png,Màn hình Thêm ca làm việc,khai-bao-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_04_nut_luu_ca.png,Nút Xác nhận trên màn hình Thêm ca làm việc,khai-bao-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_05_nut_sua_ca.png,Biểu tượng Sửa ở cột Hành động,sua-xoa-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_06_man_hinh_sua_ca.png,Màn hình Cập nhật ca làm việc,sua-xoa-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_07_ngung_hoat_dong.png,Nút chọn Ngừng hoạt động ở trường Trạng thái,sua-xoa-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_08_nut_xoa_ca.png,Biểu tượng Xoá ở cột Hành động,sua-xoa-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_09_nut_cau_hinh.png,Nút mở màn hình Cấu hình chấm công,cau-hinh-cham-cong,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_10_man_hinh_cau_hinh.png,Màn hình Cấu hình chấm công,cau-hinh-cham-cong,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_11_man_hinh_lich.png,Màn hình Lịch làm việc,xep-lich,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_12_man_hinh_them_lich.png,Màn hình Thêm lịch làm việc,xep-lich,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_13_cau_hinh_ca.png,Vùng Cấu hình ca làm việc với các thứ trong tuần,xep-lich,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_18_nut_huy_lich.png,Nút Huỷ lịch trên màn hình Lịch làm việc,huy-lich,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_14_man_hinh_huy_lich.png,Màn hình Huỷ lịch làm việc,huy-lich,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_15_pham_vi_huy.png,Hai lựa chọn phạm vi huỷ lịch,huy-lich,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_16_man_hinh_bao_cao.png,Màn hình Báo cáo chốt ca,bao-cao-chot-ca,x
+docs/03a-quan-ly-ca-lich-lam-viec/img/,hd_17_chi_tiet_bao_cao.png,Báo cáo chi tiết của một ca,bao-cao-chot-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_00_menu.png,Đường dẫn vào chức năng Ca làm việc,xem-ca-trong-ngay,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_01_man_hinh_ca.png,Màn hình Ca làm việc với các thẻ ca trong ngày,xem-ca-trong-ngay,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_02_nut_xem_bao_cao.png,Nút Xem báo cáo trên thẻ ca,xem-ca-trong-ngay,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_01_man_hinh_ca.png,Màn hình Ca làm việc với các thẻ ca trong ngày,cham-cong,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_03_nut_cham_cong_den.png,Nút Chấm công đến trên thẻ ca,cham-cong,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_04_nut_cham_cong_ve.png,Nút Chấm công về trên thẻ ca,cham-cong,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_05_nut_mo_ca.png,Nút Mở ca trên thẻ ca,mo-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_06_man_hinh_mo_ca.png,Màn hình Mở ca làm việc,mo-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_07_nut_xac_nhan_mo_ca.png,Nút Mở ca trên màn hình Mở ca làm việc,mo-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_08_nut_chot_ca.png,Nút Chốt ca trên thẻ ca,chot-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_09_man_hinh_chot_ca.png,Màn hình Chốt ca đang mở,chot-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_10_nut_tam_chot.png,Nút Tạm chốt,chot-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_11_ket_qua_doi_soat.png,Kết quả đối soát sau khi tạm chốt,chot-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_12_ly_do_chenh_lech.png,Ô Lý do chênh lệch,chot-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_13_nut_xac_nhan_chot.png,Nút Xác nhận chốt ca,chot-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_14_bao_cao_ca.png,Báo cáo ca ở phần dưới màn hình Ca làm việc,xem-bao-cao-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_02_nut_xem_bao_cao.png,Nút Xem báo cáo trên thẻ ca,xem-bao-cao-ca,x
+docs/03b-ca-lam-viec-nhan-vien/img/,hd_15_nut_in_chot_ca.png,Nút In chốt ca trên thẻ ca,xem-bao-cao-ca,x
+docs/04-1-canh-bao-ton-kho/img/,hd_01_man_hinh_canh_bao.png,Màn hình Cảnh báo tồn kho khi mới mở,theo-doi-canh-bao,x
+docs/04-1-canh-bao-ton-kho/img/,hd_02_chon_diem_ban.png,Chọn điểm bán hoặc kho cần xem,theo-doi-canh-bao,x
+docs/04-1-canh-bao-ton-kho/img/,hd_03_nhom_canh_bao.png,Chọn nhóm cảnh báo Hết hàng,theo-doi-canh-bao,x
+docs/04-1-canh-bao-ton-kho/img/,hd_05_tao_yeu_cau_nhap_hang.png,Tạo yêu cầu nhập hàng từ các sản phẩm đã chọn,theo-doi-canh-bao,x
+docs/04-1-canh-bao-ton-kho/img/,hd_06_nut_cai_dat_canh_bao.png,Nút Cài đặt cảnh báo trên màn hình Cảnh báo tồn kho,cau-hinh-dinh-muc,x
+docs/04-1-canh-bao-ton-kho/img/,hd_07_chon_to_chuc.png,Chọn tổ chức hoặc điểm bán cần cài đặt,cau-hinh-dinh-muc,x
+docs/04-1-canh-bao-ton-kho/img/,hd_08_cai_dat_nhanh.png,Thẻ Cài đặt nhanh với ngưỡng Min và Max,cau-hinh-dinh-muc,x
+docs/04-1-canh-bao-ton-kho/img/,hd_10_theo_tung_san_pham.png,Thêm sản phẩm cần cài ngưỡng riêng,cau-hinh-dinh-muc,x
+docs/04-1-canh-bao-ton-kho/img/,hd_11_luu_cai_dat.png,Nhập ngưỡng riêng cho từng sản phẩm rồi lưu,cau-hinh-dinh-muc,x
+docs/04-1-canh-bao-ton-kho/img/,hd_12_da_cai_dat.png,Danh sách cấu hình đã cài đặt,cau-hinh-dinh-muc,x
+docs/04-1-canh-bao-ton-kho/img/,hd_13_nut_import_excel.png,Nút Import Excel ở thẻ Theo từng sản phẩm,nhap-cau-hinh-excel,x
+docs/04-1-canh-bao-ton-kho/img/,hd_14_man_hinh_import.png,Màn hình Import cấu hình cảnh báo tồn,nhap-cau-hinh-excel,x
+docs/04-1-canh-bao-ton-kho/img/,hd_15_chon_tep_excel.png,Chọn tệp Excel đã điền để nạp lên,nhap-cau-hinh-excel,x
+docs/04-1-canh-bao-ton-kho/img/,hd_16_ket_qua_import.png,Kết quả nạp tệp và danh sách dòng lỗi,nhap-cau-hinh-excel,x
+docs/04-1-canh-bao-ton-kho/img/,hd_17_the_canh_bao_het_han.png,Thẻ Cảnh báo hết hạn với danh sách cấu hình,canh-bao-han-su-dung,x
+docs/04-1-canh-bao-ton-kho/img/,hd_18_nut_them_cau_hinh.png,Nút Thêm cấu hình,canh-bao-han-su-dung,x
+docs/04-1-canh-bao-ton-kho/img/,hd_19_nhap_cau_hinh_han.png,Nhập tên cấu hình và số ngày cảnh báo,canh-bao-han-su-dung,x
+docs/04-1-canh-bao-ton-kho/img/,hd_20_pham_vi_khu_vuc.png,Chọn phạm vi khu vực áp dụng,canh-bao-han-su-dung,x
+docs/04-1-canh-bao-ton-kho/img/,hd_21_nut_de_xuat_nhap_hang.png,Nút Đề xuất nhập hàng,de-xuat-nhap-hang,x
+docs/04-1-canh-bao-ton-kho/img/,hd_22_chon_diem_ban_de_xuat.png,Chọn điểm bán cần tính đề xuất,de-xuat-nhap-hang,x
+docs/04-1-canh-bao-ton-kho/img/,hd_23_so_ngay_du_phong.png,Nhập số ngày dự phòng,de-xuat-nhap-hang,x
+docs/04-1-canh-bao-ton-kho/img/,hd_24_ket_qua_tinh_goi_y.png,Kết quả tính gợi ý nhập hàng,de-xuat-nhap-hang,x
+docs/04-1-canh-bao-ton-kho/img/,hd_26_danh_sach_phieu_de_xuat.png,Màn hình danh sách Phiếu đề xuất đặt hàng,theo-doi-phieu-tu-dong,x
+docs/04-1-canh-bao-ton-kho/img/,hd_27_the_tao_tu_dong.png,Thẻ Tạo tự động dưới mã phiếu,theo-doi-phieu-tu-dong,x
+docs/04-2-ton-kho-dau-ky/img/,hd_02_nut_khai_bao.png,Nút Khai báo tồn đầu kỳ,tai-mau-va-chuan-bi,x
+docs/04-2-ton-kho-dau-ky/img/,hd_03_man_hinh_khai_bao.png,Màn hình khai báo với mục Tải file mẫu,tai-mau-va-chuan-bi,x
+docs/04-2-ton-kho-dau-ky/img/,hd_04_vung_nap_tep.png,Vùng nạp tệp Excel đã điền,tai-mau-va-chuan-bi,x
+docs/04-2-ton-kho-dau-ky/img/,hd_02_nut_khai_bao.png,Nút Khai báo tồn đầu kỳ,khai-bao-ton-dau-ky,x
+docs/04-2-ton-kho-dau-ky/img/,hd_04_vung_nap_tep.png,Vùng nạp tệp Excel đã điền,khai-bao-ton-dau-ky,x
+docs/04-2-ton-kho-dau-ky/img/,hd_05_xem_truoc.png,Bảng xem trước dữ liệu khai báo tồn kho đầu kỳ,khai-bao-ton-dau-ky,x
+docs/04-2-ton-kho-dau-ky/img/,hd_06_sua_dong.png,Sửa một dòng trong bản xem trước,khai-bao-ton-dau-ky,x
+docs/04-2-ton-kho-dau-ky/img/,hd_07_ghi_chu_phieu.png,Ô ghi chú phiếu nhập,khai-bao-ton-dau-ky,x
+docs/04-2-ton-kho-dau-ky/img/,hd_08_nut_tao_phieu.png,Nút Tạo phiếu nhập kho đầu kỳ,khai-bao-ton-dau-ky,x
+docs/04-2-ton-kho-dau-ky/img/,hd_01_man_hinh_ton_dau_ky.png,Danh sách lượt khai báo tồn kho đầu kỳ,tra-cuu-luot-khai-bao,x
+docs/04-2-ton-kho-dau-ky/img/,hd_09_loc_danh_sach.png,Lọc danh sách lượt khai báo,tra-cuu-luot-khai-bao,x
+docs/04-2-ton-kho-dau-ky/img/,hd_10_nut_xem.png,Nút Xem ở cột Thao tác,tra-cuu-luot-khai-bao,x
+docs/04-2-ton-kho-dau-ky/img/,hd_11_san_pham_da_khai_bao.png,Danh sách sản phẩm đã khai báo,tra-cuu-luot-khai-bao,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_01_man_hinh_xuat_nhap.png,Màn hình Lịch sử xuất nhập kho,tra-cuu-phieu,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_03_the_phieu_xuat.png,Chọn thẻ Phiếu xuất kho,tra-cuu-phieu,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_04_chon_diem_ban.png,Chọn điểm bán hoặc kho cần tra,tra-cuu-phieu,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_05_thong_ke_nguon.png,Khối thống kê theo nguồn nhập,tra-cuu-phieu,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_06_mo_chi_tiet.png,Mở chi tiết một phiếu từ danh sách,tra-cuu-phieu,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_07_nut_nhap_kho.png,Nút Nhập kho,lap-phieu-nhap-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_08_thong_tin_phieu_nhap.png,Khối thông tin phiếu nhập kho,lap-phieu-nhap-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_09_them_san_pham.png,Tìm và thêm sản phẩm vào phiếu,lap-phieu-nhap-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_10_dong_hang_nhap.png,"Nhập số lượng, giá và lô cho từng dòng hàng",lap-phieu-nhap-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_11_bang_tinh_chi_phi.png,Bảng tính chi phí của phiếu nhập,lap-phieu-nhap-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_12_nut_ghi_so_nhap.png,Nút Nhập kho ở cuối màn hình phiếu,lap-phieu-nhap-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_13_nut_xuat_kho.png,Nút Xuất huỷ hàng trên màn hình Xuất nhập kho,xuat-huy-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_14_thong_tin_phieu_xuat.png,Màn hình Phiếu xuất huỷ,xuat-huy-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_15_them_san_pham_xuat.png,Chọn sản phẩm và lô cần huỷ,xuat-huy-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_17_nut_ghi_so_xuat.png,Nút Lưu nháp của phiếu xuất huỷ,xuat-huy-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_18_nut_dieu_chinh.png,Nút Điều chỉnh phiếu ở chi tiết phiếu nhập,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_19_man_hinh_dieu_chinh.png,Màn hình Điều chỉnh phiếu nhập đã ghi sổ,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_20_sua_so_luong.png,Nhập số lượng mới cho dòng hàng,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_21_ly_do_dieu_chinh.png,Ô Lý do điều chỉnh,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_22_nut_lap_chung_tu.png,Nút Lập chứng từ điều chỉnh SL,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_23_doi_kho.png,Chọn kho mới cho dòng hàng,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_24_sua_ghi_chu.png,Sửa ghi chú phiếu,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_25_lich_su_dieu_chinh.png,Lịch sử điều chỉnh của phiếu,sua-phieu-da-ghi-so,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_26_chi_tiet_phieu_nhap.png,Chi tiết phiếu nhập kho đã ghi sổ,huy-phieu-nhap,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_27_nut_huy_phieu.png,Nút Huỷ phiếu,huy-phieu-nhap,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_28_nut_chuyen_kho.png,Nút Chuyển kho,lap-phieu-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_29_thong_tin_chuyen_kho.png,Khối thông tin phiếu chuyển kho,lap-phieu-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_30_them_hang_chuyen.png,Thêm hàng vào phiếu chuyển kho,lap-phieu-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_31_bang_tinh_gia_tri.png,Bảng tính giá trị phiếu chuyển,lap-phieu-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_32_nut_tao_phieu_chuyen.png,Nút Tạo phiếu,lap-phieu-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_33_mo_phieu_xac_nhan.png,Mở phiếu chuyển kho cần xác nhận,xac-nhan-nhan-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_34_man_hinh_xac_nhan.png,Màn hình Xác nhận phiếu nhập kho mở từ phiếu chuyển kho,xac-nhan-nhan-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_35_so_luong_nhan.png,Nhập số lượng thực nhận cho từng dòng hàng,xac-nhan-nhan-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_36_nut_xac_nhan.png,Nút Xác nhận,xac-nhan-nhan-hang,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_02_man_hinh_chuyen_kho.png,Màn hình Chuyển kho,theo-doi-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_37_bo_loc_chuyen_kho.png,Bộ lọc trên màn hình Chuyển kho,theo-doi-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_38_the_tong_hop.png,Ba thẻ số tổng hợp phiếu chuyển kho,theo-doi-chuyen-kho,x
+docs/04-3-nhap-xuat-chuyen-kho/img/,hd_39_chi_tiet_chuyen_kho.png,Mở chi tiết một phiếu chuyển kho,theo-doi-chuyen-kho,x
+docs/04-4-kiem-kho/img/,hd_01_man_hinh_kiem_kho.png,Màn hình Kiểm kho,mo-phien-kiem-kho,x
+docs/04-4-kiem-kho/img/,hd_02_chon_diem_ban.png,Chọn điểm bán trước khi mở phiên,mo-phien-kiem-kho,x
+docs/04-4-kiem-kho/img/,hd_03_nut_mo_phien.png,Nút Mở phiên kiểm kho,mo-phien-kiem-kho,x
+docs/04-4-kiem-kho/img/,hd_04_man_hinh_phien.png,Màn hình phiên kiểm kho vừa mở,mo-phien-kiem-kho,x
+docs/04-4-kiem-kho/img/,hd_05_thong_tin_phieu_kiem.png,Khối thông tin phiếu kiểm kho,nhap-so-dem,x
+docs/04-4-kiem-kho/img/,hd_06_them_san_pham_kiem.png,Thêm sản phẩm vào phiếu kiểm,nhap-so-dem,x
+docs/04-4-kiem-kho/img/,hd_07_nhap_so_dem.png,Nhập số lượng thực đếm,nhap-so-dem,x
+docs/04-4-kiem-kho/img/,hd_08_dem_theo_lo.png,Đếm theo lô và serial,nhap-so-dem,x
+docs/04-4-kiem-kho/img/,hd_09_ly_do_chenh_lech.png,Chọn lý do chênh lệch,nhap-so-dem,x
+docs/04-4-kiem-kho/img/,hd_10_nut_luu_thong_tin.png,Nút Lưu thông tin,nhap-so-dem,x
+docs/04-4-kiem-kho/img/,hd_11_nut_xac_nhan_dem.png,Nút Xác nhận đếm,nhap-so-dem,x
+docs/04-4-kiem-kho/img/,hd_12_nut_tai_mau.png,Nút Tải mẫu,nhap-so-dem-excel,x
+docs/04-4-kiem-kho/img/,hd_13_nut_nhap_excel.png,Nút Nhập từ Excel,nhap-so-dem-excel,x
+docs/04-4-kiem-kho/img/,hd_14_man_hinh_nhap_excel.png,Màn hình Nhập số đếm từ Excel,nhap-so-dem-excel,x
+docs/04-4-kiem-kho/img/,hd_15_nut_nhap_du_lieu.png,Nút Nhập dữ liệu,nhap-so-dem-excel,x
+docs/04-4-kiem-kho/img/,hd_16_mo_chi_tiet_phien.png,Mở chi tiết phiên kiểm kho,dieu-hanh-va-chot-phien,x
+docs/04-4-kiem-kho/img/,hd_04_man_hinh_phien.png,Màn hình phiên kiểm kho,dieu-hanh-va-chot-phien,x
+docs/04-4-kiem-kho/img/,hd_17_nut_dieu_hanh.png,Các nút điều hành phiên,dieu-hanh-va-chot-phien,x
+docs/04-4-kiem-kho/img/,hd_18_nut_chot_phien.png,Nút Chốt phiên,dieu-hanh-va-chot-phien,x
+docs/04-4-kiem-kho/img/,hd_19_bang_tong_hop.png,Bảng tổng hợp chênh lệch trước khi chốt,dieu-hanh-va-chot-phien,x
+docs/04-4-kiem-kho/img/,hd_20_nut_xac_nhan_chot.png,Nút Xác nhận chốt phiên,dieu-hanh-va-chot-phien,x
+docs/04-4-kiem-kho/img/,hd_21_ghi_no_nhan_vien.png,Màn hình ghi nợ nhân viên,dieu-hanh-va-chot-phien,x
+docs/04-4-kiem-kho/img/,hd_22_loc_danh_sach_phien.png,Lọc danh sách phiên kiểm kho,tra-cuu-va-xuat-bao-cao,x
+docs/04-4-kiem-kho/img/,hd_23_the_phieu_kiem.png,Thẻ Phiếu kiểm kho,tra-cuu-va-xuat-bao-cao,x
+docs/04-4-kiem-kho/img/,hd_24_phieu_gop.png,Thẻ Phiếu kiểm kho gộp của phiên đã chốt,tra-cuu-va-xuat-bao-cao,x
+docs/04-4-kiem-kho/img/,hd_25_nut_xuat_excel.png,Nút Xuất excel chênh lệch,tra-cuu-va-xuat-bao-cao,x
+docs/04-5-quan-ly-ton-kho/img/,hd_01_man_hinh_tong_quan.png,Màn hình Tổng quan kho,xem-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_03_chon_kho.png,Chọn kho hoặc điểm bán cần xem,xem-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_04_the_so_ton_kho.png,Ba thẻ số tổng hợp tồn kho,xem-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_05_loc_danh_muc.png,Lọc danh sách tồn kho theo danh mục,xem-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_06_cot_lo_serial.png,Bảng tồn kho với cột Lô / Serial,xem-ton-theo-lo,x
+docs/04-5-quan-ly-ton-kho/img/,hd_07_mo_danh_sach_lo.png,Bấm mở danh sách lô của sản phẩm,xem-ton-theo-lo,x
+docs/04-5-quan-ly-ton-kho/img/,hd_08_danh_sach_lo.png,Danh sách lô còn tồn kèm hạn sử dụng,xem-ton-theo-lo,x
+docs/04-5-quan-ly-ton-kho/img/,hd_09_the_the_kho.png,Thẻ Thẻ kho trên màn hình Xuất nhập kho,xem-the-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_10_chon_kho_the_kho.png,Chọn kho cần xem thẻ kho,xem-the-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_11_chon_san_pham.png,Chọn sản phẩm cần xem thẻ kho,xem-the-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_12_chi_tieu_the_kho.png,Bốn chỉ tiêu tổng của thẻ kho,xem-the-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_13_thong_ke_nguon.png,Khối thống kê theo nguồn nhập,thong-ke-nhap-xuat,x
+docs/04-5-quan-ly-ton-kho/img/,hd_12_chi_tieu_the_kho.png,Biến động tồn kho theo thời gian ở thẻ kho,thong-ke-nhap-xuat,x
+docs/04-5-quan-ly-ton-kho/img/,hd_05_loc_danh_muc.png,Bộ lọc trước khi xuất Excel,xuat-excel-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_14_nut_xuat_excel.png,Nút Xuất excel,xuat-excel-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_15_man_hinh_xuat_excel.png,Màn hình xuất Excel danh sách tồn kho,xuat-excel-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_16_nut_xuat_file.png,Nút Xuất file excel,xuat-excel-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_17_lich_su_xuat_excel.png,Khối Lịch sử xuất excel và nút Tải xuống,xuat-excel-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_18_nhom_sap_het_han.png,Nhóm cảnh báo Sắp hết hạn,chuyen-lo-sang-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_19_nut_xem_lo.png,Nút Xem ở cột Lô / Serial,chuyen-lo-sang-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_20_chon_lo_chuyen_xa.png,Chọn lô cần chuyển sang hàng xả kho,chuyen-lo-sang-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_21_chuyen_nhieu_san_pham.png,Chuyển nhiều sản phẩm sang hàng xả kho,chuyen-lo-sang-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_02_man_hinh_hang_xa_kho.png,Màn hình Hàng xả kho,quan-ly-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_22_chon_pham_vi_xa_kho.png,"Chọn phạm vi tỉnh, xã, điểm bán",quan-ly-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_23_tim_hang_xa_kho.png,Tìm kiếm trong danh sách hàng xả kho,quan-ly-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_24_nut_bo_khoi_hang_xa.png,Nút Bỏ khỏi hàng xả,quan-ly-hang-xa-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_25_nut_chot_ton_kho.png,Nút Chốt tồn kho,chot-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_26_man_hinh_chot_ton_kho.png,Màn hình Chốt tồn kho theo tháng,chot-ton-kho,x
+docs/04-5-quan-ly-ton-kho/img/,hd_40_nut_lo_uu_tien.png,Nút Quản lý lô ưu tiên bán trên màn hình Tổng quan kho,lo-uu-tien-ban,x
+docs/04-5-quan-ly-ton-kho/img/,hd_41_man_hinh_lo_uu_tien.png,Màn hình Quản lý lô ưu tiên bán hàng,lo-uu-tien-ban,x
+docs/04-5-quan-ly-ton-kho/img/,hd_42_dat_thu_tu_lo.png,"Danh sách lô của một sản phẩm, chọn lô ưu tiên và nút Lưu",lo-uu-tien-ban,x
+docs/06-hoa-don-dien-tu/img/,hd_10_ket_noi_danh_sach.png,Màn hình Kết nối hóa đơn điện tử với bảng Kết nối theo đơn vị,ket-noi-hoa-don-dien-tu,x
+docs/06-hoa-don-dien-tu/img/,hd_11_nut_ket_noi.png,Nút Kết nối ở cột Thao tác của đơn vị chưa kết nối,ket-noi-hoa-don-dien-tu,x
+docs/06-hoa-don-dien-tu/img/,hd_12_chon_mau_luu.png,"Màn hình Kết nối hóa đơn điện tử của một đơn vị, chọn Mẫu hóa đơn rồi bấm Lưu kết nối",ket-noi-hoa-don-dien-tu,x
+docs/06-hoa-don-dien-tu/img/,hd_20_chinh_sach_danh_sach.png,Màn hình Chính sách phát hành hóa đơn,chinh-sach-phat-hanh,x
+docs/06-hoa-don-dien-tu/img/,hd_21_nut_them_chinh_sach.png,Nút Thêm chính sách ở góc trên bên phải,chinh-sach-phat-hanh,x
+docs/06-hoa-don-dien-tu/img/,hd_22_form_chinh_sach.png,Màn hình Thêm chính sách phát hành với các trường của hóa đơn tổng,chinh-sach-phat-hanh,x
+docs/06-hoa-don-dien-tu/img/,hd_30_theo_doi_danh_sach.png,"Màn hình Theo dõi hóa đơn điện tử, thẻ Phát hành bán lẻ",theo-doi-hoa-don,x
+docs/06-hoa-don-dien-tu/img/,hd_31_bo_loc.png,Ô tìm kiếm và các ô lọc của màn hình Theo dõi hóa đơn điện tử,theo-doi-hoa-don,x
+docs/06-hoa-don-dien-tu/img/,hd_32_tai_pdf.png,Nút Tải PDF ở cột Thao tác của hóa đơn đã phát hành,theo-doi-hoa-don,x
+docs/06-hoa-don-dien-tu/img/,hd_40_nut_xuat_hd.png,Nút Xuất HĐ trên dòng hóa đơn Lỗi phát hành,xu-ly-hoa-don-loi,x
+docs/06-hoa-don-dien-tu/img/,hd_41_sua_thong_tin.png,Màn hình Sửa thông tin và xuất HĐ với Nguyên nhân lỗi ở đầu,xu-ly-hoa-don-loi,x
+docs/06-hoa-don-dien-tu/img/,hd_50_nut_chi_tiet.png,Nút Chi tiết ở cột Thao tác,xem-chi-tiet-hoa-don,x
+docs/06-hoa-don-dien-tu/img/,hd_51_chi_tiet_thong_tin.png,Màn hình chi tiết hóa đơn với khối Thông tin hóa đơn,xem-chi-tiet-hoa-don,x
+docs/06-hoa-don-dien-tu/img/,hd_52_chuoi_chung_tu.png,Khối Chuỗi chứng từ liên quan và Lịch sử xử lý,xem-chi-tiet-hoa-don,x
+docs/06-hoa-don-dien-tu/img/,hd_60_nut_dieu_chinh.png,Nút Điều chỉnh và Thay thế ở góc trên bên phải màn hình chi tiết hóa đơn,dieu-chinh-thay-the,x
+docs/06-hoa-don-dien-tu/img/,hd_61_form_dieu_chinh.png,"Màn hình Điều chỉnh hóa đơn với Loại điều chỉnh, Mã nguyên nhân và Lý do",dieu-chinh-thay-the,x
+docs/06-hoa-don-dien-tu/img/,hd_70_hoa_don_tong.png,Màn hình Hóa đơn tổng cuối ngày,hoa-don-tong-cuoi-ngay,x
+docs/06-hoa-don-dien-tu/img/,hd_71_don_da_gop.png,Danh sách đơn đã gộp khi bung một dòng hóa đơn tổng,hoa-don-tong-cuoi-ngay,x
+docs/06-hoa-don-dien-tu/img/,hd_72_phat_hanh_ngay.png,Nút Phát hành ngay trên dòng hóa đơn tổng Chờ phát hành,hoa-don-tong-cuoi-ngay,x
+docs/06-hoa-don-dien-tu/img/,hd_80_yeu_cau_cua_khach.png,Màn hình Yêu cầu xuất hóa đơn của khách,yeu-cau-cua-khach,x
+docs/06-hoa-don-dien-tu/img/,hd_81_thu_lai.png,Nút Thử lại trên dòng yêu cầu Lỗi,yeu-cau-cua-khach,x
+docs/06-hoa-don-dien-tu/img/,hd_90_dieu_chinh_danh_sach.png,Màn hình Hóa đơn điều chỉnh,hoa-don-dieu-chinh-tra-doi,x
+docs/06-hoa-don-dien-tu/img/,hd_91_thu_lai_dong.png,Nút Thử lại và Đóng trên dòng chứng từ Lỗi,hoa-don-dieu-chinh-tra-doi,x
+docs/07-1-cau-hinh-chung/img/,hd_02_the_lam_tron_tien.png,Thẻ Cấu hình làm tròn tiền với nút Sửa được khoanh,lam-tron-tien,x
+docs/07-1-cau-hinh-chung/img/,hd_03_nhap_lam_tron_tien.png,Ô Đơn vị làm tròn và ô Phương thức làm tròn được khoanh trên màn hình Cấu hình làm tròn tiền,lam-tron-tien,x
+docs/07-1-cau-hinh-chung/img/,hd_04_luu_lam_tron_tien.png,Nút Lưu cấu hình trên màn hình Cấu hình làm tròn tiền được khoanh,lam-tron-tien,x
+docs/07-1-cau-hinh-chung/img/,hd_05_the_lam_tron_so_luong.png,Thẻ Cấu hình làm tròn số lượng với công tắc và nút Sửa được khoanh,lam-tron-so-luong,x
+docs/07-1-cau-hinh-chung/img/,hd_06_nhap_lam_tron_so_luong.png,"Ô Đơn vị làm tròn, ô Phương thức làm tròn và nút Lưu cấu hình được khoanh",lam-tron-so-luong,x
+docs/07-1-cau-hinh-chung/img/,hd_07_the_tien_te.png,Thẻ Cấu hình tiền tệ với công tắc và nút Sửa được khoanh,tien-te,x
+docs/07-1-cau-hinh-chung/img/,hd_08_nhap_tien_te.png,"Ô Chọn loại tiền tệ, ô Mô tả và nút Lưu cấu hình được khoanh",tien-te,x
+docs/07-1-cau-hinh-chung/img/,hd_09_the_vat_mac_dinh.png,Thẻ Cấu hình VAT mặc định với công tắc và nút Sửa được khoanh,vat-mac-dinh,x
+docs/07-1-cau-hinh-chung/img/,hd_10_nhap_vat_mac_dinh.png,Ô Chọn thuế suất VAT và nút Lưu cấu hình được khoanh,vat-mac-dinh,x
+docs/07-1-cau-hinh-chung/img/,hd_11_the_tu_dong_dang_xuat.png,Thẻ Cấu hình Tự động đăng xuất với công tắc và nút Sửa được khoanh,tu-dong-dang-xuat,x
+docs/07-1-cau-hinh-chung/img/,hd_12_nhap_tu_dong_dang_xuat.png,Ô Thời gian chờ tự động đăng xuất và nút Lưu cấu hình được khoanh,tu-dong-dang-xuat,x
+docs/07-2-cau-hinh-kho/img/,hd_01_danh_sach_khoa_kho.png,Nút Thêm cấu hình khoá kho ở góc trên bên phải bảng danh sách,them-cau-hinh-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_02_khoa_kho_pham_vi.png,Thẻ Phạm vi áp dụng với bộ chọn đơn vị được khoanh,them-cau-hinh-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_03_khoa_kho_danh_muc.png,Nút chọn Theo danh mục và ô Tìm kiếm danh mục được khoanh,them-cau-hinh-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_04_khoa_kho_sku.png,Nút chọn Theo SKU và ô Tìm mã SKU hoặc tên sản phẩm được khoanh,them-cau-hinh-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_05_khoa_kho_ly_do.png,Ô Lý do khoá kho và nút Áp dụng khoá kho được khoanh,them-cau-hinh-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_06_khoa_kho_hanh_dong.png,Nút Xem chi tiết và nút Bỏ khoá ở cột Hành động được khoanh,xem-va-bo-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_07_khoa_kho_chi_tiet.png,Màn hình Chi tiết cấu hình khoá kho với nút Bỏ khoá được khoanh,xem-va-bo-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_08_khoa_kho_xac_nhan_bo_khoa.png,Hộp xác nhận Bỏ khoá cấu hình này?,xem-va-bo-khoa-kho,x
+docs/07-2-cau-hinh-kho/img/,hd_20_ban_ton_kho_am.png,Ô Tên cấu hình và công tắc kích hoạt được khoanh,ban-ton-kho-am,x
+docs/07-2-cau-hinh-kho/img/,hd_21_ban_ton_kho_am_pham_vi.png,Ô Áp dụng cho và nút Lưu cấu hình được khoanh,ban-ton-kho-am,x
+docs/07-2-cau-hinh-kho/img/,hd_40_danh_sach_canh_bao_het_han.png,Ô Tìm SKU / ngành hàng và nút Thêm cấu hình được khoanh,them-canh-bao-het-han,x
+docs/07-2-cau-hinh-kho/img/,hd_42_canh_bao_them_toan_bo.png,"Ô Tên cấu hình, ô Số ngày cảnh báo chung và ô Đối tượng áp dụng được khoanh",them-canh-bao-het-han,x
+docs/07-2-cau-hinh-kho/img/,hd_43_canh_bao_nganh_hang.png,Ô Ngành hàng được khoanh trên màn hình thêm cấu hình,them-canh-bao-het-han,x
+docs/07-2-cau-hinh-kho/img/,hd_44_canh_bao_sku.png,Ô Tìm theo tên / SKU / barcode được khoanh,them-canh-bao-het-han,x
+docs/07-2-cau-hinh-kho/img/,hd_45_canh_bao_pham_vi_khu_vuc.png,Thẻ Phạm vi khu vực và nút Lưu được khoanh,them-canh-bao-het-han,x
+docs/07-2-cau-hinh-kho/img/,hd_40_danh_sach_canh_bao_het_han.png,Ô Tìm SKU / ngành hàng và nút Thêm cấu hình được khoanh,quan-ly-canh-bao-het-han,x
+docs/07-2-cau-hinh-kho/img/,hd_41_canh_bao_sua_nhanh.png,"Ô Số ngày cảnh báo, công tắc Kích hoạt và nút Xóa trên cùng một dòng được khoanh",quan-ly-canh-bao-het-han,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_01_cau_hinh_don_hang.png,Hai công tắc Cấu hình đơn đổi trả và Cấu hình ngưỡng hoàn trả bất thường được khoanh,cau-hinh-don-hang,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_02_don_hang_o_nhap.png,Ô Giới hạn thời gian trả hàng và ô Số tiền hoàn trả lớn hơn hoặc bằng được khoanh,cau-hinh-don-hang,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_20_in_hoa_don.png,Ô Tiêu đề hoá đơn và ô Nội dung cuối hoá đơn được khoanh,in-hoa-don-ban-hang,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_21_in_hoa_don_muc_in.png,Công tắc mục thông tin in và nút Tải logo lên được khoanh,in-hoa-don-ban-hang,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_41_danh_sach_tai_khoan_tich_hop.png,Nút Liên kết tài khoản mới được khoanh trên danh sách tài khoản,lien-ket-tai-khoan-thanh-toan,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_43_chon_ngan_hang.png,Nút Kết nối của một ngân hàng trên màn hình Chọn ngân hàng được khoanh,lien-ket-tai-khoan-thanh-toan,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_44_khai_bao_tai_khoan.png,"Ô Đơn vị áp dụng, ô Họ và tên và ô Số tài khoản ngân hàng được khoanh",lien-ket-tai-khoan-thanh-toan,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_42_the_tai_khoan.png,Nút In mã QR và nút Chi tiết trên thẻ tài khoản được khoanh,lien-ket-tai-khoan-thanh-toan,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_60_phuong_thuc_thanh_toan.png,Công tắc của hai phương thức thanh toán được khoanh,phuong-thuc-thanh-toan,x
+docs/07-3-don-hang-va-thanh-toan/img/,hd_61_phuong_thuc_da_tat.png,Khối Phương thức thanh toán hỗ trợ sau khi đã tắt một phương thức,phuong-thuc-thanh-toan,x
+docs/07-4-van-hanh/img/,hd_01_nhan_dat_hang_truoc.png,Ô Tên cấu hình và công tắc kích hoạt được khoanh,nhan-dat-hang-truoc,x
+docs/07-4-van-hanh/img/,hd_02_nhan_dat_hang_truoc_pham_vi.png,Ô Áp dụng cho và nút Lưu cấu hình được khoanh,nhan-dat-hang-truoc,x
+docs/07-4-van-hanh/img/,hd_20_danh_sach_han_muc_duyet.png,Công tắc cột Trạng thái và nút ở cột Hành động được khoanh,han-muc-duyet,x
+docs/07-4-van-hanh/img/,hd_21_han_muc_duyet_thong_tin_chung.png,Ô Mã cấu hình và ô Tên action được khoanh,han-muc-duyet,x
+docs/07-4-van-hanh/img/,hd_22_han_muc_duyet_khoang_tien.png,Khối Khoảng tiền và nút Thêm khoảng tiền được khoanh,han-muc-duyet,x
+docs/07-4-van-hanh/img/,hd_40_danh_sach_thong_bao.png,Ô tìm kiếm loại thông báo và nút Chi tiết được khoanh,cau-hinh-thong-bao,x
+docs/07-4-van-hanh/img/,hd_42_chi_tiet_thong_bao.png,Ô tích chọn kênh thông báo và nút Cập nhật được khoanh,cau-hinh-thong-bao,x
+docs/07-4-van-hanh/img/,hd_41_thong_bao_bat_tat.png,Công tắc bật tắt của một loại thông báo trên danh sách được khoanh,cau-hinh-thong-bao,x
+docs/07-4-van-hanh/img/,hd_60_danh_sach_hom_mail.png,Nút Thêm hòm mail được khoanh,hom-mail-nhan-hoa-don,x
+docs/07-4-van-hanh/img/,hd_62_them_hom_mail.png,"Ô Email (username), ô Mật khẩu và ô Host IMAP được khoanh",hom-mail-nhan-hoa-don,x
+docs/07-4-van-hanh/img/,hd_61_hom_mail_hanh_dong.png,"Nút Sửa, nút Kiểm tra và nút Xoá ở cột Hành động được khoanh",hom-mail-nhan-hoa-don,x
+docs/08-quan-ly-san-pham/img/,hd_00_menu.png,Đường vào chức năng: menu Sản phẩm rồi Sản phẩm,tra-cuu-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_03_tab_loai_san_pham.png,Ba thẻ loại sản phẩm trên màn hình danh sách,tra-cuu-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_02_tim_kiem.png,Ô tìm kiếm và bộ lọc danh mục trên màn hình danh sách,tra-cuu-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_04_gia_ban_diem_ban.png,Cột Giá bán hiển thị số tiền khi đứng ở cấp điểm bán,tra-cuu-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_05_nut_them_moi.png,Nút Thêm mới trên màn hình danh sách sản phẩm,them-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_06_them_thong_tin_co_ban.png,Khối Thông tin cơ bản của màn hình Thêm sản phẩm,them-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_07_don_vi_quy_doi.png,Khối Biến thể và Đơn vị quy đổi của màn hình Thêm sản phẩm,them-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_08_kho_hang_gia_von.png,Khối Kho hàng của màn hình Thêm sản phẩm,them-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_09_nut_xac_nhan.png,Nút Xác nhận ở đáy màn hình Thêm sản phẩm,them-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_10_chi_tiet.png,Màn hình Chi tiết sản phẩm với nút Sửa thông tin ở góc trên bên phải,cap-nhat-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_11_cap_nhat.png,Màn hình Cập nhật sản phẩm với dữ liệu đã nạp sẵn,cap-nhat-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_12_menu_thao_tac.png,Menu Thao tác với mục Cấu hình ngừng kích hoạt được khoanh,ngung-kich-hoat,x
+docs/08-quan-ly-san-pham/img/,hd_13_chon_pham_vi.png,Màn hình Chọn phạm vi ngừng bán,ngung-kich-hoat,x
+docs/08-quan-ly-san-pham/img/,hd_14_trang_thai.png,Trạng thái Khóa một phần trong cột Trạng thái của danh sách,ngung-kich-hoat,x
+docs/08-quan-ly-san-pham/img/,hd_15_xoa_mot_san_pham.png,Menu Thao tác với mục Xóa được khoanh,xoa-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_16_xoa_hang_loat.png,Nút Xóa hàng loạt hiện ra sau khi chọn sản phẩm,xoa-san-pham,x
+docs/08-quan-ly-san-pham/img/,hd_17_nut_quan_ly_danh_muc.png,Nút Quản lý danh mục trên màn hình danh sách sản phẩm,quan-ly-danh-muc,x
+docs/08-quan-ly-san-pham/img/,hd_18_danh_sach_danh_muc.png,Màn hình Quản lý danh mục với cây danh mục nhiều cấp,quan-ly-danh-muc,x
+docs/08-quan-ly-san-pham/img/,hd_19_them_danh_muc.png,Màn hình Thêm danh mục,quan-ly-danh-muc,x
+docs/08-quan-ly-san-pham/img/,hd_20_chi_tiet_danh_muc.png,Màn hình Chi tiết danh mục với nút Chỉnh sửa,quan-ly-danh-muc,x
+docs/08-quan-ly-san-pham/img/,hd_21_nhap_excel.png,"Màn hình Nhập sản phẩm từ file excel, thẻ Nhập file",nhap-excel,x
+docs/08-quan-ly-san-pham/img/,hd_22_lich_su_nhap.png,Thẻ Lịch sử nhập với danh sách các phiên nhập trước,nhap-excel,x
+docs/08-quan-ly-san-pham/img/,hd_23_in_tem_nhan.png,Màn hình In tem nhãn với sản phẩm đã chọn và các mẫu giấy in,in-tem-nhan,x
+docs/08-quan-ly-san-pham/img/,hd_27_chon_giay.png,Các thẻ mẫu giấy in kèm nút Chọn giấy,in-tem-nhan,x
+docs/08-quan-ly-san-pham/img/,hd_24_san_pham_gop.png,Màn hình Quản lý Sản phẩm gộp,san-pham-gop,x
+docs/08-quan-ly-san-pham/img/,hd_25_them_san_pham_gop.png,Màn hình Thêm mới sản phẩm gộp,san-pham-gop,x
+docs/08-quan-ly-san-pham/img/,hd_26_chi_tiet_san_pham_gop.png,Màn hình Chi tiết sản phẩm gộp,san-pham-gop,x
+docs/09-san-pham-san-xuat/img/,hd_01_man_hinh_san_xuat.png,Màn hình Sản xuất sản phẩm,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_04_nut_tao_phieu.png,Nút Tạo phiếu sản xuất,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_05_man_hinh_tao_phieu.png,Màn hình Tạo phiếu sản xuất,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_07_tim_san_pham.png,Ô tìm sản phẩm chế biến,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_08_the_san_pham.png,Thẻ sản phẩm và nguyên liệu tiêu hao,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_09_nhap_so_luong.png,Ô Số lượng trên thẻ sản phẩm,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_11_canh_bao_thieu_ton.png,Cảnh báo nguyên liệu không đủ tồn,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_10_nut_luu_phieu.png,Nút Lưu phiếu,tao-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_12_nut_lo_serial_thanh_pham.png,Nút Lô / serial của thành phẩm,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_13_man_hinh_lo_serial_thanh_pham.png,Màn hình Lô / serial sản phẩm sản xuất,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_14_nhap_ma_lo.png,Ô Mã lô của thành phẩm,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_15_nut_xac_nhan_lo_thanh_pham.png,"Nút Xác nhận trên màn hình lô, serial thành phẩm",nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_16_nut_lo_serial_nguyen_lieu.png,Nút Lô / serial của một dòng nguyên liệu,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_17_man_hinh_phan_bo_lo.png,Màn hình Phân bổ lô tiêu hao,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_18_chon_lo.png,Ô Mã lô trên màn hình phân bổ,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_19_nut_them_lo.png,Nút Thêm lô,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_20_nut_xac_nhan_phan_bo.png,Nút Xác nhận trên màn hình phân bổ lô,nhap-lo-serial,x
+docs/09-san-pham-san-xuat/img/,hd_21_nut_xac_nhan_phieu.png,Nút Xác nhận trên dòng phiếu nháp,xac-nhan-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_22_hop_thoai_xac_nhan.png,Hộp thoại hỏi lại trước khi xác nhận sản xuất,xac-nhan-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_23_phieu_hoan_thanh.png,Phiếu đã chuyển sang trạng thái Hoàn thành,xac-nhan-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_01_man_hinh_san_xuat.png,Màn hình Sản xuất sản phẩm,tra-cuu-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_03_chon_diem_ban.png,Ô chọn điểm bán ở cấp trên điểm bán,tra-cuu-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_02_loc_trang_thai.png,Ô lọc theo trạng thái,tra-cuu-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_24_nut_xem.png,Nút Xem trên dòng phiếu,tra-cuu-phieu-san-xuat,x
+docs/09-san-pham-san-xuat/img/,hd_25_man_hinh_chi_tiet.png,Màn hình Chi tiết phiếu sản xuất,tra-cuu-phieu-san-xuat,x
+docs/10-bang-gia-ban-san-pham/img/,hd_00_menu.png,Đường vào chức năng: menu Sản phẩm rồi Bảng giá,tra-cuu-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_02_bo_loc.png,Ô tìm tên bảng giá và ô chọn Trạng thái được khoanh,tra-cuu-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_03_pham_vi_ap_dung.png,Ô chọn khoảng thời gian hiệu lực được khoanh,tra-cuu-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_04_nut_xuat_excel.png,Nút Xuất Excel ở góc trên bên phải màn hình danh sách,tra-cuu-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_05_man_xuat_excel.png,Màn hình kết xuất danh sách bảng giá ra tệp Excel,tra-cuu-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_06_nut_them_moi.png,Nút Thêm mới ở góc trên bên phải màn hình danh sách,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_07_thong_tin_chung.png,Thẻ Thông tin chung của màn hình Thêm bảng giá,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_08_khung_gio.png,Ô Không cài đặt khung giờ và trường Giờ bắt đầu được khoanh,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_09_phuong_thuc_thue.png,Hai lựa chọn của trường Phương thức tính thuế VAT được khoanh,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_10_pham_vi_khu_vuc.png,Thẻ Phạm vi khu vực với ba cột đơn vị,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_11_chon_cap_ap_dung.png,Ba lựa chọn của mục Áp dụng cho được khoanh,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_12_them_san_pham.png,Mục Thêm theo và nút Thêm vào danh sách được khoanh,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_13_chon_danh_muc.png,Cây danh mục mở ra để tích chọn ngành hàng,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_14_danh_sach_san_pham.png,Danh sách sản phẩm được áp dụng bảng giá kèm ô nhập đơn giá,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_15_nut_nhap_excel.png,Nút Nhập từ Excel ở khối thêm sản phẩm được khoanh,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_16_nut_luu.png,Nút Lưu và nút Huỷ ở thanh cuối trang,lap-bang-gia-moi,x
+docs/10-bang-gia-ban-san-pham/img/,hd_17_nut_sua.png,Biểu tượng sửa ở cột Thao tác được khoanh,cap-nhat-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_18_man_sua.png,Thẻ Thông tin chung của màn hình Sửa bảng giá với dữ liệu đã nạp sẵn,cap-nhat-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_28_hai_bang_san_pham.png,"Bảng sản phẩm hiện tại ở màn hình sửa, kèm ô nhập Đơn giá được khoanh",cap-nhat-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_16_nut_luu.png,Nút Lưu và nút Huỷ ở thanh cuối trang,cap-nhat-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_19_chi_tiet_thong_tin_chung.png,Thẻ Thông tin chung của màn hình Chi tiết bảng giá,xem-chi-tiet-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_20_chi_tiet_san_pham.png,Thẻ Sản phẩm của màn hình Chi tiết bảng giá,xem-chi-tiet-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_21_lich_su_cap_nhat.png,Thẻ Lịch sử cập nhật liệt kê các lần thao tác trên bảng giá,xem-chi-tiet-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_22_nut_phe_duyet.png,Biểu tượng phê duyệt ở cột Thao tác được khoanh,phe-duyet-va-doi-trang-thai,x
+docs/10-bang-gia-ban-san-pham/img/,hd_23_xac_nhan_phe_duyet.png,Hộp xác nhận phê duyệt bảng giá,phe-duyet-va-doi-trang-thai,x
+docs/10-bang-gia-ban-san-pham/img/,hd_24_nut_doi_trang_thai.png,Biểu tượng ngừng kích hoạt ở cột Thao tác được khoanh,phe-duyet-va-doi-trang-thai,x
+docs/10-bang-gia-ban-san-pham/img/,hd_25_xac_nhan_ngung_kich_hoat.png,Hộp xác nhận ngừng kích hoạt bảng giá,phe-duyet-va-doi-trang-thai,x
+docs/10-bang-gia-ban-san-pham/img/,hd_26_nut_xoa.png,Biểu tượng xoá ở cột Thao tác được khoanh,xoa-bang-gia,x
+docs/10-bang-gia-ban-san-pham/img/,hd_27_xac_nhan_xoa.png,Hộp xác nhận xoá bảng giá,xoa-bang-gia,x
+docs/11-khuyen-mai/img/,hd_00_menu.png,Đường vào chức năng: menu Khuyến mãi rồi Danh sách chương trình,tra-cuu-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_03_o_tim_kiem.png,"Ô tìm kiếm theo mã, tên được khoanh",tra-cuu-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_04_bo_loc.png,Ô Loại khuyến mại và ô chọn khoảng thời gian được khoanh,tra-cuu-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_02_thong_ke.png,Khối thống kê ba nhóm trạng thái chương trình,tra-cuu-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_05_ten_chuong_trinh.png,Tên chương trình trên danh sách được khoanh,xem-chi-tiet-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_05b_chi_tiet_thong_tin.png,Thẻ Thông tin chung của màn hình chi tiết chương trình,xem-chi-tiet-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_05c_chi_tiet_pham_vi.png,Thẻ Phạm vi áp dụng liệt kê các đơn vị được áp dụng chương trình,xem-chi-tiet-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_05d_chi_tiet_lich_su_don.png,Thẻ Lịch sử đơn hàng sử dụng liệt kê các đơn đã dùng chương trình,xem-chi-tiet-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_06_nut_them_moi.png,Nút Thêm mới chương trình ở góc trên bên phải,tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_07_thong_tin_chung.png,Thẻ Thông tin chung của màn hình Thêm mới chương trình khuyến mại,tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_08_thoi_gian_ap_dung.png,Trường Ngày bắt đầu trong khối Thời gian áp dụng được khoanh,tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_09_phan_loai_khuyen_mai.png,Hai thẻ phân loại: Theo sản phẩm và Theo đơn hàng,tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_10_theo_don_hang.png,Hai lựa chọn Theo % hoá đơn và Theo số tiền được khoanh,tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_10b_tuy_chon_nang_cao.png,Khối Tùy chọn nâng cao và khối Thiết lập giảm giá & Quà tặng kèm bảng quà tặng,tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_12_pham_vi_ap_dung.png,Thẻ Phạm vi áp dụng với ba cột đơn vị,tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_14_nut_luu.png,"Ba nút Hủy, Lưu nháp và Lưu ở góc trên bên phải",tao-ctkm-theo-don-hang,x
+docs/11-khuyen-mai/img/,hd_09_phan_loai_khuyen_mai.png,Hai thẻ phân loại: Theo sản phẩm và Theo đơn hàng,tao-ctkm-theo-san-pham,x
+docs/11-khuyen-mai/img/,hd_11_theo_san_pham.png,Ba lựa chọn của Hình thức khuyến mại được khoanh,tao-ctkm-theo-san-pham,x
+docs/11-khuyen-mai/img/,hd_11d_loai_doi_tuong_dieu_kien.png,Ô chọn loại đối tượng của khối Điều kiện được khoanh,tao-ctkm-theo-san-pham,x
+docs/11-khuyen-mai/img/,hd_11b_tang_kem.png,Khối cấu hình của hình thức Tặng kèm sản phẩm khác,tao-ctkm-theo-san-pham,x
+docs/11-khuyen-mai/img/,hd_11c_mua_gia_thap.png,Khối cấu hình của hình thức Được mua sản phẩm bất kỳ giá thấp,tao-ctkm-theo-san-pham,x
+docs/11-khuyen-mai/img/,hd_13_chon_cap_ap_dung.png,Ba lựa chọn của mục Áp dụng cho được khoanh,tao-ctkm-theo-san-pham,x
+docs/11-khuyen-mai/img/,hd_14_nut_luu.png,"Ba nút Hủy, Lưu nháp và Lưu ở góc trên bên phải",tao-ctkm-theo-san-pham,x
+docs/11-khuyen-mai/img/,hd_15_nut_sua.png,Biểu tượng sửa ở cột Thao tác được khoanh,cap-nhat-va-tao-ban-sao,x
+docs/11-khuyen-mai/img/,hd_17_man_sua.png,Thẻ Thông tin chung của màn hình Cập nhật chương trình khuyến mại,cap-nhat-va-tao-ban-sao,x
+docs/11-khuyen-mai/img/,hd_14_nut_luu.png,"Ba nút Hủy, Lưu nháp và Lưu ở góc trên bên phải",cap-nhat-va-tao-ban-sao,x
+docs/11-khuyen-mai/img/,hd_16_nut_tao_ban_sao.png,Biểu tượng Tạo bản sao ở cột Thao tác được khoanh,cap-nhat-va-tao-ban-sao,x
+docs/11-khuyen-mai/img/,hd_18_nut_dung.png,Biểu tượng Dừng ở cột Thao tác được khoanh,doi-trang-thai-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_19_xac_nhan_dung.png,Hộp thoại xác nhận kết thúc chương trình ngay,doi-trang-thai-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_20_nut_bat_dau.png,Biểu tượng Bắt đầu ở cột Thao tác được khoanh,doi-trang-thai-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_21_nut_tiep_tuc.png,Biểu tượng Tiếp tục ở cột Thao tác được khoanh,doi-trang-thai-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_22_xac_nhan_tiep_tuc.png,Hộp thoại tiếp tục chương trình kèm ô chọn thời gian kết thúc mới,doi-trang-thai-chuong-trinh,x
+docs/11-khuyen-mai/img/,hd_23_danh_sach_doi_tuong.png,Màn hình Danh sách nhóm đối tượng,quan-ly-nhom-doi-tuong,x
+docs/11-khuyen-mai/img/,hd_24_nut_them_nhom.png,Nút Thêm nhóm đối tượng ở góc trên bên phải được khoanh,quan-ly-nhom-doi-tuong,x
+docs/11-khuyen-mai/img/,hd_25_man_them_nhom.png,Màn hình Thêm nhóm đối tượng khách hàng áp dụng,quan-ly-nhom-doi-tuong,x
+docs/11-khuyen-mai/img/,hd_26_loai_doi_tuong.png,Ba lựa chọn loại nhóm đối tượng được khoanh,quan-ly-nhom-doi-tuong,x
+docs/11-khuyen-mai/img/,hd_27_xem_danh_sach_thanh_vien.png,Liên kết Xem danh sách ở cột Số lượng thành viên được khoanh,quan-ly-nhom-doi-tuong,x
+docs/11-khuyen-mai/img/,hd_28_thanh_vien_nhom.png,Danh sách thành viên của nhóm đối tượng,quan-ly-nhom-doi-tuong,x
+docs/11-khuyen-mai/img/,hd_29_nut_xoa_nhom.png,Biểu tượng xoá ở cột Hành động được khoanh,quan-ly-nhom-doi-tuong,x
+docs/11-khuyen-mai/img/,hd_30_danh_sach_dieu_kien.png,Màn hình Danh sách điều kiện,quan-ly-dieu-kien,x
+docs/11-khuyen-mai/img/,hd_31_nut_them_dieu_kien.png,Nút Thêm điều kiện ở góc trên bên phải được khoanh,quan-ly-dieu-kien,x
+docs/11-khuyen-mai/img/,hd_32_man_them_dieu_kien.png,Màn hình Thêm mới điều kiện đơn hàng,quan-ly-dieu-kien,x
+docs/11-khuyen-mai/img/,hd_33_nguong_gia_tri.png,Ba lựa chọn cách tính ngưỡng giá trị đơn hàng được khoanh,quan-ly-dieu-kien,x
+docs/11-khuyen-mai/img/,hd_34_nut_xoa_dieu_kien.png,Biểu tượng xoá ở cột Hành động được khoanh,quan-ly-dieu-kien,x
+docs/11-khuyen-mai/img/,hd_35_danh_sach_coupon.png,Màn hình Danh sách coupon,tao-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_36_nut_tao_coupon.png,Nút Tạo và phát hành coupon ở góc trên bên phải được khoanh,tao-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_37_the_thong_tin_coupon.png,Thẻ Thông tin của màn hình Thêm đợt phát hành coupon,tao-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_38_the_tao_ma_coupon.png,Thẻ Tạo mã coupon với các trường cú pháp sinh mã,tao-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_39_the_pham_vi_coupon.png,Thẻ Phạm vi áp dụng của đợt coupon,tao-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_40_nut_chi_tiet_coupon.png,Biểu tượng mở chi tiết đợt coupon ở cột thao tác được khoanh,cap-nhat-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_37_the_thong_tin_coupon.png,Thẻ Thông tin của màn hình đợt phát hành coupon,cap-nhat-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_38_the_tao_ma_coupon.png,Thẻ Tạo mã coupon với các trường cú pháp sinh mã,cap-nhat-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_41_nut_xoa_dot_coupon.png,Biểu tượng xoá đợt phát hành ở cột thao tác được khoanh,cap-nhat-dot-coupon,x
+docs/11-khuyen-mai/img/,hd_50_danh_sach_voucher.png,Màn hình Danh sách voucher,dot-voucher,x
+docs/11-khuyen-mai/img/,hd_51_them_dot_voucher.png,Màn hình Thêm đợt phát hành voucher,dot-voucher,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_00_menu.png,Đường vào chức năng: menu Nhà cung cấp rồi mục Nhà cung cấp,tra-cuu-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_02_o_tim_kiem.png,Ô tìm kiếm nhà cung cấp được khoanh,tra-cuu-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_03_loc_nhom.png,Ô lọc theo nhóm nhà cung cấp được khoanh,tra-cuu-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_04_loc_don_vi.png,Ô lọc theo đơn vị quản lý NCC được khoanh,tra-cuu-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_05_loc_trang_thai.png,Ô lọc theo trạng thái hoạt động được khoanh,tra-cuu-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_06_nut_xem_chi_tiet.png,Biểu tượng Xem chi tiết ở cột Hành động được khoanh,xem-chi-tiet-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_07_chi_tiet_thong_tin.png,"Màn hình Thông tin nhà cung cấp với các khối thông tin cơ bản, liên hệ và ngân hàng",xem-chi-tiet-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_08_the_hop_dong.png,Thẻ Hợp đồng trên màn hình chi tiết nhà cung cấp được khoanh,xem-chi-tiet-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_09_the_don_dat_hang.png,Thẻ Đơn đặt hàng với danh sách phiếu và các ô lọc,xem-chi-tiet-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_10_nut_them_moi.png,Nút Thêm mới ở góc trên bên phải màn hình danh sách được khoanh,them-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_11_man_hinh_them.png,Màn hình Thêm nhà cung cấp với nhóm Thông tin cơ bản,them-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_12_nhom_dat_hang.png,Nhóm Thông tin khi đặt hàng trên màn hình Thêm nhà cung cấp,them-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_13_nhom_khieu_nai.png,Nhóm Thông tin xử lí khiếu nại và nhóm tài khoản ngân hàng,them-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_14_nut_xac_nhan.png,Nút Xác nhận ở cuối màn hình Thêm nhà cung cấp được khoanh,them-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_15_nut_chinh_sua.png,Biểu tượng Chỉnh sửa ở cột Hành động được khoanh,cap-nhat-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_16_man_hinh_sua.png,Màn hình Chỉnh sửa nhà cung cấp với dữ liệu đã điền sẵn,cap-nhat-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_17_xac_nhan_sua.png,Nút Xác nhận trên màn hình Chỉnh sửa nhà cung cấp được khoanh,cap-nhat-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_18_nut_ngung_kich_hoat.png,Biểu tượng Ngừng kích hoạt ở cột Hành động được khoanh,ngung-kich-hoat-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_19_xac_nhan_ngung.png,Hộp xác nhận ngừng kích hoạt nhà cung cấp,ngung-kich-hoat-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_20_nut_kich_hoat_lai.png,Biểu tượng Kích hoạt trên dòng nhà cung cấp đang ngừng hoạt động được khoanh,ngung-kich-hoat-nha-cung-cap,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_21_nut_nhap_excel.png,Nút Nhập từ Excel ở góc trên bên phải được khoanh,nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_22_tai_file_mau.png,Bước Upload file với nút Tải file mẫu được khoanh,nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_23_nut_tiep_tuc.png,Nút Tiếp tục ở bước Upload file được khoanh,nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_24_buoc_review.png,"Bước Review và sửa với dòng thống kê số dòng hợp lệ, cảnh báo và lỗi",nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_25_loc_trang_thai_dong.png,Nhóm nút lọc trạng thái dòng được khoanh,nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_26_sua_dong.png,Màn hình Sửa dòng với các trường dữ liệu đọc từ tệp Excel,nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_27_bo_qua_canh_bao.png,Ô tích Bỏ qua cảnh báo ở cuối màn hình được khoanh,nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_28_xac_nhan_tao.png,Nút Xác nhận tạo nhà cung cấp được khoanh,nhap-ncc-tu-excel,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_29_nut_quan_ly_nhom.png,Nút Quản lý Nhóm NCC ở góc trên bên phải được khoanh,quan-ly-nhom-ncc,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_30_man_hinh_nhom.png,Màn hình Nhóm Nhà cung cấp với danh sách nhóm và ô tìm kiếm,quan-ly-nhom-ncc,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_31_nut_them_nhom.png,Nút Thêm mới trên màn hình Nhóm Nhà cung cấp được khoanh,quan-ly-nhom-ncc,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_32_them_nhom.png,Màn hình Thêm nhóm nhà cung cấp với hai trường tên nhóm và ghi chú,quan-ly-nhom-ncc,x
+docs/12-1-ho-so-nha-cung-cap/img/,hd_33_xoa_nhom.png,Hộp xác nhận xoá nhóm nhà cung cấp,quan-ly-nhom-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_00_menu.png,Đường vào chức năng: menu Nhà cung cấp rồi mục Nhà cung cấp,tra-cuu-san-pham-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_03_nut_san_pham.png,Nút Sản phẩm ở cột Sản phẩm trên danh sách nhà cung cấp được khoanh,tra-cuu-san-pham-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_04_o_tim_san_pham.png,"Ô Tìm theo SKU / tên SP / mã, tên NCC được khoanh",tra-cuu-san-pham-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_05_canh_bao_gia.png,Biểu tượng cảnh báo giá hết hiệu lực ở cột Giá nhập được khoanh,tra-cuu-san-pham-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_06_nut_them_sp.png,Nút Thêm mới / Cập nhật SP ở góc trên bên phải được khoanh,gan-san-pham-cho-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_07_tim_them_san_pham.png,Ô Tìm và thêm sản phẩm trên màn hình Thêm / Cập nhật sản phẩm NCC được khoanh,gan-san-pham-cho-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_08_don_vi_tinh.png,Cột Đơn vị tính trên bảng sản phẩm đang chọn được khoanh,gan-san-pham-cho-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_09_cot_mac_dinh.png,Cột Mặc định trên bảng sản phẩm đang chọn được khoanh,gan-san-pham-cho-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_10_nhap_excel_sp.png,Nút Nhập từ Excel trên màn hình Thêm / Cập nhật sản phẩm NCC được khoanh,gan-san-pham-cho-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_11_xac_nhan_them_sp.png,Nút Xác nhận trên màn hình Thêm / Cập nhật sản phẩm NCC được khoanh,gan-san-pham-cho-ncc,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_12_nut_lich_su_gia.png,Nút Lịch sử giá ở cột Hành động được khoanh,go-san-pham-va-lich-su-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_13_man_hinh_lich_su_gia.png,Màn hình lịch sử giá của một mặt hàng,go-san-pham-va-lich-su-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_14_nut_xoa_sp.png,Nút Xoá ở cột Hành động được khoanh,go-san-pham-va-lich-su-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_15_xac_nhan_xoa_sp.png,Hộp xác nhận xoá mặt hàng khỏi nhà cung cấp,go-san-pham-va-lich-su-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_16_nut_bang_gia.png,Nút Bảng giá ở góc trên bên phải màn hình danh sách sản phẩm được khoanh,tra-cuu-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_02_man_hinh_bang_gia.png,Màn hình Bảng giá nhà cung cấp với danh sách các bảng giá,tra-cuu-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_17_loc_tinh.png,Ô Lọc theo bưu điện tỉnh được khoanh,tra-cuu-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_18_nut_xem_bang_gia.png,Nút Xem ở cột Hành động được khoanh,tra-cuu-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_19_nut_lich_su.png,Nút Lịch sử ở cột Hành động được khoanh,tra-cuu-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_20_nut_tao_bang_gia.png,Nút Tạo bảng giá ở góc trên bên phải được khoanh,lap-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_21_man_hinh_tao_bang_gia.png,Màn hình Tạo bảng giá mới ở thẻ Thông tin bảng giá,lap-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_22_nut_them_dong.png,Nút Thêm dòng phía trên bảng mặt hàng được khoanh,lap-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_23_import_excel_gia.png,Nút Tải file mẫu và nút Import Excel được khoanh,lap-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_24_the_pham_vi.png,Thẻ Phạm vi áp dụng trên màn hình tạo bảng giá được khoanh,lap-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_25_nut_luu_nhap.png,Nút Lưu nháp ở cuối màn hình tạo bảng giá được khoanh,lap-bang-gia,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_26_nut_sua_bang_gia.png,Nút Sửa trên dòng bảng giá ở trạng thái Nháp được khoanh,ban-hanh-huy-gia-han,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_27_nut_ban_hanh.png,Nút Ban hành trên dòng bảng giá ở trạng thái Nháp được khoanh,ban-hanh-huy-gia-han,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_28_xac_nhan_ban_hanh.png,Hộp xác nhận ban hành bảng giá,ban-hanh-huy-gia-han,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_29_nut_huy_bang_gia.png,Nút Hủy trên dòng bảng giá đã ban hành được khoanh,ban-hanh-huy-gia-han,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_30_nut_gia_han.png,Nút Gia hạn trên dòng bảng giá được khoanh,ban-hanh-huy-gia-han,x
+docs/12-2-san-pham-va-bang-gia-ncc/img/,hd_31_man_hinh_gia_han.png,Màn hình Gia hạn bảng giá với ô Ngày kết thúc hiệu lực,ban-hanh-huy-gia-han,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_00_menu.png,Đường vào chức năng: menu Công nợ rồi mục Công nợ NCC,tra-cuu-cong-no,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_02_the_cong_no.png,Thẻ Công nợ nhà cung cấp trên dải thẻ được khoanh,tra-cuu-cong-no,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_03_o_tim_kiem.png,Ô tìm kiếm nhà cung cấp được khoanh,tra-cuu-cong-no,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_04_the_tong.png,"Ba thẻ tổng tiền phát sinh, đã trả và còn nợ được khoanh",tra-cuu-cong-no,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_05_nut_chi_tiet.png,Nút Chi tiết ở cột Thao tác được khoanh,tra-cuu-cong-no,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_40_theo_ky.png,Thẻ Công nợ NCC theo kỳ,cong-no-theo-ky,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_41_the_so_ky.png,Sáu thẻ số của kỳ,cong-no-theo-ky,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_05_nut_chi_tiet.png,Nút Chi tiết ở cột Thao tác được khoanh,lich-su-cong-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_10_man_hinh_lich_su.png,Màn hình Lịch sử ghi nợ và thanh toán của một nhà cung cấp,lich-su-cong-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_11_loc_ngay_lich_su.png,Ô chọn khoảng thời gian trên màn hình lịch sử được khoanh,lich-su-cong-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_12_the_lich_su_ghi_no.png,Thẻ Lịch sử ghi nợ được khoanh,lich-su-cong-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_13_the_lich_su_thanh_toan.png,Thẻ Lịch sử thanh toán được khoanh,lich-su-cong-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_14_nut_chi_tiet_dong.png,Biểu tượng Chi tiết trên một dòng chứng từ được khoanh,lich-su-cong-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_15_nut_thanh_toan.png,Nút Thanh toán ở cuối màn hình lịch sử công nợ được khoanh,thanh-toan-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_16_man_hinh_thanh_toan.png,Màn hình Thanh toán nợ nhà cung cấp,thanh-toan-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_17_che_do_thanh_toan.png,Nhóm nút Chế độ thanh toán nợ được khoanh,thanh-toan-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_18_bang_phieu_thanh_toan.png,Bảng Thông tin các phiếu được thanh toán nợ với các ô tích chọn,thanh-toan-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_19_so_tien_va_phuong_thuc.png,Ô Số tiền thanh toán và ô Phương thức thanh toán được khoanh,thanh-toan-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_20_xac_nhan_thanh_toan.png,Nút Xác nhận ở cuối màn hình thanh toán được khoanh,thanh-toan-no-ncc,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_21_the_chung_tu.png,Thẻ Chứng từ điều chỉnh trên dải thẻ được khoanh,lap-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_22_nut_dieu_chinh.png,Nút Điều chỉnh công nợ ở góc trên bên phải được khoanh,lap-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_23_man_hinh_dieu_chinh.png,Màn hình Điều chỉnh công nợ nhà cung cấp,lap-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_24_ly_do_dieu_chinh.png,Ô Lý do điều chỉnh được khoanh,lap-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_25_so_tien_va_bien_ban.png,Ô Số tiền sau VAT và ô Số biên bản đối chiếu được khoanh,lap-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_26_luu_nhap_nop_duyet.png,Hai nút Lưu nháp và Nộp duyệt ở cuối màn hình được khoanh,lap-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_21_the_chung_tu.png,Thẻ Chứng từ điều chỉnh trên dải thẻ được khoanh,duyet-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_27_loc_trang_thai_duyet.png,Ô Trạng thái duyệt được khoanh,duyet-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_28_the_tong_chung_tu.png,Hai thẻ tổng số chứng từ chờ duyệt và nháp,duyet-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_29_bang_chung_tu.png,Bảng danh sách chứng từ điều chỉnh,duyet-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_30_nut_duyet.png,Nút Duyệt ở cột Thao tác được khoanh,duyet-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_31_nut_tu_choi.png,Nút Từ chối ở cột Thao tác được khoanh,duyet-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_32_nut_dao_chung_tu.png,Nút Đảo chứng từ trên dòng chứng từ đã duyệt được khoanh,duyet-chung-tu-dieu-chinh,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_33_the_po_den_han.png,Thẻ PO sắp đến hạn trên dải thẻ được khoanh,theo-doi-po-den-han,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_34_loc_so_ngay.png,Ô chọn số ngày trên thẻ PO sắp đến hạn được khoanh,theo-doi-po-den-han,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_35_bang_po.png,Ba thẻ tổng và bảng danh sách đơn đặt hàng,theo-doi-po-den-han,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_36_tim_po.png,Ô tìm mã PO và tên nhà cung cấp được khoanh,theo-doi-po-den-han,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_37_the_po_qua_han.png,Thẻ PO quá hạn trên dải thẻ được khoanh,theo-doi-po-den-han,x
+docs/12-3-cong-no-nha-cung-cap/img/,hd_38_the_po_chua_han.png,Thẻ PO chưa xác định hạn trên dải thẻ được khoanh,theo-doi-po-den-han,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_00_menu.png,Đường vào chức năng: menu Nhà cung cấp rồi mục Hợp đồng nhà cung cấp,tra-cuu-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_03_o_tim_hop_dong.png,"Ô Tìm số HĐ, tên, mã NCC được khoanh",tra-cuu-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_04_loc_hieu_luc.png,Ô lọc Hiệu lực được khoanh,tra-cuu-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_05_nut_xoa_bo_loc.png,Nút Xoá bộ lọc được khoanh,tra-cuu-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_06_nut_xem_hop_dong.png,Nút Xem ở cột Thao tác được khoanh,tra-cuu-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_07_nut_them_hop_dong.png,Nút Thêm mới ở góc trên bên phải màn hình hợp đồng được khoanh,khai-bao-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_08_man_hinh_them_hop_dong.png,Màn hình Thêm hợp đồng NCC,khai-bao-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_09_loai_hop_dong.png,Ô Loại hợp đồng được khoanh,khai-bao-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_10_dieu_khoan_thuong_mai.png,Nhóm Điều khoản thương mại trên màn hình thêm hợp đồng,khai-bao-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_11_hop_dong_ky_gui.png,Công tắc Hợp đồng ký gửi được khoanh,khai-bao-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_12_tai_lieu_hop_dong.png,Vùng Tài liệu hợp đồng được khoanh,khai-bao-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_13_nut_luu_hop_dong.png,Nút Thêm mới ở cuối màn hình được khoanh,khai-bao-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_14_nut_phe_duyet.png,Nút Phê duyệt ở cột Thao tác được khoanh,phe-duyet-va-kich-hoat-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_15_nut_ngung_kich_hoat.png,Nút Ngừng KH ở cột Thao tác được khoanh,phe-duyet-va-kich-hoat-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_16_ly_do_ngung.png,Hộp xác nhận ngừng kích hoạt với ô nhập lý do,phe-duyet-va-kich-hoat-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_17_nut_kich_hoat_lai.png,Nút Kích hoạt trên hợp đồng đang ngừng được khoanh,phe-duyet-va-kich-hoat-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_18_nut_sua_hop_dong.png,Nút Sửa ở cột Thao tác được khoanh,phe-duyet-va-kich-hoat-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_19_nut_xoa_hop_dong.png,Nút Xoá ở cột Thao tác được khoanh,phe-duyet-va-kich-hoat-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_06_nut_xem_hop_dong.png,Nút Xem ở cột Thao tác được khoanh,xem-chi-tiet-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_20_chi_tiet_hop_dong.png,Màn hình chi tiết hợp đồng ở thẻ Thông tin hợp đồng,xem-chi-tiet-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_21_the_danh_sach_po.png,Thẻ Danh sách PO trên màn hình chi tiết hợp đồng được khoanh,xem-chi-tiet-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_22_tai_lieu_dinh_kem.png,Mục Tài liệu hợp đồng với danh sách tệp đính kèm,xem-chi-tiet-hop-dong,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_00_menu.png,Đường vào chức năng: menu Nhà cung cấp rồi mục Khuyến mãi đặt hàng NCC,tra-cuu-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_23_o_tim_ctkm.png,"Ô Tìm theo mã, tên chương trình được khoanh",tra-cuu-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_24_loc_ncc_ctkm.png,Ô lọc Nhà cung cấp được khoanh,tra-cuu-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_25_loc_trang_thai_ctkm.png,Ô lọc Trạng thái được khoanh,tra-cuu-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_26_loc_hinh_thuc.png,Ô lọc Hình thức ưu đãi được khoanh,tra-cuu-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_27_nut_xem_ctkm.png,Nút Xem ở cột Thao tác được khoanh,tra-cuu-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_28_nut_them_ctkm.png,Nút Thêm mới ở góc trên bên phải màn hình khuyến mãi được khoanh,lap-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_29_man_hinh_them_ctkm.png,Màn hình Thêm chương trình khuyến mãi,lap-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_30_chon_ncc_ctkm.png,Ô Nhà cung cấp trên màn hình thêm chương trình được khoanh,lap-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_31_nut_them_quy_tac.png,Nút Thêm quy tắc được khoanh,lap-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_32_hinh_thuc_pham_vi.png,Cột Hình thức và cột Phạm vi trên bảng quy tắc ưu đãi được khoanh,lap-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_33_dieu_kien_uu_dai.png,Cột Điều kiện và cột Ưu đãi trên bảng quy tắc ưu đãi được khoanh,lap-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_34_nut_luu_ctkm.png,Nút Lưu ở cuối màn hình thêm chương trình được khoanh,lap-ctkm-ncc,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_35_nut_kich_hoat_ctkm.png,Nút Kích hoạt ở cột Thao tác được khoanh,kich-hoat-ngung-huy-ctkm,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_36_nut_ngung_ctkm.png,Nút Ngừng ở cột Thao tác được khoanh,kich-hoat-ngung-huy-ctkm,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_37_nut_sua_ctkm.png,Nút Sửa ở cột Thao tác được khoanh,kich-hoat-ngung-huy-ctkm,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_38_nut_huy_ctkm.png,Nút Hủy ở cột Thao tác được khoanh,kich-hoat-ngung-huy-ctkm,x
+docs/12-4-hop-dong-va-khuyen-mai-ncc/img/,hd_39_xac_nhan_huy_ctkm.png,Hộp xác nhận huỷ chương trình khuyến mãi,kich-hoat-ngung-huy-ctkm,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_02_man_hinh_han_muc.png,Màn hình Cấu hình hạn mức duyệt với danh sách cấu hình,cau-hinh-han-muc-duyet,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_03_them_khoang_tien.png,Nút Thêm khoảng tiền trên màn hình cấu hình được khoanh,cau-hinh-han-muc-duyet,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_04_min_max.png,Hai ô Min và Max của khoảng tiền được khoanh,cau-hinh-han-muc-duyet,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_05_them_buoc_duyet.png,Nút Thêm bước duyệt và bảng Các bước duyệt được khoanh,cau-hinh-han-muc-duyet,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_06_luu_cau_hinh.png,Nút Cập nhật ở cuối màn hình cấu hình được khoanh,cau-hinh-han-muc-duyet,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_07_nut_de_xuat_nhap_hang.png,Nút Đề xuất nhập hàng trên màn hình Cảnh báo tồn kho được khoanh,goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_08_chon_diem_ban.png,Ô Điểm bán / Kho trên màn hình Đề xuất nhập hàng được khoanh,goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_09_so_ngay_du_phong.png,Ô Số ngày dự phòng được khoanh,goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_10_nut_tinh_goi_y.png,Nút Tính gợi ý được khoanh,goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_11_bang_goi_y.png,"Bảng Mặt hàng cần nhập bổ sung với các cột lý do, tồn hiện tại và số lượng đề xuất",goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_12_bo_chon_dong.png,Ô tích chọn dòng trên bảng gợi ý được khoanh,goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_13_sua_so_luong.png,Cột Số lượng đề xuất với ô nhập số được khoanh,goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_14_nut_tao_phieu.png,Nút Tạo phiếu đề xuất được khoanh,goi-y-de-xuat-nhap-hang,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_15_nut_tao_phieu_de_xuat.png,Nút Tạo phiếu đề xuất ở góc trên bên phải được khoanh,tao-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_16_man_hinh_tao_phieu.png,Màn hình lập phiếu đề xuất đặt hàng,tao-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_17_chon_kho_nhan.png,Ô Điểm bán / Kho nhận hàng được khoanh,tao-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_18_them_san_pham.png,Ô tìm và thêm sản phẩm phía trên bảng danh sách được khoanh,tao-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_19_nhap_so_luong.png,Cột Số lượng đề xuất trên bảng danh sách sản phẩm được khoanh,tao-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_20_nut_luu_phieu.png,Nút Lưu ở thanh cuối màn hình được khoanh,tao-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_21_nut_gui_phe_duyet.png,Nút Gửi phê duyệt ở thanh cuối màn hình được khoanh,tao-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_00_menu.png,Đường vào chức năng: menu Kho hàng rồi mục Phiếu đề xuất đặt hàng,tra-cuu-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_22_o_tim_ma_phieu.png,Ô tìm kiếm theo mã phiếu được khoanh,tra-cuu-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_23_loc_trang_thai.png,Ô lọc trạng thái phiếu được khoanh,tra-cuu-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_24_loc_thoi_gian.png,Ô chọn khoảng thời gian được khoanh,tra-cuu-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_25_chi_tiet_phieu.png,Màn hình chi tiết phiếu đề xuất với thông tin phiếu và danh sách sản phẩm,tra-cuu-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_26_tien_trinh_duyet.png,Khối tiến trình duyệt trên màn hình chi tiết phiếu,tra-cuu-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_27_nut_huy_phieu.png,Nút Huỷ phiếu trên màn hình chi tiết được khoanh,tra-cuu-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_28_the_cho_duyet.png,Thẻ Phiếu đề xuất vượt hạn mức chờ duyệt được khoanh,phe-duyet-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_29_bang_cho_duyet.png,Bảng Phiếu đề xuất chờ tôi duyệt với cột Bước hiện tại và Tiến trình,phe-duyet-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_30_nut_xem_phieu.png,Nút Xem ở cột Hành động được khoanh,phe-duyet-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_31_nut_xac_nhan.png,Nút Xác nhận trên màn hình chi tiết phiếu được khoanh,phe-duyet-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_32_sl_duyet.png,Cột SL duyệt trên màn hình Duyệt phiếu đề xuất được khoanh,phe-duyet-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_33_nut_xac_nhan_duyet.png,Nút Xác nhận duyệt ở cuối màn hình được khoanh,phe-duyet-phieu-de-xuat,x
+docs/13-1-phieu-de-xuat-va-phe-duyet/img/,hd_34_ly_do_tu_choi.png,Ô Lý do từ chối trên màn hình Từ chối phiếu đề xuất được khoanh,phe-duyet-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_03_nut_tong_hop.png,Nút Tổng hợp phiếu đề xuất ở góc trên bên phải được khoanh,xem-tong-hop-nhu-cau,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_04_o_tim_san_pham.png,Ô SKU / Tên sản phẩm được khoanh,xem-tong-hop-nhu-cau,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_05_loc_don_vi.png,Ô lọc theo đơn vị được khoanh,xem-tong-hop-nhu-cau,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_06_nut_tim_kiem.png,Nút Tìm kiếm và nút Xóa lọc được khoanh,xem-tong-hop-nhu-cau,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_07_bang_nhu_cau.png,"Hai chỉ tiêu Tổng SKU, Tổng số lượng và Bảng nhu cầu tổng thể",xem-tong-hop-nhu-cau,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_08_nut_lam_moi.png,Nút Làm mới phía trên bảng nhu cầu được khoanh,xem-tong-hop-nhu-cau,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_09_nut_tao_phieu_gop.png,Nút Gộp tách phiếu nhanh và nút Tạo phiếu gộp ở cuối màn hình được khoanh,xem-tong-hop-nhu-cau,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_10_nut_them_vao_gop.png,Biểu tượng thêm vào danh sách gộp ở cột Hành động được khoanh,gop-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_11_nut_gop_phieu.png,Nút Gộp phiếu ở góc trên bên phải được khoanh,gop-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_12_man_hinh_gop.png,Màn hình Gộp phiếu đề xuất nhập hàng,gop-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_13_bang_phieu_gop.png,Bảng Danh sách phiếu gộp với các phiếu nguồn,gop-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_14_so_luong_sau_gop.png,Cột Số lượng trên bảng Danh sách sản phẩm sau khi gộp được khoanh,gop-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_15_nut_gop_them.png,Nút Gộp thêm phiếu được khoanh,gop-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_16_nut_luu_gop.png,Nút Lưu ở thanh cuối màn hình gộp phiếu được khoanh,gop-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_17_nut_tach_phieu.png,Biểu tượng tách phiếu ở cột Hành động được khoanh,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_02_man_hinh_tach.png,Màn hình Tách phiếu đề xuất nhập hàng,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_18_nut_tach_them.png,Nút Tách thêm phiếu được khoanh,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_19_bang_tach_san_pham.png,Bảng Tách sản phẩm với các cột nhập số lượng theo từng phiếu,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_20_nut_sua_phieu_tach.png,Nút Sửa phiếu này trên một phiếu tách được khoanh,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_21_luu_nhap_gui_duyet.png,Nút Lưu nháp và nút Gửi phê duyệt ở cuối màn hình được khoanh,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_22_menu_goi_y_tach.png,Danh sách ba cách tách khi bấm Gợi ý tách phiếu,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_23_man_hinh_goi_y_tach.png,Màn hình gợi ý tách phiếu với các phương án kèm tổng tiền và số nhà cung cấp,tach-phieu-de-xuat,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_24_nut_kiem_tra_ton_kho.png,Nút Kiểm tra tồn kho ở cuối màn hình chi tiết phiếu được khoanh,kiem-tra-ton-kho-va-chuyen-kho,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_25_man_hinh_kiem_ton.png,Màn hình kiểm tra tồn kho với khối Kho đủ số lượng hàng,kiem-tra-ton-kho-va-chuyen-kho,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_26_bang_ton_kho.png,Bảng chi tiết tồn kho với mỗi kho là một cột,kiem-tra-ton-kho-va-chuyen-kho,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_27_nut_tao_chuyen_kho.png,Nút Tạo phiếu chuyển kho bên cạnh kho đủ hàng được khoanh,kiem-tra-ton-kho-va-chuyen-kho,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_28_man_hinh_chuyen_kho.png,Màn hình tạo phiếu chuyển kho với kho xuất và danh sách sản phẩm điền sẵn,kiem-tra-ton-kho-va-chuyen-kho,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_29_nut_tao_don_dat_hang.png,Nút Tạo phiếu đặt hàng NCC ở cuối màn hình chi tiết phiếu được khoanh,kiem-tra-ton-kho-va-chuyen-kho,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_30_nut_gui_tct.png,Nút Gửi lên Tổng công ty ở cuối màn hình chi tiết phiếu được khoanh,gui-len-tong-cong-ty,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_31_man_hinh_gui_tct.png,Màn hình Gửi lên tổng công ty,gui-len-tong-cong-ty,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_32_chon_kho_nhan.png,Ô Kho nhận hàng được khoanh,gui-len-tong-cong-ty,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_33_o_mo_ta.png,Ô Mô tả trên màn hình Gửi lên tổng công ty được khoanh,gui-len-tong-cong-ty,x
+docs/13-2-gop-tach-va-dieu-phoi/img/,hd_34_nut_xac_nhan_gui.png,Nút Xác nhận gửi ở cuối màn hình được khoanh,gui-len-tong-cong-ty,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_04_nut_tao_don.png,Nút Tạo đơn đặt hàng ở góc trên bên phải được khoanh,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_05_chon_kho_dat_hang.png,Ô Kho đặt hàng trên màn hình tạo phiếu được khoanh,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_06_man_hinh_chon_kho.png,Màn hình Chọn Điểm bán / Kho,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_07_chon_kho_nhan.png,Ô Kho nhận hàng được khoanh,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_08_chon_ncc_hop_dong.png,Ô Nhà cung cấp và ô Hợp đồng NCC được khoanh,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_09_ngay_nhap_du_kien.png,Ô Ngày nhập dự kiến được khoanh,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_10_them_san_pham.png,Ô Tìm kiếm sản phẩm ở đầu bảng Danh sách sản phẩm được khoanh,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_11_bang_san_pham.png,Cột Số lượng của bảng Danh sách sản phẩm được khoanh,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_12_nut_luu.png,"Ba nút Lưu nháp, Lưu và Gửi nhà cung cấp ở cuối màn hình được khoanh",tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_13_xac_nhan_gui.png,Hộp Xác nhận gửi nhà cung cấp,tao-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_14_nut_template.png,Nút Template email đặt hàng ở góc trên bên phải được khoanh,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_15_danh_sach_template.png,Bảng Danh sách template và dải giải thích phân cấp,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_16_nut_them_template.png,Nút Thêm template được khoanh,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_17_tham_so.png,Khối Tham số dùng được bên phải biểu mẫu được khoanh,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_18_xem_truoc.png,Thẻ Xem trước của biểu mẫu mẫu thư,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_19_nut_xac_nhan_template.png,Nút Xác nhận ở cuối biểu mẫu được khoanh,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_20_lich_su_gui_email.png,Khối Lịch sử gửi email cho nhà cung cấp trên màn hình chi tiết phiếu,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_21_nut_gui_lai.png,Nút Gửi lại file đến NCC và nút Tải lại phía trên bảng lịch sử được khoanh,mau-thu-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_22_loc_danh_sach.png,Vùng lọc và nút Tìm kiếm trên màn hình danh sách được khoanh,theo-doi-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_23_chon_dong_phieu.png,Một dòng phiếu trên bảng Phiếu đặt hàng được khoanh,theo-doi-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_24_ba_cot_so_luong.png,Nhãn trạng thái phiếu và ba cột số lượng của bảng Danh sách sản phẩm,theo-doi-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_25_nut_gui_ncc.png,Nút Gửi nhà cung cấp ở cuối màn hình chi tiết được khoanh,theo-doi-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_26_nut_ncc_xac_nhan.png,Nút NCC xác nhận ở cuối màn hình chi tiết được khoanh,theo-doi-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_27_nhap_so_luong_xac_nhan.png,Ô Ngày NCC xác nhận giao hàng và cột SL NCC xác nhận được khoanh,theo-doi-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_28_huy_phieu.png,Nút Huỷ phiếu và hộp xác nhận huỷ,theo-doi-don-dat-hang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_29_nut_nhap_kho.png,Nút Nhập kho ở cuối màn hình chi tiết được khoanh,nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_30_ma_hoa_don.png,Ô Mã hoá đơn / chứng từ được khoanh,nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_31_sl_nhap_kho.png,Cột SL nhập kho của bảng Thông tin sản phẩm được khoanh,nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_32_nut_nhap_lo.png,Nút Nhập lô / serial trên một dòng sản phẩm được khoanh,nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_33_man_hinh_nhap_lo.png,"Màn hình Nhập lô hàng với các ô Mã lô, Ngày sản xuất, Hạn sử dụng và SL",nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_34_phan_bo_lo.png,"Hai chỉ số SL cần phân bổ, Đã phân bổ và nút Lưu được khoanh",nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_35_nut_nhap_kho_cuoi.png,Nút Tạo phiếu nháp và nút Nhập kho ở cuối màn hình được khoanh,nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_36_nhap_thieu.png,Màn hình Nhập kho thiếu so với số đã xác nhận và hai nút chọn cách xử lý,nhap-hang-theo-don,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_37_nut_giao_thang.png,Nút Phiếu nhập hàng từ NCC thuộc TCT ở góc trên bên phải được khoanh,don-giao-thang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_38_loc_giao_thang.png,Ô tìm theo mã PO và ô chọn trạng thái được khoanh,don-giao-thang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_39_nut_chi_tiet_giao_thang.png,Nút Chi tiết ở cột Hành động được khoanh,don-giao-thang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_40_sl_nhan.png,Cột SL nhận của bảng Danh sách sản phẩm trên màn hình chi tiết đơn giao thẳng được khoanh,don-giao-thang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_41_ma_lo_serial.png,Cột Mã lô / Serial trên bảng Danh sách sản phẩm được khoanh,don-giao-thang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_42_nut_xac_nhan_giao_thang.png,Nút Xác nhận ở cuối màn hình chi tiết đơn giao thẳng được khoanh,don-giao-thang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_43_nhac_khai_lo.png,Màn hình Nhập mã lô / serial mở ra khi còn dòng chưa khai lô,don-giao-thang,x
+docs/13-3-dat-hang-va-nhap-hang/img/,hd_44_tu_choi_giao_thang.png,Màn hình Từ chối nhận đơn giao thẳng với ô Lý do từ chối,don-giao-thang,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_03_nut_tao_phieu.png,Nút Tạo phiếu trả ở góc trên bên phải màn hình danh sách được khoanh,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_04_chon_nguon_hang.png,Hai nút chọn nguồn hàng ở đầu màn hình tạo phiếu được khoanh,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_05_ma_phieu_nhap.png,Ô Mã phiếu nhập / chuyển kho và nút Tìm được khoanh,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_06_bang_san_pham.png,Bảng Danh sách sản phẩm trả sau khi tìm theo mã phiếu nhập,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_07_o_sl_tra.png,Ô SL trả của dòng hàng đầu tiên được khoanh,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_08_ly_do_tra_hang.png,Ô Lý do trả hàng được khoanh,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_09_nut_luu.png,Hai nút Lưu nháp và Tạo phiếu (chờ duyệt) ở cuối màn hình được khoanh,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_01_man_hinh_danh_sach.png,Màn hình danh sách với phiếu vừa lập ở đầu bảng,tao-phieu-xuat-tra,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_10_menu_xu_ly_nhap.png,"Menu Xử lý của một phiếu Nháp với ba việc Sửa, Nộp phiếu, Huỷ phiếu được khoanh",sua-va-nop-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_02_man_hinh_tao.png,Màn hình sửa phiếu với bảng Danh sách sản phẩm trả,sua-va-nop-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_09_nut_luu.png,Hai nút Lưu nháp và Tạo phiếu (chờ duyệt) ở cuối màn hình được khoanh,sua-va-nop-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_11_xac_nhan_nop.png,Hộp xác nhận Nộp phiếu nháp,sua-va-nop-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_12_loc_danh_sach.png,"Vùng lọc gồm Trạng thái, ô tìm mã phiếu và khoảng ngày tạo được khoanh",tra-cuu-va-xem-chi-tiet,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_13_nut_chi_tiet.png,Nút Chi tiết ở cột Hành động được khoanh,tra-cuu-va-xem-chi-tiet,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_14_man_hinh_chi_tiet.png,Màn hình Chi tiết phiếu xuất trả NCC,tra-cuu-va-xem-chi-tiet,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_15_vong_doi_phieu.png,Dải vòng đời phiếu trên màn hình chi tiết được khoanh,tra-cuu-va-xem-chi-tiet,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_24_nut_xem_lich_su.png,Nút Xem lịch sử ở cuối màn hình chi tiết được khoanh,tra-cuu-va-xem-chi-tiet,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_16_lich_su_xu_ly.png,Màn hình Lịch sử xử lý với các cấp phiếu đã đi qua,tra-cuu-va-xem-chi-tiet,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_17_menu_duyet.png,Menu Xử lý với việc Duyệt được khoanh,duyet-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_18_man_hinh_duyet.png,Màn hình Duyệt phiếu xuất trả NCC,duyet-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_19_sl_duyet.png,Ô SL duyệt của dòng hàng đầu tiên được khoanh,duyet-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_20_serial_duyet.png,Ô Serial duyệt của dòng hàng có serial được khoanh,duyet-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_21_nut_duyet.png,Hai nút Từ chối và Duyệt ở cuối màn hình được khoanh,duyet-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_22_menu_tu_choi.png,Menu Xử lý với việc Từ chối được khoanh,tu-choi-hoac-huy-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_23_xac_nhan_tu_choi.png,Hộp xác nhận Từ chối phiếu trả với ô Lý do từ chối,tu-choi-hoac-huy-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_01_man_hinh_danh_sach.png,Màn hình danh sách với phiếu đã đổi trạng thái,tu-choi-hoac-huy-phieu,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_13_nut_chi_tiet.png,Nút Chi tiết và cột Hành động trên danh sách phiếu trả,chon-ncc-va-gia,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_15_vong_doi_phieu.png,Dải vòng đời phiếu trên màn hình chi tiết,chon-ncc-va-gia,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_13_nut_chi_tiet.png,Danh sách phiếu trả với cột Hành động,xac-nhan-xuat-kho,x
+docs/14-1-lap-va-duyet-phieu-xuat-tra/img/,hd_15_vong_doi_phieu.png,Dải vòng đời phiếu trên màn hình chi tiết,xac-nhan-xuat-kho,x
+docs/14-2-gom-tach-va-xu-ly-hang-tra/img/,hd_20_man_hinh_chi_tiet.png,Màn hình chi tiết phiếu với khối Các đợt trả nhà cung cấp,theo-doi-dot-tra,x
+docs/14-2-gom-tach-va-xu-ly-hang-tra/img/,hd_23_nut_ncc_tu_choi.png,Nút NCC từ chối trên một đợt trả được khoanh,theo-doi-dot-tra,x
+docs/14-2-gom-tach-va-xu-ly-hang-tra/img/,hd_21_khoi_dot_tra.png,Nút NCC xác nhận trên một đợt trả được khoanh,theo-doi-dot-tra,x
+docs/14-2-gom-tach-va-xu-ly-hang-tra/img/,hd_25_quyet_dinh_xu_ly.png,Cụm nút quyết định trên đợt bị từ chối được khoanh,theo-doi-dot-tra,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_02_khoi_hoa_don.png,Nút Tiếp nhận hoá đơn NCC trong khối Hoá đơn điều chỉnh giảm được khoanh,tiep-nhan-hoa-don-ncc,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_03_man_hinh_tiep_nhan.png,Màn hình tiếp nhận hoá đơn điều chỉnh giảm của nhà cung cấp,tiep-nhan-hoa-don-ncc,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_04_vung_keo_tha.png,Vùng kéo thả tệp XML hoá đơn điều chỉnh được khoanh,tiep-nhan-hoa-don-ncc,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_06_doi_soat_khop.png,Màn hình đối soát hoá đơn với kết quả khớp,tiep-nhan-hoa-don-ncc,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_30_doi_soat_tra_hang.png,Màn hình Đối soát hoá đơn trả hàng NCC,doi-soat-va-chot-chung-tu,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_31_duyet_hoa_don_tra.png,Chọn dòng khớp và nút Duyệt,doi-soat-va-chot-chung-tu,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_32_gui_ke_toan.png,Nút Gửi kế toán,doi-soat-va-chot-chung-tu,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_33_ke_toan_tra_hang.png,Màn hình Kế toán duyệt trả hàng NCC,ke-toan-duyet,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_34_chi_tiet_bang_ke.png,Chi tiết bảng kê với nút Duyệt và Trả lại,ke-toan-duyet,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_11_doi_soat_lech.png,Màn hình đối soát với kết quả lệch,xu-ly-khi-lech-hoac-chua-ro,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_12_nut_doi_soat_lai.png,Nút Đối soát lại được khoanh,xu-ly-khi-lech-hoac-chua-ro,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_13_chua_xac_dinh_dau.png,Màn hình đối soát với dải cảnh báo chưa xác định tính chất điều chỉnh,xu-ly-khi-lech-hoac-chua-ro,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_14_chon_tinh_chat.png,Ba lựa chọn tính chất điều chỉnh và nút Ghi nhận được khoanh,xu-ly-khi-lech-hoac-chua-ro,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_15_nut_go_hoa_don.png,Biểu tượng gỡ hoá đơn trong khối Hoá đơn điều chỉnh giảm được khoanh,xu-ly-khi-lech-hoac-chua-ro,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_16_xac_nhan_go.png,Hộp xác nhận gỡ hoá đơn điều chỉnh khỏi đợt trả,xu-ly-khi-lech-hoac-chua-ro,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_17_khoi_vnpost_phat_hanh.png,Nút Phát hành hoá đơn trong khối Hoá đơn điều chỉnh giảm được khoanh,phat-hanh-hoa-don-xuat-tra,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_18_man_hinh_phat_hanh.png,Màn hình Phát hành hoá đơn xuất trả hàng,phat-hanh-hoa-don-xuat-tra,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_19_dong_dien_giai.png,Ô Dòng diễn giải trên hoá đơn được khoanh,phat-hanh-hoa-don-xuat-tra,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_20_nut_phat_hanh.png,Nút Phát hành hoá đơn ở cuối màn hình được khoanh,phat-hanh-hoa-don-xuat-tra,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_21_xac_nhan_phat_hanh.png,Hộp xác nhận phát hành hoá đơn xuất trả hàng,phat-hanh-hoa-don-xuat-tra,x
+docs/14-3-hoa-don-hang-tra-lai/img/,hd_01_man_hinh_chi_tiet.png,Khối hoá đơn của đợt trả sau khi phát hành,phat-hanh-hoa-don-xuat-tra,x
+docs/15-quan-ly-van-chuyen/img/,hd_10_don_vi_danh_sach.png,Màn hình Quản lý đơn vị vận chuyển,don-vi-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_11_nut_them_moi.png,Nút Thêm mới ở góc trên bên phải,don-vi-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_12_form_don_vi.png,Màn hình Thêm đơn vị vận chuyển,don-vi-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_20_nhan_vien_danh_sach.png,Màn hình Quản lý nhân viên vận chuyển,nhan-vien-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_21_nut_them_moi.png,Nút Thêm mới ở góc trên bên phải,nhan-vien-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_22_form_nhan_vien.png,Màn hình Thêm nhân viên vận chuyển,nhan-vien-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_30_tao_don.png,Màn hình Tạo đơn vận chuyển,tao-don-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_31_luu_don.png,Nút Lưu ở chân màn hình Tạo đơn vận chuyển,tao-don-van-chuyen,x
+docs/15-quan-ly-van-chuyen/img/,hd_40_don_danh_sach.png,Màn hình Quản lý đơn vận chuyển,theo-doi-don,x
+docs/15-quan-ly-van-chuyen/img/,hd_41_nut_chi_tiet.png,Nút Chi tiết ở cột Hành động,theo-doi-don,x
+docs/15-quan-ly-van-chuyen/img/,hd_42_doi_trang_thai.png,Màn hình Chi tiết đơn vận chuyển với nút Đổi trạng thái vận chuyển,theo-doi-don,x
+docs/15-quan-ly-van-chuyen/img/,hd_50_nut_thanh_toan.png,Nút Thanh toán ở cột Hành động,thanh-toan-don,x
+docs/15-quan-ly-van-chuyen/img/,hd_51_form_thanh_toan.png,Màn hình Thanh toán đơn vận chuyển,thanh-toan-don,x
+docs/15-quan-ly-van-chuyen/img/,hd_60_nut_cong_no.png,Nút Công nợ ở cột Hành động,cong-no-thanh-toan,x
+docs/15-quan-ly-van-chuyen/img/,hd_61_lich_su_cong_no.png,Màn hình Lịch sử ghi nợ và thanh toán,cong-no-thanh-toan,x
+docs/15-quan-ly-van-chuyen/img/,hd_62_thanh_toan_no.png,Màn hình Thanh toán nợ vận chuyển,cong-no-thanh-toan,x
+docs/15-quan-ly-van-chuyen/img/,hd_70_ghi_nhan_boi_thuong.png,Màn hình Ghi nhận bồi thường với số tiền gợi ý,ghi-nhan-boi-thuong,x
+docs/15-quan-ly-van-chuyen/img/,hd_71_nhap_boi_thuong.png,Ô Số tiền bồi thường và Lý do,ghi-nhan-boi-thuong,x
+docs/15-quan-ly-van-chuyen/img/,hd_80_lich_su_boi_thuong.png,Thẻ Lịch sử bồi thường,thu-hoi-boi-thuong,x
+docs/15-quan-ly-van-chuyen/img/,hd_81_thu_hoi.png,Màn hình Thu hồi bồi thường,thu-hoi-boi-thuong,x
+docs/16-hang-ky-gui/img/,hd_02_menu_cong_no.png,"Đường vào chức năng: menu Đối soát, công nợ rồi mục Công nợ hàng ký gửi",tra-cuu-cong-no-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_03_loc_don_vi.png,"Ô lọc theo tỉnh, xã hoặc điểm bán được khoanh",tra-cuu-cong-no-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_04_o_ma_don_ban.png,Ô tìm kiếm theo mã đơn bán được khoanh,tra-cuu-cong-no-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_05_loc_trang_thai.png,Ô chọn trạng thái được khoanh,tra-cuu-cong-no-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_06_khoang_ngay.png,Ô chọn khoảng ngày giao dịch được khoanh,tra-cuu-cong-no-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_07_bang_cong_no.png,Bảng danh sách các khoản nghĩa vụ với cột Nguồn giá và Trạng thái,tra-cuu-cong-no-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_08_menu_doi_soat.png,"Đường vào chức năng: menu Đối soát, công nợ rồi mục Đối soát hàng ký gửi",sinh-ky-doi-soat,x
+docs/16-hang-ky-gui/img/,hd_50_nut_tao_ky.png,Nút Tạo kỳ đối soát ở góc trên bên phải,sinh-ky-doi-soat,x
+docs/16-hang-ky-gui/img/,hd_12_nut_xem_tat_ca.png,Nút Xem tất cả các kỳ trên dòng nhà cung cấp,sinh-ky-doi-soat,x
+docs/16-hang-ky-gui/img/,hd_16_loc_don_vi_ky.png,Ô lọc đơn vị trên chi tiết kỳ,ra-soat-va-chot-ky,x
+docs/16-hang-ky-gui/img/,hd_51_doi_soat_ncc.png,Thẻ Đối soát với NCC trên chi tiết kỳ,ra-soat-va-chot-ky,x
+docs/16-hang-ky-gui/img/,hd_25_nut_hoa_don_ncc.png,Nút Hoá đơn NCC trên dòng kỳ đã chốt được khoanh,ghi-nhan-hoa-don-ncc,x
+docs/16-hang-ky-gui/img/,hd_26_vung_tai_hoa_don.png,Vùng kéo thả tệp hoá đơn XML được khoanh,ghi-nhan-hoa-don-ncc,x
+docs/16-hang-ky-gui/img/,hd_27_ket_qua_doi_chieu.png,Ô thông báo kết quả đối chiếu Khớp biên bản ở đầu thẻ,ghi-nhan-hoa-don-ncc,x
+docs/16-hang-ky-gui/img/,hd_28_bang_hoa_don.png,Bảng hoá đơn nhà cung cấp của kỳ,ghi-nhan-hoa-don-ncc,x
+docs/16-hang-ky-gui/img/,hd_29_nut_kiem_tong.png,Nút Kiểm tổng lại được khoanh,ghi-nhan-hoa-don-ncc,x
+docs/16-hang-ky-gui/img/,hd_30_nut_xoa_hoa_don.png,Nút Xoá ở cuối dòng hoá đơn được khoanh,ghi-nhan-hoa-don-ncc,x
+docs/16-hang-ky-gui/img/,hd_31_nut_ghi_no.png,Nút Ghi nợ chính thức ở cuối thẻ Hoá đơn NCC được khoanh,ghi-no-chinh-thuc,x
+docs/16-hang-ky-gui/img/,hd_32_man_ghi_no.png,Màn hình xác nhận ghi nợ chính thức với ô chọn kho ghi nợ,ghi-no-chinh-thuc,x
+docs/16-hang-ky-gui/img/,hd_33_o_kho_ghi_no.png,Ô chọn Kho ghi nợ được khoanh,ghi-no-chinh-thuc,x
+docs/16-hang-ky-gui/img/,hd_34_nut_xac_nhan_ghi_no.png,Nút Ghi nợ chính thức trên màn hình xác nhận được khoanh,ghi-no-chinh-thuc,x
+docs/16-hang-ky-gui/img/,hd_35_menu_bao_cao.png,Đường vào chức năng: menu Báo cáo rồi mục Báo cáo hàng ký gửi,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_36_nhan_so_quan_tri.png,Ô nhãn số quản trị ở đầu màn hình báo cáo,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_37_o_theo_ky.png,Ô Theo kỳ đối soát được khoanh,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_38_o_khoang_thoi_gian.png,Ô Khoảng thời gian được khoanh,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_39_bo_loc_con_lai.png,"Ba ô lọc phạm vi tổ chức, nhóm hàng và mã hàng được khoanh",xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_40_nut_xem_bao_cao.png,Nút Xem báo cáo được khoanh,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_41_tab_nxt_bao_cao.png,Thẻ Nhập - Xuất - Tồn của báo cáo hàng ký gửi,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_42_tab_san_luong.png,Thẻ Sản lượng bán,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_43_tab_hieu_suat.png,Thẻ Hiệu suất hàng hoá với cột Vòng quay và Xếp loại,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_44_nguong_xep_loai.png,Hai ô ngưỡng xếp loại bán chạy và chậm luân chuyển được khoanh,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_49_tab_ton_theo_ncc.png,Thẻ Tồn theo NCC / đơn vị nhóm theo nhà cung cấp,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_45_tab_ton_theo_ncc.png,Ô Nhóm theo ở thẻ Tồn theo NCC / đơn vị được khoanh,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_46_nut_xem_diem_ban.png,Nút Xem điểm bán trên dòng cấp xã được khoanh,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_47_nut_doi_chieu.png,Nút Đối chiếu với màn Đối soát kỳ được khoanh,xem-bao-cao-ky-gui,x
+docs/16-hang-ky-gui/img/,hd_48_nut_xuat_excel.png,Nút Xuất Excel ở góc trên bên phải được khoanh,xem-bao-cao-ky-gui,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_02_nut_them_quay.png,Nút Thêm quầy ở góc trên bên phải màn hình danh sách được khoanh,tao-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_03_man_hinh_them_quay.png,Màn hình Thêm quầy thu ngân với ô Tên quầy và ô Mã quầy,tao-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_04_o_ten_quay.png,Ô Tên quầy trên màn hình Thêm quầy thu ngân được khoanh,tao-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_05_o_ma_quay.png,Ô Mã quầy trên màn hình Thêm quầy thu ngân được khoanh,tao-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_06_nut_ok_them_quay.png,Nút Đồng ý ở chân màn hình Thêm quầy thu ngân được khoanh,tao-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_07_nut_sua.png,Nút Sửa ở cột Hành động trên một dòng quầy được khoanh,cap-nhat-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_08_man_hinh_sua_quay.png,Màn hình Cập nhật quầy thu ngân với hai trường đã điền sẵn,cap-nhat-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_09_o_ten_quay_sua.png,Ô Tên quầy trên màn hình Cập nhật quầy thu ngân được khoanh,cap-nhat-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_10_nut_ok_sua_quay.png,Nút Đồng ý ở chân màn hình Cập nhật quầy thu ngân được khoanh,cap-nhat-quay-thu-ngan,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_11_nut_ngung.png,Nút Ngừng ở cột Hành động trên một dòng quầy đang hoạt động được khoanh,ngung-kich-hoat-lai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_12_xac_nhan_ngung.png,Hộp Xác nhận ngừng quầy với hai nút Ngừng quầy và Hủy,ngung-kich-hoat-lai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_13_nut_kich_hoat_lai.png,Nút Kích hoạt lại trên dòng quầy đang ngừng hoạt động được khoanh,ngung-kich-hoat-lai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_14_xac_nhan_kich_hoat.png,Hộp Kích hoạt lại quầy với hai nút Kích hoạt lại và Hủy,ngung-kich-hoat-lai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_15_man_hinh_quy.png,Màn hình Quản lý quỹ với cột Quầy thu ngân trong bảng danh sách,theo-doi-cap-quy-cho-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_16_loc_theo_quay.png,Ô Lọc theo quầy thu ngân trên màn hình Quản lý quỹ được khoanh,theo-doi-cap-quy-cho-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_17_mo_chi_tiet_quy.png,Tên quỹ dạng liên kết trên một dòng của bảng được khoanh,theo-doi-cap-quy-cho-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_18_chi_tiet_quy.png,Màn hình Thông tin chi tiết quỹ với khối Thông tin quỹ và khối Báo cáo quỹ,theo-doi-cap-quy-cho-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_19_nut_cap_quy.png,Nút Cấp quỹ ở chân màn hình Thông tin chi tiết quỹ được khoanh,theo-doi-cap-quy-cho-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_20_man_hinh_cap_quy.png,"Màn hình Cấp quỹ với các trường Loại quỹ, Số tiền cấp quỹ, Thời gian cấp và Nội dung cấp",theo-doi-cap-quy-cho-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_21_nut_ok_cap_quy.png,Nút Đồng ý ở chân màn hình Cấp quỹ được khoanh,theo-doi-cap-quy-cho-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_22_nut_chuyen_quy.png,Nút Chuyển quỹ ở góc trên bên phải màn hình Quản lý quỹ được khoanh,chuyen-quy-giua-hai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_23_man_hinh_chuyen_quy.png,Màn hình Chuyển quỹ với cột quỹ chuyển bên trái và cột quỹ nhận bên phải,chuyen-quy-giua-hai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_24_o_quy_chuyen.png,Ô Quỹ chuyển trên màn hình Chuyển quỹ được khoanh,chuyen-quy-giua-hai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_25_o_quy_nhan.png,Ô Quỹ nhận trên màn hình Chuyển quỹ được khoanh,chuyen-quy-giua-hai-quay,x
+docs/17-quan-ly-quay-thu-ngan/img/,hd_26_nut_ok_chuyen_quy.png,Ô Số tiền chuyển và nút Đồng ý trên màn hình Chuyển quỹ được khoanh,chuyen-quy-giua-hai-quay,x
+docs/18-1-ban-hang-tai-quay/img/,hd_02_nut_ban_hang.png,Nút Bán hàng ở góc trên bên phải màn hình Quản lý đơn hàng được khoanh,mo-man-hinh-ban-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_03_don_tam_dau_tien.png,Màn hình bán hàng vừa mở với một tab đơn tạm và bảng hàng còn trống,mo-man-hinh-ban-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_04_mo_tab_don.png,Dấu cộng bên phải dãy tab đơn được khoanh,mo-man-hinh-ban-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_05_chuyen_tab_don.png,"Hai tab đơn cùng mở, một tab mang tên khách hàng, tab đang chọn được khoanh",mo-man-hinh-ban-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_06_dong_tab_don.png,Dấu nhân đóng tab trên tab đơn được khoanh,mo-man-hinh-ban-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_07_tieu_chi_tim.png,"Ô chọn tiêu chí tìm kiếm và ô tìm sản phẩm ở thanh trên màn hình bán hàng, ô chọn tiêu chí được khoanh",them-san-pham-vao-don,x
+docs/18-1-ban-hang-tai-quay/img/,hd_08_go_tu_khoa.png,"Danh sách gợi ý sản phẩm hiện ra dưới ô tìm kiếm, ô tìm kiếm được khoanh",them-san-pham-vao-don,x
+docs/18-1-ban-hang-tai-quay/img/,hd_09_chon_san_pham_goi_y.png,Dòng sản phẩm trong danh sách gợi ý được khoanh,them-san-pham-vao-don,x
+docs/18-1-ban-hang-tai-quay/img/,hd_10_the_san_pham_ban_chay.png,Thẻ sản phẩm trong khối Danh sách sản phẩm được khoanh,them-san-pham-vao-don,x
+docs/18-1-ban-hang-tai-quay/img/,hd_11_gio_hang_da_co_hang.png,Bảng hàng đã chọn với ba dòng hàng và khối tiền bên phải đã cập nhật,them-san-pham-vao-don,x
+docs/18-1-ban-hang-tai-quay/img/,hd_12_ket_qua_quet.png,Bảng hàng đã chọn có thêm một dòng hàng ngay sau khi quét mã vạch,quet-ma-vach,x
+docs/18-1-ban-hang-tai-quay/img/,hd_13_tieu_chi_barcode.png,"Ô chọn tiêu chí tìm kiếm đang mở với ba mục Tên, SKU và Barcode, mục Barcode được khoanh",quet-ma-vach,x
+docs/18-1-ban-hang-tai-quay/img/,hd_14_man_hinh_chon_san_pham.png,Màn hình Chọn sản phẩm mở ra với khối thông tin cơ bản và bảng lô,chon-lo-serial,x
+docs/18-1-ban-hang-tai-quay/img/,hd_13b_o_tu_dong_mo_chon_lo.png,Ô Tự động mở chọn lô ở cột bên phải màn hình bán hàng được khoanh,chon-lo-serial,x
+docs/18-1-ban-hang-tai-quay/img/,hd_14b_o_so_luong_chon_sp.png,Ô Số lượng trên màn hình Chọn sản phẩm được khoanh,chon-lo-serial,x
+docs/18-1-ban-hang-tai-quay/img/,hd_15_cong_tac_chon_theo_lo.png,Công tắc Chọn theo lô trên màn hình Chọn sản phẩm được khoanh,chon-lo-serial,x
+docs/18-1-ban-hang-tai-quay/img/,hd_16_them_lo.png,Ô + Thêm lô trên màn hình Chọn sản phẩm được khoanh,chon-lo-serial,x
+docs/18-1-ban-hang-tai-quay/img/,hd_17_sl_chon_theo_lo.png,Cột SL chọn trong bảng lô được khoanh,chon-lo-serial,x
+docs/18-1-ban-hang-tai-quay/img/,hd_18_nut_cap_nhat.png,Nút Cập nhật ở chân màn hình Chọn sản phẩm được khoanh,chon-lo-serial,x
+docs/18-1-ban-hang-tai-quay/img/,hd_19_o_so_luong.png,Ô Số lượng trên một dòng hàng của bảng hàng đã chọn được khoanh,dieu-chinh-dong-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_20_o_don_vi.png,Ô Đơn vị trên màn hình Chọn sản phẩm được khoanh,dieu-chinh-dong-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_22_xoa_dong_hang.png,Dấu nhân đỏ cuối dòng hàng và nút Xoá tất cả ở tiêu đề bảng được khoanh,dieu-chinh-dong-hang,x
+docs/18-1-ban-hang-tai-quay/img/,hd_23_bieu_tuong_ban_phim.png,Biểu tượng bàn phím ở thanh trên màn hình bán hàng được khoanh,can-dien-tu,x
+docs/18-1-ban-hang-tai-quay/img/,hd_24_nut_ket_noi_can.png,"Bảng Phím tắt với dòng Kết nối cân và nút Kết nối, nút Kết nối được khoanh",can-dien-tu,x
+docs/18-1-ban-hang-tai-quay/img/,hd_25_dong_hang_nhan_so_can.png,Dòng hàng trong bảng hàng đã chọn đã nhận số lượng theo khối lượng cân,can-dien-tu,x
+docs/18-1-ban-hang-tai-quay/img/,hd_23_bieu_tuong_ban_phim.png,Biểu tượng bàn phím ở thanh trên màn hình bán hàng được khoanh,phim-tat,x
+docs/18-1-ban-hang-tai-quay/img/,hd_26_bang_phim_tat.png,Bảng Phím tắt liệt kê đầy đủ các phím tắt của màn hình bán hàng,phim-tat,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_02_o_tim_khach.png,Ô tìm kiếm khách hàng ở đầu cột bên phải màn hình bán hàng được khoanh,chon-khach-hang,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_03_chon_khach_goi_y.png,"Danh sách gợi ý khách hàng, dòng khách cần chọn được khoanh",chon-khach-hang,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_04_nut_them_khach.png,Dấu cộng thêm khách hàng bên phải ô tìm kiếm được khoanh,chon-khach-hang,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_05_o_ghi_chu_don.png,Ô Ghi chú đơn hàng ở cột bên phải được khoanh,chon-khach-hang,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_06_cua_so_khuyen_mai.png,Cửa sổ Chương trình khuyến mãi với ba thẻ phạm vi và bảng chương trình,ap-dung-khuyen-mai,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_07_dong_khuyen_mai.png,Dòng Chương trình khuyến mại ở cột bên phải được khoanh,ap-dung-khuyen-mai,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_08_the_pham_vi.png,Ba thẻ phạm vi áp dụng ở đầu cửa sổ Chương trình khuyến mãi được khoanh,ap-dung-khuyen-mai,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_09_tim_chien_dich.png,Ô tìm kiếm theo tên chiến dịch và ô Hiển thị các CTKM đã được chọn được khoanh,ap-dung-khuyen-mai,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_10_tich_chon_ctkm.png,Ô chọn ở đầu dòng chương trình khuyến mãi được khoanh,ap-dung-khuyen-mai,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_11_nut_ap_dung_ctkm.png,Nút Áp dụng ở góc trên bên phải cửa sổ Chương trình khuyến mãi được khoanh,ap-dung-khuyen-mai,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_12_o_ma_coupon.png,Ô Mã coupon ở cột bên phải màn hình bán hàng được khoanh,ap-dung-coupon,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_13_nut_ap_dung_coupon.png,Nút Áp dụng bên phải ô Mã coupon được khoanh,ap-dung-coupon,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_14_man_hinh_thong_tin_xuat_hd.png,Màn hình Thông tin xuất hoá đơn với các trường của người mua,xuat-hoa-don-dien-tu,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_15_o_xuat_hoa_don.png,Ô Xuất hoá đơn điện tử ở cột bên phải được khoanh,xuat-hoa-don-dien-tu,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_16_lien_ket_thong_tin_hd.png,Liên kết Thông tin xuất HĐ bên phải ô chọn được khoanh,xuat-hoa-don-dien-tu,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_17_doi_tuong_mua_hang.png,Ô chọn Đối tượng mua hàng trên màn hình Thông tin xuất hoá đơn được khoanh,xuat-hoa-don-dien-tu,x
+docs/18-2-khach-hang-va-uu-dai/img/,hd_18_nut_xac_nhan_hd.png,"Cụm nút Huỷ, Xoá thông tin, Xác nhận ở chân màn hình được khoanh",xuat-hoa-don-dien-tu,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_02_nut_thanh_toan.png,Nút Thanh toán ở cuối cột bên phải màn hình bán hàng được khoanh,mo-man-hinh-thanh-toan,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_03_khoi_tien_thanh_toan.png,Hai dòng Tổng tiền đơn hàng và Tổng tiền cần thanh toán được khoanh,mo-man-hinh-thanh-toan,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_04_hinh_thuc_thanh_toan.png,Nhóm Hình thức thanh toán ở cột trái màn hình Thanh toán được khoanh,mo-man-hinh-thanh-toan,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_05_phuong_thuc_thanh_toan.png,Nhóm Phương thức thanh toán với sáu lựa chọn được khoanh,mo-man-hinh-thanh-toan,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_06_phuong_thuc_tien_mat.png,Phương thức Tiền mặt ở cột trái màn hình Thanh toán được khoanh,thu-tien-mat,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_07_o_tien_khach_dua.png,Ô Nhập số tiền khách đưa trong khối Bảng tính nhanh được khoanh,thu-tien-mat,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_08_chon_nhanh_menh_gia.png,Dãy mệnh giá gợi ý trong khối Chọn nhanh số tiền khách đưa được khoanh,thu-tien-mat,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_09_nut_xac_nhan_thanh_toan.png,Nút Xác nhận thanh toán ở chân màn hình Thanh toán được khoanh,thu-tien-mat,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_10_phuong_thuc_chuyen_khoan.png,Phương thức Chuyển khoản ở cột trái màn hình Thanh toán được khoanh,thu-chuyen-khoan,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_11_chon_tai_khoan_nhan.png,"Danh sách tài khoản nhận chuyển khoản, dòng tài khoản được khoanh",thu-chuyen-khoan,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_09_nut_xac_nhan_thanh_toan.png,Nút Xác nhận thanh toán ở chân màn hình được khoanh,thu-chuyen-khoan,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_12_phuong_thuc_quet_qr.png,Phương thức Quét QR ở cột trái màn hình Thanh toán được khoanh,thu-quet-qr,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_13_kenh_quet_qr.png,Hai kênh VietQR và PostPay ở đầu vùng nội dung được khoanh,thu-quet-qr,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_14_phuong_thuc_diem.png,Phương thức Thanh toán bằng điểm ở cột trái được khoanh,thu-bang-diem,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_15_o_so_diem_su_dung.png,Ô Số điểm sử dụng trong khối Thanh toán bằng điểm tích luỹ được khoanh,thu-bang-diem,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_09_nut_xac_nhan_thanh_toan.png,Nút Xác nhận thanh toán ở chân màn hình được khoanh,thu-bang-diem,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_16_phuong_thuc_da_pt.png,Phương thức Đa phương thức ở cột trái được khoanh,thu-da-phuong-thuc,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_17_o_chia_tien.png,Các ô nhập số tiền theo từng phương thức trong khối Thanh toán đa phương thức được khoanh,thu-da-phuong-thuc,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_18_dong_tong_da_pt.png,Dòng tổng ở cuối khối đa phương thức được khoanh,thu-da-phuong-thuc,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_09_nut_xac_nhan_thanh_toan.png,Nút Xác nhận thanh toán ở chân màn hình được khoanh,thu-da-phuong-thuc,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_19_hinh_thuc_tra_gop.png,Hình thức Trả góp ở cột trái màn hình Thanh toán được khoanh,thu-mot-phan-ghi-no,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_20_o_so_tien_tra_gop.png,Ô Nhập số tiền trả góp và dòng Nợ sau thanh toán được khoanh,thu-mot-phan-ghi-no,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_09_nut_xac_nhan_thanh_toan.png,Nút Xác nhận thanh toán ở chân màn hình được khoanh,thu-mot-phan-ghi-no,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_21_nut_dat_hang_truoc.png,Nút Đặt hàng trước ở khối tiền cuối cột bên phải được khoanh,luu-don-nhap,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_22_the_don_nhap.png,Thẻ thống kê Đặt hàng trước trên màn hình Quản lý đơn hàng được khoanh,luu-don-nhap,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_23_nut_cap_nhat_don_nhap.png,Nút Cập nhật ở góc trên bên phải màn hình chi tiết đơn đặt hàng trước được khoanh,luu-don-nhap,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_24_nut_thanh_toan_sau.png,Nút Thanh toán sau ở khối tiền cuối cột bên phải được khoanh,thanh-toan-sau,x
+docs/18-3-thanh-toan-va-bien-lai/img/,hd_25_don_con_no_tren_danh_sach.png,Danh sách đơn hàng với cột Số tiền còn nợ của đơn vừa ghi nợ,thanh-toan-sau,x
+docs/18-4-quan-ly-don-hang/img/,hd_02_danh_sach_mac_dinh.png,Màn hình Quản lý đơn hàng với danh sách đơn trong ngày,tra-cuu-don-hang,x
+docs/18-4-quan-ly-don-hang/img/,hd_03_o_khoang_thoi_gian.png,Ô chọn khoảng thời gian trên hàng bộ lọc được khoanh,tra-cuu-don-hang,x
+docs/18-4-quan-ly-don-hang/img/,hd_04_o_trang_thai_don.png,Ô chọn trạng thái đơn trên hàng bộ lọc được khoanh,tra-cuu-don-hang,x
+docs/18-4-quan-ly-don-hang/img/,hd_05_o_tim_kiem_don.png,"Ô tìm kiếm mã đơn hàng, số điện thoại khách hàng được khoanh",tra-cuu-don-hang,x
+docs/18-4-quan-ly-don-hang/img/,hd_06_the_thong_ke.png,Dãy thẻ thống kê trên màn hình Quản lý đơn hàng,thong-ke-xuat-excel,x
+docs/18-4-quan-ly-don-hang/img/,hd_07_the_con_no.png,Thẻ thống kê Còn nợ được khoanh,thong-ke-xuat-excel,x
+docs/18-4-quan-ly-don-hang/img/,hd_08_nut_xuat_excel.png,Nút Xuất excel ở thanh công cụ bảng danh sách được khoanh,thong-ke-xuat-excel,x
+docs/18-4-quan-ly-don-hang/img/,hd_09_menu_thao_tac.png,Menu Thao tác trên một dòng đơn hàng đang mở với mục Xem chi tiết được khoanh,xem-chi-tiet-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_10_thong_tin_chung.png,Khối Thông tin chung của màn hình chi tiết đơn hàng,xem-chi-tiet-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_11_lich_su_thanh_toan.png,Khối Lịch sử thanh toán và Nhật ký giao dịch của đơn hàng,xem-chi-tiet-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_12_san_pham_don_goc.png,Khối Sản phẩm đơn gốc với bảng hàng hoá của đơn,xem-chi-tiet-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_13_nut_cap_nhat_thanh_toan.png,Nút + Cập nhật thanh toán ở khối Lịch sử thanh toán được khoanh,ghi-nhan-them-tien,x
+docs/18-4-quan-ly-don-hang/img/,hd_10_thong_tin_chung.png,Khối Thông tin chung với dòng Đã thanh toán và Còn nợ,ghi-nhan-them-tien,x
+docs/18-4-quan-ly-don-hang/img/,hd_14_nut_in_nhiet.png,Nút In nhiệt ở góc trên bên phải màn hình chi tiết đơn được khoanh,in-bien-lai,x
+docs/18-4-quan-ly-don-hang/img/,hd_15_danh_sach_kieu_in.png,Danh sách kiểu in mở ra từ mũi tên bên cạnh nút In nhiệt,in-bien-lai,x
+docs/18-4-quan-ly-don-hang/img/,hd_16_chi_tiet_don_nhap.png,"Màn hình chi tiết đơn đặt hàng trước với ba nút Cập nhật, In nhiệt và Xóa",cap-nhat-xoa-don-nhap,x
+docs/18-4-quan-ly-don-hang/img/,hd_17_nut_cap_nhat.png,Nút Cập nhật ở góc trên bên phải màn hình chi tiết đơn đặt hàng trước được khoanh,cap-nhat-xoa-don-nhap,x
+docs/18-4-quan-ly-don-hang/img/,hd_18_nut_xoa_don_nhap.png,Nút Xóa ở góc trên bên phải màn hình chi tiết đơn đặt hàng trước được khoanh,cap-nhat-xoa-don-nhap,x
+docs/18-4-quan-ly-don-hang/img/,hd_23_o_trang_thai_hoa_don.png,Ô Trạng thái hoá đơn trên hàng bộ lọc được khoanh,phat-hanh-hoa-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_24_tich_chon_don.png,Ô chọn ở đầu dòng đơn hàng trong bảng danh sách được khoanh,phat-hanh-hoa-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_25_nut_phat_hanh.png,Nút Phát hành hoá đơn điện tử ở thanh công cụ bảng được khoanh,phat-hanh-hoa-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_26_man_hinh_xac_nhan_phat_hanh.png,Màn hình Xác nhận xuất hoá đơn với bảng các đơn được chọn,phat-hanh-hoa-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_28_o_chon_mau_hoa_don.png,Ô Chọn mẫu hoá đơn trên dòng đơn trong bảng được khoanh,phat-hanh-hoa-don,x
+docs/18-4-quan-ly-don-hang/img/,hd_27_menu_phat_hanh_hoa_don.png,Menu Thao tác đang mở với mục Phát hành hoá đơn được khoanh,phat-hanh-hoa-don,x
+docs/18-5-doi-tra-hang/img/,hd_02_nut_doi_tra_tu_chi_tiet.png,Nút Đổi trả hàng ở góc trên bên phải màn hình chi tiết đơn được khoanh,bat-dau-don-doi-tra,x
+docs/18-5-doi-tra-hang/img/,hd_03_nut_doi_tra_tu_danh_sach.png,Nút Đổi trả hàng ở góc trên bên phải màn hình Đơn hàng hoàn trả được khoanh,bat-dau-don-doi-tra,x
+docs/18-5-doi-tra-hang/img/,hd_19_canh_bao_qua_han.png,Cảnh báo Đơn hàng quá thời hạn trả hàng với hai nút Hủy và Đồng ý,bat-dau-don-doi-tra,x
+docs/18-5-doi-tra-hang/img/,hd_04_tab_hoan_tra.png,Tab đơn mang tên Hoàn trả kèm mã đơn gốc được khoanh,bat-dau-don-doi-tra,x
+docs/18-5-doi-tra-hang/img/,hd_05_o_so_luong_tra.png,Ô Số lượng trên một dòng của bảng Hàng hoàn trả được khoanh,chon-hang-tra,x
+docs/18-5-doi-tra-hang/img/,hd_06_cot_thao_tac_tra.png,Cột Thao tác trên dòng hàng hoàn trả được khoanh,chon-hang-tra,x
+docs/18-5-doi-tra-hang/img/,hd_07_o_ly_do_tra_hang.png,Ô Lý do trả hàng ở cột bên phải được khoanh,chon-hang-tra,x
+docs/18-5-doi-tra-hang/img/,hd_08_o_tim_san_pham_doi.png,Ô Tìm kiếm sản phẩm đổi ở nửa dưới màn hình đổi trả được khoanh,them-hang-doi,x
+docs/18-5-doi-tra-hang/img/,hd_09_bang_hang_doi.png,Bảng hàng đổi với dòng hàng mới vừa thêm,them-hang-doi,x
+docs/18-5-doi-tra-hang/img/,hd_10_o_phi_tra_hang.png,Ô Phí trả hàng ở cột bên phải được khoanh,them-hang-doi,x
+docs/18-5-doi-tra-hang/img/,hd_11_khoi_tien_doi_tra.png,Khối tiền bên phải màn hình đổi trả với dòng Cần thanh toán,them-hang-doi,x
+docs/18-5-doi-tra-hang/img/,hd_12_bang_qua_tang.png,Bảng quà tặng của đơn gốc trên màn hình đổi trả,xu-ly-qua-tang,x
+docs/18-5-doi-tra-hang/img/,hd_14_nut_hoan_tra.png,Nút Đổi trả hàng ở cuối cột bên phải màn hình đổi trả được khoanh,xu-ly-qua-tang,x
+docs/18-5-doi-tra-hang/img/,hd_13_phuong_thuc_hoan_tra.png,Nhóm Phương thức hoàn trả với hai lựa chọn Tiền mặt và Chuyển khoản được khoanh,hoan-tien-va-chot-don,x
+docs/18-5-doi-tra-hang/img/,hd_14_nut_hoan_tra.png,Nút Đổi trả hàng ở cuối cột bên phải màn hình đổi trả được khoanh,hoan-tien-va-chot-don,x
+docs/18-5-doi-tra-hang/img/,hd_15_man_hinh_don_hoan_tra.png,Màn hình Đơn hàng hoàn trả với bộ lọc và bảng danh sách,tra-cuu-don-hoan-tra,x
+docs/18-5-doi-tra-hang/img/,hd_16_o_khoang_ngay.png,Hai ô Ngày bắt đầu và Ngày kết thúc trên hàng bộ lọc được khoanh,tra-cuu-don-hoan-tra,x
+docs/18-5-doi-tra-hang/img/,hd_17_o_ma_don.png,Ô Mã đơn trên hàng bộ lọc được khoanh,tra-cuu-don-hoan-tra,x
+docs/18-5-doi-tra-hang/img/,hd_18_nut_xuat_excel_hoan_tra.png,Nút Xuất Excel ở góc trên bên phải màn hình Đơn hàng hoàn trả được khoanh,tra-cuu-don-hoan-tra,x
+docs/18-5-doi-tra-hang/img/,hd_00_menu.png,Đường vào chức năng: menu Đơn hàng rồi mục Đơn hàng đổi trả,duyet-don-hoan-qua-han,x
+docs/18-5-doi-tra-hang/img/,hd_20_loc_trang_thai.png,Ô Chọn trạng thái trên hàng bộ lọc được khoanh,duyet-don-hoan-qua-han,x
+docs/18-5-doi-tra-hang/img/,hd_21_cot_trang_thai.png,Cột Trạng thái trên dòng đơn Chờ duyệt được khoanh,duyet-don-hoan-qua-han,x
+docs/18-5-doi-tra-hang/img/,hd_22_nut_duyet_tu_choi.png,Ba biểu tượng ở cột Hành động của dòng đơn Chờ duyệt được khoanh,duyet-don-hoan-qua-han,x
+docs/18-5-doi-tra-hang/img/,hd_23_xac_nhan_duyet.png,Hộp xác nhận phê duyệt đơn hoàn trả hàng quá hạn,duyet-don-hoan-qua-han,x
+docs/18-5-doi-tra-hang/img/,hd_24_xac_nhan_tu_choi.png,Hộp xác nhận không phê duyệt đơn hoàn trả hàng quá hạn,duyet-don-hoan-qua-han,x
+docs/18-5-doi-tra-hang/img/,hd_28_ma_don_tra.png,Cột Mã đơn trả trên dòng đầu bảng danh sách được khoanh,xem-chi-tiet-don-hoan-tra,x
+docs/18-5-doi-tra-hang/img/,hd_25_man_hinh_chi_tiet_hoan_tra.png,Màn hình Chi tiết đơn trả hàng với khối Thông tin chung,xem-chi-tiet-don-hoan-tra,x
+docs/18-5-doi-tra-hang/img/,hd_26_so_tien_hoan_tra.png,Hai dòng Số tiền hoàn trả và Phí hoàn trả được khoanh,xem-chi-tiet-don-hoan-tra,x
+docs/18-5-doi-tra-hang/img/,hd_27_bang_san_pham_tra.png,Bảng Sản phẩm trả hàng ở cuối màn hình chi tiết được khoanh,xem-chi-tiet-don-hoan-tra,x
+docs/19-quan-ly-khach-hang/img/,hd_00_menu.png,Mục Khách hàng trên menu bên trái,tra-cuu-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_01_danh_sach.png,Màn hình Quản lý khách hàng,tra-cuu-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_02_o_tim_kiem.png,Ô tìm kiếm theo tên hoặc số điện thoại khách hàng,tra-cuu-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_03_bo_loc_nang_cao.png,"Các ô lọc Trạng thái, Loại khách hàng, Nhóm khách hàng và Chi nhánh/điểm bán",tra-cuu-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_04_tuy_chinh_cot.png,Biểu tượng Tùy chỉnh cột hiển thị trên thanh tiêu đề bảng,tra-cuu-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_05_danh_sach_diem_ban.png,Màn hình danh sách khi đăng nhập bằng tài khoản cấp điểm bán,tra-cuu-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_06_nut_them_khach_hang.png,Nút Thêm khách hàng ở góc trên bên phải màn hình danh sách,them-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_07_man_hinh_them_tab_thong_tin.png,"Màn hình Thêm khách hàng, tab Thông tin",them-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_08_o_ten_ma_va_so_dien_thoai.png,"Ba trường bắt buộc: Tên khách hàng, Mã khách hàng và Số điện thoại",them-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_09_tab_thong_tin_xuat_hoa_don.png,Tab Thông tin xuất hoá đơn của màn hình Thêm khách hàng,them-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_10_nut_hoan_thanh_them_moi.png,Nút Lưu ở góc dưới bên phải màn hình Thêm khách hàng,them-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_11_mo_ho_so_de_sua.png,Bấm vào tên khách hàng trên bảng để mở hồ sơ,cap-nhat-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_12_nut_sua_thong_tin.png,Nút Sửa thông tin trên màn hình chi tiết khách hàng,cap-nhat-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_13_man_hinh_sua_thong_tin.png,Màn hình Sửa thông tin với dữ liệu khách hàng đã nạp sẵn,cap-nhat-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_14_nut_hoan_thanh_sua.png,Nút Lưu ở góc dưới bên phải màn hình Sửa thông tin,cap-nhat-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_15_mo_chi_tiet_khach_hang.png,Bấm vào tên khách hàng trên bảng,xem-ho-so-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_16_chi_tiet_thong_tin_ca_nhan.png,"Màn hình chi tiết khách hàng, tab Thông tin cá nhân",xem-ho-so-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_17_chi_tiet_toan_bo_khoi_thong_tin.png,Toàn bộ bốn khối thông tin của tab Thông tin cá nhân,xem-ho-so-khach-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_18_nut_ngung_hoat_dong.png,Nút Ngừng hoạt động trên màn hình chi tiết khách hàng,ngung-kich-hoat-xoa,x
+docs/19-quan-ly-khach-hang/img/,hd_19_xac_nhan_ngung_hoat_dong.png,Hộp xác nhận ngừng hoạt động khách hàng,ngung-kich-hoat-xoa,x
+docs/19-quan-ly-khach-hang/img/,hd_20_nut_kich_hoat_lai.png,Nút Kích hoạt lại trên hồ sơ khách đã ngừng hoạt động,ngung-kich-hoat-xoa,x
+docs/19-quan-ly-khach-hang/img/,hd_21_nut_xoa.png,Nút Xóa trên màn hình chi tiết khách hàng,ngung-kich-hoat-xoa,x
+docs/19-quan-ly-khach-hang/img/,hd_22_xac_nhan_xoa.png,Hộp xác nhận xoá khách hàng,ngung-kich-hoat-xoa,x
+docs/19-quan-ly-khach-hang/img/,hd_23_tab_don_hang.png,Tab Đơn hàng trên màn hình chi tiết khách hàng,xem-don-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_24_don_hang_chon_thoi_gian.png,Ô chọn khoảng thời gian phía trên bảng đơn hàng,xem-don-hang,x
+docs/19-quan-ly-khach-hang/img/,hd_25_tab_vi_diem.png,Tab Ví điểm trên màn hình chi tiết khách hàng,xem-vi-diem,x
+docs/19-quan-ly-khach-hang/img/,hd_26_vi_diem_bo_loc.png,Hai ô lọc Hình thức và Phân loại phía trên bảng lịch sử tích điểm,xem-vi-diem,x
+docs/19-quan-ly-khach-hang/img/,hd_27_tab_san_pham_da_mua.png,Tab Sản phẩm đã mua trên màn hình chi tiết khách hàng,xem-san-pham-da-mua,x
+docs/19-quan-ly-khach-hang/img/,hd_28_bang_san_pham_da_mua.png,Bảng sản phẩm khách hàng đã mua,xem-san-pham-da-mua,x
+docs/19-quan-ly-khach-hang/img/,hd_29_tab_cong_no.png,Tab Công nợ khách hàng trên màn hình chi tiết,theo-doi-cong-no,x
+docs/19-quan-ly-khach-hang/img/,hd_30_cong_no_the_tong_hop.png,Bốn thẻ tổng hợp công nợ và danh sách đơn còn nợ,theo-doi-cong-no,x
+docs/19-quan-ly-khach-hang/img/,hd_31_nut_thanh_toan.png,Nút Thanh toán trên tab Công nợ khách hàng,theo-doi-cong-no,x
+docs/19-quan-ly-khach-hang/img/,hd_32_man_hinh_thanh_toan_no.png,Màn hình Thanh toán nợ khách hàng,theo-doi-cong-no,x
+docs/19-quan-ly-khach-hang/img/,hd_33_thanh_toan_cac_o_can_nhap.png,Các ô cần nhập và bảng chọn phiếu được thanh toán,theo-doi-cong-no,x
+docs/19-quan-ly-khach-hang/img/,hd_34_nut_luu_phieu_thanh_toan.png,Nút Lưu ở góc trên bên phải màn hình thanh toán nợ,theo-doi-cong-no,x
+docs/19-quan-ly-khach-hang/img/,hd_35_nut_nhap_excel.png,Nút Nhập Excel ở góc trên bên phải màn hình danh sách,nhap-khach-hang-tu-excel,x
+docs/19-quan-ly-khach-hang/img/,hd_36_man_hinh_nhap_excel.png,Màn hình Nhập khách hàng từ file excel,nhap-khach-hang-tu-excel,x
+docs/19-quan-ly-khach-hang/img/,hd_37_nhap_excel_cac_thao_tac.png,"Nút Tải về file mẫu, vùng chọn tệp và ô Dừng lại khi có lỗi",nhap-khach-hang-tu-excel,x
+docs/19-quan-ly-khach-hang/img/,hd_38_nut_xac_nhan_nhap.png,Nút Xác nhận nhập ở đáy màn hình nhập tệp,nhap-khach-hang-tu-excel,x
+docs/19-quan-ly-khach-hang/img/,hd_39_lich_su_nhap_excel.png,Tab Lịch sử nhập và nút Tải file lỗi,nhap-khach-hang-tu-excel,x
+docs/19-quan-ly-khach-hang/img/,hd_40_nut_xuat_excel.png,Nút Xuất Excel ở góc trên bên phải màn hình danh sách,xuat-danh-sach-ra-excel,x
+docs/19-quan-ly-khach-hang/img/,hd_41_man_hinh_xuat_excel.png,Màn hình Xuất excel danh sách khách hàng,xuat-danh-sach-ra-excel,x
+docs/19-quan-ly-khach-hang/img/,hd_42_xuat_excel_cac_thao_tac.png,"Nút Xuất file excel, Cập nhật trạng thái và Tải xuống",xuat-danh-sach-ra-excel,x
+docs/20-khach-hang-than-thiet/img/,hd_03_nut_them_tich_diem.png,Liên kết Thêm chương trình tích điểm ở ô bên trái được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_04_man_hinh_tao_tich_diem.png,Màn hình Tạo chương trình tích điểm,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_05_cong_tac_su_dung.png,Công tắc Sử dụng chương trình tích điểm được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_06_chon_loai_tich_diem.png,Hai thẻ Đơn hàng và Sản phẩm được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_07_ty_le_tich_diem.png,Ô Số tiền chi tiêu trong khối Tỷ lệ tích điểm được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_08_thoi_gian_ap_dung.png,Ô chọn khoảng ngày trong khối Thời gian áp dụng được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_09_dieu_kien.png,Ô tích Không tích điểm cho sản phẩm giảm giá và ô tích Giá trị đơn hàng tối thiểu được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_10_tich_diem_nganh_hang.png,Ô tích Tích điểm sản phẩm theo ngành hàng cùng hai ô chọn danh mục được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_11_doi_tuong_ap_dung.png,Hai nút tròn Toàn bộ khách hàng và Nhóm khách hàng được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_12_chon_nhom_khach_hang.png,Ô Tìm kiếm và chọn nhóm khách hàng được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_13_nut_xac_nhan.png,Nút Xác nhận ở góc trên bên phải màn hình được khoanh,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_01_man_hinh_chinh.png,Màn hình Quản lý chiến dịch Loyalty sau khi tạo chương trình,tao-chuong-trinh-tich-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_17_nut_them_doi_diem.png,Liên kết Thêm chương trình đổi điểm ở ô bên phải được khoanh,tao-chuong-trinh-doi-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_18_man_hinh_tao_doi_diem.png,Màn hình Tạo chương trình đổi điểm,tao-chuong-trinh-doi-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_19_ty_le_doi_diem.png,Ô Số tiền chi tiêu trong khối Tỷ lệ đổi điểm được khoanh,tao-chuong-trinh-doi-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_20_thoi_gian_doi_diem.png,Ô chọn khoảng ngày trong khối Thời gian áp dụng được khoanh,tao-chuong-trinh-doi-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_21_dieu_kien_doi_diem.png,Ô tích Giá trị đơn hàng tối thiểu được khoanh,tao-chuong-trinh-doi-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_27_nut_xac_nhan_doi_diem.png,Nút Xác nhận ở góc trên bên phải màn hình được khoanh,tao-chuong-trinh-doi-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_01_man_hinh_chinh.png,Màn hình Quản lý chiến dịch Loyalty sau khi tạo chương trình đổi điểm,tao-chuong-trinh-doi-diem,x
+docs/20-khach-hang-than-thiet/img/,hd_14_the_pham_vi.png,Thẻ Phạm vi áp dụng ở đầu màn hình cấu hình được khoanh,chon-pham-vi-ap-dung,x
+docs/20-khach-hang-than-thiet/img/,hd_15_chon_pham_vi_cu_the.png,Hai nút tròn Toàn hệ thống và Chọn phạm vi cụ thể được khoanh,chon-pham-vi-ap-dung,x
+docs/20-khach-hang-than-thiet/img/,hd_16_bang_chon_don_vi.png,Dòng Áp dụng cho và cột Cấp tỉnh trong bảng chọn đơn vị được khoanh,chon-pham-vi-ap-dung,x
+docs/20-khach-hang-than-thiet/img/,hd_13_nut_xac_nhan.png,Nút Xác nhận ở góc trên bên phải màn hình được khoanh,chon-pham-vi-ap-dung,x
+docs/20-khach-hang-than-thiet/img/,hd_23_chi_tiet_tich_diem.png,Màn hình chi tiết chương trình tích điểm,chon-pham-vi-ap-dung,x
+docs/20-khach-hang-than-thiet/img/,hd_22_nut_xem_chi_tiet.png,Liên kết Xem chi tiết ở góc dưới bên phải ô chương trình được khoanh,xem-chi-tiet-va-chinh-sua,x
+docs/20-khach-hang-than-thiet/img/,hd_23_chi_tiet_tich_diem.png,Màn hình Chi tiết chương trình tích điểm,xem-chi-tiet-va-chinh-sua,x
+docs/20-khach-hang-than-thiet/img/,hd_24_chi_tiet_doi_diem.png,Màn hình Chi tiết chương trình đổi điểm,xem-chi-tiet-va-chinh-sua,x
+docs/20-khach-hang-than-thiet/img/,hd_25_nut_chinh_sua.png,Liên kết Chỉnh sửa ở góc dưới bên phải ô chương trình được khoanh,xem-chi-tiet-va-chinh-sua,x
+docs/20-khach-hang-than-thiet/img/,hd_26_man_hinh_cap_nhat.png,Hai thẻ Đơn hàng và Sản phẩm trên màn hình Cập nhật chương trình tích điểm được khoanh,xem-chi-tiet-va-chinh-sua,x
+docs/20-khach-hang-than-thiet/img/,hd_05_cong_tac_su_dung.png,Công tắc Sử dụng chương trình tích điểm được khoanh,xem-chi-tiet-va-chinh-sua,x
+docs/20-khach-hang-than-thiet/img/,hd_01_man_hinh_chinh.png,Màn hình Quản lý chiến dịch Loyalty với nhãn trạng thái của từng chương trình,xem-chi-tiet-va-chinh-sua,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_10_tong_quan.png,Thẻ Tổng quan công nợ nộp tiền,tong-quan,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_11_canh_bao.png,Khối Cảnh báo cần xử lý và danh sách điểm bán chưa chốt ngày,tong-quan,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_20_chenh_lech_danh_sach.png,Thẻ Duyệt chênh lệch két,duyet-chenh-lech-ket,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_21_tu_choi.png,Màn hình Từ chối giải trình chênh lệch,duyet-chenh-lech-ket,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_30_chot_ngay.png,Thẻ Chốt ngày và tra soát giao dịch,chot-ngay,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_31_nut_chot_ngay.png,Nút Chốt ngày trên dòng ngày làm việc,chot-ngay,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_40_phieu_nop_danh_sach.png,Thẻ Phiếu nộp tiền mặt với nút Lập phiếu nộp tiền,phieu-nop-tien-mat,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_41_lap_phieu.png,Màn hình Lập phiếu nộp tiền với các khoản còn trong két,phieu-nop-tien-mat,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_42_ban_giao.png,Màn hình Bàn giao tiền cho đơn vị vận chuyển,phieu-nop-tien-mat,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_50_chuyen_ban_giao.png,Thẻ Bưu điện Tỉnh nhận tiền với danh sách chuyến bàn giao,tinh-nhan-tien,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_51_lap_chuyen.png,Màn hình Lập chuyến bàn giao tiền mặt,tinh-nhan-tien,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_52_xac_nhan_thuc_nhan.png,Màn hình Kiểm đếm và xác nhận thực nhận tiền mặt,tinh-nhan-tien,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_60_phieu_tu_ghi.png,Thẻ Tỉnh xác nhận phiếu tự ghi,xac-nhan-phieu-tu-ghi,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_61_xac_nhan.png,Màn hình Xác nhận nhận tiền,xac-nhan-phieu-tu-ghi,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_70_no_dau_ky.png,Thẻ Nợ đầu kỳ điểm bán,no-dau-ky,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_71_khai_no.png,Màn hình Khai nợ đầu kỳ cho điểm bán,no-dau-ky,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_80_doi_soat_danh_sach.png,Thẻ Đối soát công nợ bán hàng,doi-soat-cong-no,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_81_xem_doi_soat.png,Màn hình đối soát kỳ với từng điểm bán,doi-soat-cong-no,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_90_no_dvvc.png,Thẻ Nợ đơn vị vận chuyển,no-don-vi-van-chuyen,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_91_bang_lech.png,Bảng các khoản lệch theo túi tiền,no-don-vi-van-chuyen,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_100_chung_tu.png,"Thẻ Chứng từ thu, nộp tiền",chung-tu-thu-nop,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_101_in_chung_tu.png,Nút In chứng từ,chung-tu-thu-nop,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_110_bao_cao.png,Thẻ Báo cáo công nợ nộp tiền,bao-cao,x
+docs/23-cong-no-diem-ban-tinh/img/,hd_111_chenh_lech_don_vi.png,Thẻ Chênh lệch theo đơn vị,bao-cao,x
+docs/24-cong-no-nhan-vien/img/,hd_00_menu.png,"Menu Đối soát, công nợ với mục Công nợ nhân viên",tra-cuu-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_01_man_hinh_chinh.png,"Màn hình Công nợ nhân viên, thẻ Công nợ theo đơn hàng",tra-cuu-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_02_chon_diem_ban.png,Ô chọn điểm bán được khoanh,tra-cuu-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_03_chon_khoang_ngay.png,Ô chọn khoảng ngày được khoanh,tra-cuu-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_04_o_tim_kiem.png,Ô tìm kiếm tên và số điện thoại nhân viên được khoanh,tra-cuu-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_05_tong_cong_no.png,Dòng Tổng công nợ được khoanh,tra-cuu-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_06_nut_chi_tiet_don_hang.png,Nút Chi tiết ở cột Hành động được khoanh,tra-cuu-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_01_man_hinh_chinh.png,"Màn hình Công nợ nhân viên, thẻ Công nợ theo đơn hàng",xuat-danh-sach-ra-excel,x
+docs/24-cong-no-nhan-vien/img/,hd_07_nut_xuat_excel.png,Nút Xuất Excel được khoanh,xuat-danh-sach-ra-excel,x
+docs/24-cong-no-nhan-vien/img/,hd_08_ngan_xuat_excel.png,Màn hình Xuất Excel,xuat-danh-sach-ra-excel,x
+docs/24-cong-no-nhan-vien/img/,hd_06_nut_chi_tiet_don_hang.png,Nút Chi tiết ở cột Hành động được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_09_chi_tiet_don_hang.png,Thẻ Công nợ nhân viên trong hồ sơ nhân viên,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_10_chon_cua_hang.png,Ô chọn cửa hàng được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_11_chon_khoang_ngay_nv.png,Ô chọn khoảng ngày được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_12_tim_kiem_khach.png,Ô tìm kiếm theo tên khách hàng hoặc mã đơn được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_13_chon_trang_thai.png,Ô chọn trạng thái được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_14_mo_rong_dong.png,Dòng phiếu đã bung ra lịch sử thu tiền,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_15_ma_phieu.png,Mã phiếu dạng liên kết được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_16_nut_thanh_toan_khach.png,Nút Thanh toán trên dòng phiếu được khoanh,ghi-nhan-tien-khach-tra,x
+docs/24-cong-no-nhan-vien/img/,hd_17_man_hinh_thanh_toan_khach.png,Màn hình Thanh toán nợ khách hàng,ghi-nhan-tien-khach-tra,x
+docs/24-cong-no-nhan-vien/img/,hd_18_thu_tu_phieu_no.png,Ô chọn thứ tự phiếu nợ được khoanh,ghi-nhan-tien-khach-tra,x
+docs/24-cong-no-nhan-vien/img/,hd_19_so_tien_thanh_toan_khach.png,Ô nhập số tiền ở cột Thanh toán được khoanh,ghi-nhan-tien-khach-tra,x
+docs/24-cong-no-nhan-vien/img/,hd_20_phuong_thuc_va_quy.png,Ô Phương thức thanh toán và ô Quỹ thu được khoanh,ghi-nhan-tien-khach-tra,x
+docs/24-cong-no-nhan-vien/img/,hd_21_nut_luu_khach.png,Nút Lưu được khoanh,ghi-nhan-tien-khach-tra,x
+docs/24-cong-no-nhan-vien/img/,hd_36_nut_the_cua_hang.png,Thẻ Công nợ với cửa hàng được khoanh,tra-cuu-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_23_tim_kiem_cua_hang.png,Ô tìm kiếm tên và số điện thoại nhân viên được khoanh,tra-cuu-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_24_trang_thai_tra_no.png,Ô chọn trạng thái trả nợ được khoanh,tra-cuu-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_22_the_cua_hang.png,Bảng Danh sách công nợ theo nhân viên,tra-cuu-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_25_nut_chi_tiet_cua_hang.png,Nút Chi tiết ở cột Hành động được khoanh,tra-cuu-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_25_nut_chi_tiet_cua_hang.png,Nút Chi tiết ở cột Hành động được khoanh,xem-chi-tiet-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_26_chi_tiet_cua_hang.png,Màn hình Chi tiết công nợ nhân viên,xem-chi-tiet-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_27_ba_the_so_lieu.png,"Ba thẻ Tổng nợ, Đã trả, Còn lại được khoanh",xem-chi-tiet-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_26_chi_tiet_cua_hang.png,Màn hình Chi tiết công nợ nhân viên,xem-chi-tiet-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_28_lich_su_ghi_no.png,Thẻ Lịch sử ghi nợ,xem-chi-tiet-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_29_lich_su_thanh_toan.png,Thẻ Lịch sử thanh toán,xem-chi-tiet-cong-no-voi-cua-hang,x
+docs/24-cong-no-nhan-vien/img/,hd_30_nut_thanh_toan_cua_hang.png,Nút Thanh toán ở cuối màn hình chi tiết được khoanh,ghi-nhan-nhan-vien-tra-no,x
+docs/24-cong-no-nhan-vien/img/,hd_31_man_hinh_thanh_toan_nv.png,Màn hình Thanh toán công nợ nhân viên,ghi-nhan-nhan-vien-tra-no,x
+docs/24-cong-no-nhan-vien/img/,hd_32_tong_tien_thanh_toan.png,Ô Tổng số tiền thanh toán được khoanh,ghi-nhan-nhan-vien-tra-no,x
+docs/24-cong-no-nhan-vien/img/,hd_34_so_tien_tung_khoan.png,Ô nhập Số tiền trả của một khoản nợ được khoanh,ghi-nhan-nhan-vien-tra-no,x
+docs/24-cong-no-nhan-vien/img/,hd_33_phuong_thuc_thanh_toan.png,Ô Phương thức thanh toán được khoanh,ghi-nhan-nhan-vien-tra-no,x
+docs/24-cong-no-nhan-vien/img/,hd_35_ghi_chu_va_nut_luu.png,Ô Ghi chú và nút Thanh toán được khoanh,ghi-nhan-nhan-vien-tra-no,x
+docs/25-cong-no-tinh-va-tct/img/,hd_10_tct_danh_sach.png,Màn hình Công nợ nội bộ — Tổng công ty,theo-doi-tct,x
+docs/25-cong-no-tinh-va-tct/img/,hd_11_tct_chi_tiet.png,Biểu tượng Chi tiết phiếu nợ và nút Lịch sử ở cột Thao tác,theo-doi-tct,x
+docs/25-cong-no-tinh-va-tct/img/,hd_20_tinh_tong_quan.png,Màn hình Công nợ nội bộ của Bưu điện Tỉnh,theo-doi-tinh,x
+docs/25-cong-no-tinh-va-tct/img/,hd_21_lich_su.png,Thẻ Lịch sử công nợ nội bộ,theo-doi-tinh,x
+docs/25-cong-no-tinh-va-tct/img/,hd_30_nut_khai_bao.png,Nút Khai báo thanh toán,khai-bao-thanh-toan,x
+docs/25-cong-no-tinh-va-tct/img/,hd_31_khai_bao.png,Màn hình Khai báo phiếu thanh toán công nợ nội bộ,khai-bao-thanh-toan,x
+docs/25-cong-no-tinh-va-tct/img/,hd_40_phieu_thanh_toan.png,Thẻ Phiếu thanh toán với nút Xác nhận và Từ chối,xac-nhan-thanh-toan,x
+docs/25-cong-no-tinh-va-tct/img/,hd_41_xac_nhan.png,Hộp xác nhận phiếu thanh toán,xac-nhan-thanh-toan,x
+docs/25-cong-no-tinh-va-tct/img/,hd_50_hoa_don_noi_bo.png,Màn hình Hoá đơn nội bộ,hoa-don-noi-bo,x
+docs/25-cong-no-tinh-va-tct/img/,hd_51_xuat_hoa_don.png,Nút Xuất hoá đơn sau khi tích chứng từ,hoa-don-noi-bo,x
+docs/26-phieu-thu/img/,hd_02_bo_loc.png,"Ô Tìm kiếm theo mã, ô Chọn nguồn thu và ô chọn khoảng thời gian được khoanh",tra-cuu-phieu-thu,x
+docs/26-phieu-thu/img/,hd_03_the_phuong_thuc.png,Bốn thẻ lọc phương thức thanh toán và dòng Tổng tiền thu được khoanh,tra-cuu-phieu-thu,x
+docs/26-phieu-thu/img/,hd_04_hanh_dong_dong.png,"Ba biểu tượng sửa, in phiếu và xoá ở cột Hành động được khoanh",tra-cuu-phieu-thu,x
+docs/26-phieu-thu/img/,hd_05_xuat_excel.png,Nút Xuất excel ở góc trên bên phải màn hình được khoanh,tra-cuu-phieu-thu,x
+docs/26-phieu-thu/img/,hd_20_nut_them_phieu_thu.png,Nút Thêm phiếu thu ở góc trên bên phải màn hình danh sách được khoanh,lap-phieu-thu,x
+docs/26-phieu-thu/img/,hd_21_form_thong_tin_phieu.png,"Ô Danh mục phiếu, ô Thu từ và ô Quỹ thu được khoanh trên màn hình Phiếu thu tiền",lap-phieu-thu,x
+docs/26-phieu-thu/img/,hd_22_form_so_tien.png,Ô Số tiền cần thu và ô Ghi chú được khoanh,lap-phieu-thu,x
+docs/26-phieu-thu/img/,hd_23_nut_hoan_thanh.png,Nút Hoàn thành ở góc trên bên phải màn hình Phiếu thu tiền được khoanh,lap-phieu-thu,x
+docs/26-phieu-thu/img/,hd_04_hanh_dong_dong.png,"Biểu tượng bút chì, máy in và dấu nhân ở cột Hành động được khoanh",xem-va-sua-phieu-thu,x
+docs/26-phieu-thu/img/,hd_40_chi_tiet_phieu_thu.png,Nút Chỉnh sửa ở góc trên bên phải màn hình Chi tiết phiếu thu tiền được khoanh,xem-va-sua-phieu-thu,x
+docs/26-phieu-thu/img/,hd_04_hanh_dong_dong.png,"Biểu tượng bút chì, máy in và dấu nhân ở cột Hành động được khoanh",xoa-phieu-thu,x
+docs/26-phieu-thu/img/,hd_60_xac_nhan_xoa.png,Hộp xác nhận xoá phiếu thu với nút Đồng ý được khoanh,xoa-phieu-thu,x
+docs/26-phieu-thu/img/,hd_80_nut_danh_muc.png,Nút Danh mục phiếu thu ở góc trên bên phải màn hình danh sách được khoanh,quan-ly-danh-muc,x
+docs/26-phieu-thu/img/,hd_81_danh_sach_danh_muc.png,Ô Tìm kiếm danh mục theo tên và nút Thêm mới được khoanh,quan-ly-danh-muc,x
+docs/26-phieu-thu/img/,hd_82_them_danh_muc.png,Ô Tên danh mục và nút Lưu trên màn hình Thêm mới danh mục được khoanh,quan-ly-danh-muc,x
+docs/27-doi-soat-hoa-don/img/,hd_02_nut_upload.png,Nút Upload XML ở góc trên bên phải màn hình danh sách,tai-len-hoa-don-xml,x
+docs/27-doi-soat-hoa-don/img/,hd_03_man_hinh_upload.png,Khung kéo thả tệp trên màn hình Upload hoá đơn XML,tai-len-hoa-don-xml,x
+docs/27-doi-soat-hoa-don/img/,hd_04_nut_upload_xac_nhan.png,Nút Upload trên màn hình Upload hoá đơn XML,tai-len-hoa-don-xml,x
+docs/27-doi-soat-hoa-don/img/,hd_05_ket_qua_upload.png,"Danh sách sau khi tải lên, hoá đơn mới đã có trạng thái đối soát",tai-len-hoa-don-xml,x
+docs/27-doi-soat-hoa-don/img/,hd_01_man_hinh_chinh.png,Màn hình Đối soát hoá đơn PO ở thẻ Theo phiếu PO,tra-cuu-doi-soat,x
+docs/27-doi-soat-hoa-don/img/,hd_10_o_tim_kiem.png,"Ô tìm kiếm Mã PO, số HĐ, MST, NCC được khoanh",tra-cuu-doi-soat,x
+docs/27-doi-soat-hoa-don/img/,hd_11_loc_trang_thai.png,Danh sách chọn Trạng thái xử lý được khoanh,tra-cuu-doi-soat,x
+docs/27-doi-soat-hoa-don/img/,hd_12_the_chua_gan_po.png,Thẻ Hoá đơn chưa gắn PO được khoanh,tra-cuu-doi-soat,x
+docs/27-doi-soat-hoa-don/img/,hd_13_the_mail.png,Thẻ Mail chưa lấy được XML được khoanh,tra-cuu-doi-soat,x
+docs/27-doi-soat-hoa-don/img/,hd_20_nut_chi_tiet.png,Nút Chi tiết ở cột Thao tác của dòng hoá đơn,xem-nhanh-hoa-don,x
+docs/27-doi-soat-hoa-don/img/,hd_21_man_xem_nhanh.png,Màn hình Chi tiết hoá đơn với thông tin đầu hoá đơn,xem-nhanh-hoa-don,x
+docs/27-doi-soat-hoa-don/img/,hd_22_hoa_don_cua_po.png,Bảng Danh sách hoá đơn của PO,xem-nhanh-hoa-don,x
+docs/27-doi-soat-hoa-don/img/,hd_30_nut_doi_soat.png,Nút Đối soát ở cột Thao tác được khoanh,xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_31_man_chi_tiet.png,"Màn hình Đối soát hoá đơn, chứng từ",xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_32_ket_qua_doi_soat_xml.png,Bảng Ma trận đối soát PO được khoanh,xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_35_tep_chung_tu.png,Nút Tải về ở phần chứng từ được khoanh,xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_36_nut_xoa_xml.png,Nút Xoá XML được khoanh,xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_37_the_doi_soat_cong_no.png,Thẻ Đối soát công nợ được khoanh,xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_38_chon_dau_dieu_chinh.png,Ô chọn dấu điều chỉnh được khoanh,xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_39_lich_su_thao_tac.png,Thẻ Lịch sử thao tác được khoanh,xem-doi-soat-chi-tiet,x
+docs/27-doi-soat-hoa-don/img/,hd_40_nut_chinh_sua.png,Nút Chỉnh sửa ở cuối màn hình Chi tiết hoá đơn,chinh-sua-hoa-don,x
+docs/27-doi-soat-hoa-don/img/,hd_41_man_chinh_sua.png,Màn hình Chỉnh sửa hoá đơn với các ô thông tin và bảng dòng hàng,chinh-sua-hoa-don,x
+docs/27-doi-soat-hoa-don/img/,hd_43_nut_luu.png,Nút Lưu thông tin và đối soát lại,chinh-sua-hoa-don,x
+docs/27-doi-soat-hoa-don/img/,hd_44_nut_chay_lai.png,Biểu tượng chạy lại đối soát ở cuối cột Thao tác,chinh-sua-hoa-don,x
+docs/27-doi-soat-hoa-don/img/,hd_50_tich_po_duyet.png,Dòng phiếu đã tích và nút Duyệt được khoanh,duyet-va-gui-ke-toan,x
+docs/27-doi-soat-hoa-don/img/,hd_51_nut_gui_ke_toan.png,Nút Gửi kế toán được khoanh,duyet-va-gui-ke-toan,x
+docs/27-doi-soat-hoa-don/img/,hd_52_man_gui_ke_toan.png,Màn hình Gửi sang kế toán với nút Gửi kế toán được khoanh,duyet-va-gui-ke-toan,x
+docs/27-doi-soat-hoa-don/img/,hd_53_duyet_ngoai_le.png,Nút Duyệt ngoại lệ ở thẻ Hoá đơn chưa gắn PO được khoanh,duyet-va-gui-ke-toan,x
+docs/27-doi-soat-hoa-don/img/,hd_60_ke_toan_danh_sach.png,Thẻ Danh sách bảng kê với nút Chi tiết được khoanh,ke-toan-duyet-bang-ke,x
+docs/27-doi-soat-hoa-don/img/,hd_61_chi_tiet_bang_ke.png,Màn hình chi tiết bảng kê,ke-toan-duyet-bang-ke,x
+docs/27-doi-soat-hoa-don/img/,hd_62_nut_duyet_tra_lai.png,Nút Trả lại và Duyệt được khoanh,ke-toan-duyet-bang-ke,x
+docs/27-doi-soat-hoa-don/img/,hd_70_bang_ke_thanh_toan.png,Thẻ Bảng kê thanh toán với nút Xác nhận thanh toán được khoanh,bang-ke-thanh-toan,x
+docs/27-doi-soat-hoa-don/img/,hd_71_bang_ke_theo_ncc.png,Thẻ Bảng kê theo NCC được khoanh,bang-ke-thanh-toan,x
+docs/28-ke-toan/img/,hd_10_nhat_ky.png,Màn hình Nhật ký bút toán tự động,nhat-ky-but-toan,x
+docs/28-ke-toan/img/,hd_11_bung_dong.png,"Bung một dòng bút toán để xem cặp Nợ, Có",nhat-ky-but-toan,x
+docs/28-ke-toan/img/,hd_20_quy_tac.png,Thẻ Theo bản chất nghiệp vụ của Cấu hình định khoản,quy-tac-ban-chat,x
+docs/28-ke-toan/img/,hd_21_sua_quy_tac.png,Màn hình Sửa quy tắc định khoản,quy-tac-ban-chat,x
+docs/28-ke-toan/img/,hd_30_phuong_thuc.png,Thẻ Theo phương thức thu tiền,phuong-thuc-ly-do,x
+docs/28-ke-toan/img/,hd_31_ly_do.png,Thẻ Theo lý do xuất kho / kiểm kê,phuong-thuc-ly-do,x
+docs/28-ke-toan/img/,hd_40_con_thieu.png,Thẻ Quy tắc còn thiếu,quy-tac-con-thieu,x
+docs/28-ke-toan/img/,hd_41_them_quy_tac.png,Nút Thêm quy tắc,quy-tac-con-thieu,x
+docs/28-ke-toan/img/,hd_50_hang_doi.png,Màn hình Hàng đợi lỗi định khoản,hang-doi-loi,x
+docs/28-ke-toan/img/,hd_51_chay_lai.png,Nút Khai quy tắc và Chạy lại,hang-doi-loi,x
+docs/28-ke-toan/img/,hd_60_dong_bo.png,"Màn hình Đồng bộ kế toán, thẻ Nhật ký chung",dong-bo-ke-toan,x
+docs/28-ke-toan/img/,hd_61_nap_file.png,Thẻ Nạp file xác nhận,dong-bo-ke-toan,x
+docs/29-bao-cao/img/,hd_01_man_hinh_chinh.png,Màn hình báo cáo doanh thu khi vừa mở,xem-bao-cao-doanh-thu,x
+docs/29-bao-cao/img/,hd_02_ky_xem.png,Ba lựa chọn kỳ xem báo cáo,xem-bao-cao-doanh-thu,x
+docs/29-bao-cao/img/,hd_03_phan_cap.png,Bảng phân cấp đơn vị và đường dẫn quay lại,xem-bao-cao-doanh-thu,x
+docs/29-bao-cao/img/,hd_04_nganh_hang.png,Tỷ trọng ngành hàng và bảng doanh thu theo ngành hàng,xem-bao-cao-doanh-thu,x
+docs/29-bao-cao/img/,hd_05_top_sku.png,Bảng Top SKU với hai tiêu chí xếp hạng,xem-bao-cao-doanh-thu,x
+docs/29-bao-cao/img/,hd_06_xuat_excel.png,Hai lựa chọn xuất dữ liệu của khối chi tiết đơn vị,xuat-du-lieu-doanh-thu,x
+docs/29-bao-cao/img/,hd_07_xuat_khoi.png,Nút xuất excel riêng của khối ngành hàng và khối Top SKU,xuat-du-lieu-doanh-thu,x
+docs/29-bao-cao/img/,hd_08_lai_lo_loc.png,Thanh lọc điểm bán và kỳ báo cáo của báo cáo lãi lỗ,xem-bao-cao-lai-lo,x
+docs/29-bao-cao/img/,hd_09_lai_lo_bang.png,Bảng kết quả hoạt động kinh doanh và hai đồ thị,xem-bao-cao-lai-lo,x
+docs/29-bao-cao/img/,hd_10_kho_thang_chot.png,Ô tháng chốt và đường dẫn phạm vi trên đầu trang báo cáo kho,chot-tri-gia-ton-kho,x
+docs/29-bao-cao/img/,hd_11_kho_pham_vi.png,Màn hình chọn phạm vi báo cáo với trạng thái chốt của từng đơn vị,chot-tri-gia-ton-kho,x
+docs/29-bao-cao/img/,hd_12_kho_nut_chot.png,Nút chốt tồn kho trên dòng đơn vị,chot-tri-gia-ton-kho,x
+docs/29-bao-cao/img/,hd_13_kho_kpi.png,Dải thẻ chỉ tiêu trị giá tồn kho và đối soát sổ cái,tra-cuu-tri-gia-ton-kho,x
+docs/29-bao-cao/img/,hd_14_kho_chi_tiet_sku.png,Bảng chi tiết giá trị tồn kho theo từng SKU,tra-cuu-tri-gia-ton-kho,x
+docs/29-bao-cao/img/,hd_15_nxt_loc.png,Thanh lọc của báo cáo nhập - xuất - tồn,theo-doi-nhap-xuat-ton,x
+docs/29-bao-cao/img/,hd_16_nxt_khu_vuc.png,Màn hình chọn khu vực và điểm bán ba cột,theo-doi-nhap-xuat-ton,x
+docs/29-bao-cao/img/,hd_17_nxt_bang.png,Bảng nhập - xuất - tồn theo mặt hàng,theo-doi-nhap-xuat-ton,x
+docs/29-bao-cao/img/,hd_18_nxt_theo_lo.png,Thẻ nhập - xuất - tồn theo lô,theo-doi-nhap-xuat-ton,x
+docs/29-bao-cao/img/,hd_19_san_luong.png,Thẻ sản lượng bán trong báo cáo nhập - xuất - tồn,xem-san-luong-ban,x
+docs/29-bao-cao/img/,hd_20_san_luong_am.png,Dòng cảnh báo bán thuần âm dưới bảng sản lượng bán,xem-san-luong-ban,x
+docs/29-bao-cao/img/,hd_21_hieu_suat_cach_tinh.png,Hai cách tính tồn bình quân và khối công thức đang áp dụng,danh-gia-hieu-suat-hang-hoa,x
+docs/29-bao-cao/img/,hd_22_hieu_suat_bang.png,Bảng hiệu suất hàng hoá theo từng mặt hàng,danh-gia-hieu-suat-hang-hoa,x
+docs/29-bao-cao/img/,hd_23_phan_loai_the.png,Bốn thẻ thống kê phân loại hàng hoá,tim-hang-cham-luan-chuyen,x
+docs/29-bao-cao/img/,hd_24_phan_loai_nguong.png,Hai ô ngưỡng phân loại và khối cách phân loại,tim-hang-cham-luan-chuyen,x
+docs/29-bao-cao/img/,hd_25_hsd_loc.png,Thanh lọc của báo cáo tồn kho theo hạn sử dụng,tra-cuu-ton-theo-han-su-dung,x
+docs/29-bao-cao/img/,hd_26_hsd_bang.png,Bảng chi tiết tồn kho theo từng lô,tra-cuu-ton-theo-han-su-dung,x
+docs/29-bao-cao/img/,hd_27_doi_soat_bang.png,Thẻ chỉ tiêu và bảng công nợ từng nhà cung cấp,xem-bao-cao-doi-soat,x
+docs/29-bao-cao/img/,hd_28_doi_soat_chi_tiet.png,Màn hình chi tiết đối soát theo từng đơn đặt hàng,xem-bao-cao-doi-soat,x
+docs/29-bao-cao/img/,hd_29_nhan_vien_bang.png,Thẻ chỉ tiêu và danh sách nhân viên,xem-bao-cao-nhan-vien,x
+docs/29-bao-cao/img/,hd_30_nhan_vien_chi_tiet.png,"Màn hình chi tiết nhân viên, thẻ đơn hàng đã bán",xem-bao-cao-nhan-vien,x
+docs/29-bao-cao/img/,hd_31_tuy_chinh_xem.png,Đầu trang báo cáo tuỳ chỉnh,xem-bao-cao-tuy-chinh,x
+docs/29-bao-cao/img/,hd_32_tuy_chinh_thanh.png,Thanh báo cáo liệt kê các báo cáo tuỳ chỉnh đang hiển thị,xem-bao-cao-tuy-chinh,x
+docs/29-bao-cao/img/,hd_33_cau_hinh_nut.png,Nút cấu hình báo cáo ở đầu trang báo cáo tuỳ chỉnh,cau-hinh-danh-muc-bao-cao-tuy-chinh,x
+docs/29-bao-cao/img/,hd_34_cau_hinh_ds.png,Màn hình cấu hình danh mục báo cáo tuỳ chỉnh,cau-hinh-danh-muc-bao-cao-tuy-chinh,x
+docs/29-bao-cao/img/,hd_35_cau_hinh_them.png,Màn hình thêm báo cáo tuỳ chỉnh,cau-hinh-danh-muc-bao-cao-tuy-chinh,x
+docs/30-bao-cao-ctkm/img/,hd_01_man_hinh_chinh.png,Màn hình báo cáo hiệu quả chương trình khuyến mại khi vừa mở,tra-cuu-hieu-qua-ctkm,x
+docs/30-bao-cao-ctkm/img/,hd_02_the_tong_hop.png,Khối sáu thẻ tổng hợp của toàn bộ chương trình đang lọc,tra-cuu-hieu-qua-ctkm,x
+docs/30-bao-cao-ctkm/img/,hd_03_bang_hieu_qua.png,Bảng hiệu quả theo từng chương trình,tra-cuu-hieu-qua-ctkm,x
+docs/30-bao-cao-ctkm/img/,hd_04_ghi_chu.png,Dòng ghi chú cách đếm hoá đơn dưới bảng số liệu,tra-cuu-hieu-qua-ctkm,x
+docs/30-bao-cao-ctkm/img/,hd_05_bo_loc.png,Hàng bộ lọc sáu tiêu chí và nút Lọc,loc-bao-cao-theo-tieu-chi,x
+docs/30-bao-cao-ctkm/img/,hd_06_ket_qua_loc.png,Danh sách và thẻ tổng hợp sau khi lọc,loc-bao-cao-theo-tieu-chi,x
+docs/30-bao-cao-ctkm/img/,hd_07_chi_tiet_thong_tin.png,Thẻ thông tin chương trình trên màn hình chi tiết,xem-chi-tiet-chuong-trinh,x
+docs/30-bao-cao-ctkm/img/,hd_08_chi_tiet_chi_so.png,Thẻ chỉ số hiệu quả với mười chỉ số của chương trình,xem-chi-tiet-chuong-trinh,x
+docs/30-bao-cao-ctkm/img/,hd_09_chi_tiet_don_hang.png,Thẻ đơn hàng đã áp dụng chương trình,xem-chi-tiet-chuong-trinh,x
+docs/30-bao-cao-ctkm/img/,hd_05_bo_loc.png,Hàng bộ lọc cần đặt xong trước khi xuất tệp,xuat-bao-cao-ra-excel,x
+docs/30-bao-cao-ctkm/img/,hd_10_xuat_excel.png,Nút xuất Excel ở đầu trang báo cáo,xuat-bao-cao-ra-excel,x
+docs/31-quan-ly-phan-quyen/img/,hd_04_nut_them_vai_tro.png,Nút Thêm vai trò ở góc trên bên phải màn hình Quản lý vai trò được khoanh,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_05_man_hinh_them_vai_tro.png,Màn hình Thêm mới vai trò,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_06_ma_va_ten_vai_tro.png,Hai ô Mã vai trò và Tên vai trò được khoanh,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_07_chon_pham_vi.png,Ô chọn Phạm vi được khoanh,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_08_xac_nhan_vai_tro.png,Nút Xác nhận ở cuối màn hình Thêm mới vai trò được khoanh,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_09_nut_sua_vai_tro.png,Biểu tượng bút chì ở cột Thao tác của dòng vai trò được khoanh,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_10_man_hinh_sua_vai_tro.png,Màn hình Cập nhật vai trò với ô Mã vai trò bị khoá,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_11_nut_xoa_vai_tro.png,Biểu tượng dấu X đỏ ở cột Thao tác của dòng vai trò được khoanh,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_12_man_hinh_xac_nhan_xoa.png,Màn hình Xác nhận xóa vai trò kèm bảng Nhân viên đang được gán,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_13_nut_xac_nhan_xoa.png,Nút Xóa vai trò ở cuối màn hình xác nhận được khoanh,tao-sua-xoa-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_14_nut_gan_chuc_nang_vai_tro.png,Nút Gán chức năng ở cột Thao tác của dòng vai trò được khoanh,gan-chuc-nang-cho-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_15_man_hinh_gan_chuc_nang_vai_tro.png,Màn hình Gán chức năng với cây nhóm chức năng và ô chọn,gan-chuc-nang-cho-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_16_tich_chuc_nang.png,Ô chọn ở đầu dòng chức năng trong cây được khoanh,gan-chuc-nang-cho-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_17_xac_nhan_gan_chuc_nang_vai_tro.png,Nút Xác nhận ở cuối màn hình Gán chức năng được khoanh,gan-chuc-nang-cho-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_18_nut_gan_nhan_vien.png,Nút Gán nhân viên ở cột Thao tác của dòng vai trò được khoanh,gan-nhan-vien-vao-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_19_man_hinh_gan_nhan_vien.png,Màn hình Gán nhân viên với danh sách phân công theo dòng,gan-nhan-vien-vao-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_20_loc_don_vi.png,Ô Lọc theo Đơn vị/Chi nhánh ở đầu màn hình được khoanh,gan-nhan-vien-vao-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_21_nut_them_dong_phan_cong.png,Nút Thêm nhân viên & chi nhánh ở cuối danh sách được khoanh,gan-nhan-vien-vao-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_22_dong_phan_cong_moi.png,"Ba ô Đơn vị/Chi nhánh, Nhân viên và Trạng thái trên dòng vừa thêm được khoanh",gan-nhan-vien-vao-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_23_xac_nhan_gan_nhan_vien.png,Nút Xác nhận ở cuối màn hình Gán nhân viên được khoanh,gan-nhan-vien-vao-vai-tro,x
+docs/31-quan-ly-phan-quyen/img/,hd_24_nut_xuat_excel.png,Nút Xuất excel ở góc trên bên phải màn hình Quản lý vai trò được khoanh,xuat-excel-ma-tran-phan-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_25_man_hinh_xuat_excel.png,Màn hình Xuất excel ma trận phân quyền với bộ lọc và bảng Lịch sử xuất excel,xuat-excel-ma-tran-phan-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_26_bo_loc_xuat_excel.png,"Ba ô lọc Vai trò, Phạm vi (cấp) và công tắc Chỉ chức năng đã được gán được khoanh",xuat-excel-ma-tran-phan-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_27_nut_xuat_file_excel.png,Nút Xuất file excel ở cuối khối bộ lọc được khoanh,xuat-excel-ma-tran-phan-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_28_nut_them_nhom_chuc_nang.png,Nút Thêm nhóm chức năng ở góc trên bên phải được khoanh,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_29_man_hinh_them_nhom_chuc_nang.png,Màn hình Thêm mới nhóm chức năng,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_30_xac_nhan_nhom_chuc_nang.png,Nút Xác nhận ở cuối màn hình Thêm mới nhóm chức năng được khoanh,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_31_nut_them_chuc_nang.png,Nút Thêm chức năng ở góc trên bên phải được khoanh,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_32_man_hinh_them_chuc_nang.png,Màn hình Thêm chức năng,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_33_chon_nhom_chuc_nang.png,Ô chọn Nhóm chức năng được khoanh,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_34_xac_nhan_chuc_nang.png,Nút Xác nhận ở cuối màn hình Thêm chức năng được khoanh,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_35_thao_tac_dong_nhom.png,Cụm nút thao tác bên phải dòng nhóm chức năng được khoanh,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_36_thao_tac_dong_chuc_nang.png,Hai nút Sửa và Xoá trên dòng chức năng được khoanh,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_37_xac_nhan_xoa_chuc_nang.png,Hộp xác nhận Bạn có muốn xoá chức năng này không?,quan-ly-nhom-chuc-nang-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_38_nut_gan_quyen.png,Nút Gán quyền trên dòng chức năng được khoanh,gan-quyen-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_39_man_hinh_gan_quyen.png,Màn hình Gán quyền chức năng với cây nhóm quyền và ô chọn,gan-quyen-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_40_tich_nhom_quyen.png,Ô chọn ở đầu dòng nhóm quyền được khoanh,gan-quyen-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_41_xac_nhan_gan_quyen.png,Nút Xác nhận ở cuối màn hình Gán quyền chức năng được khoanh,gan-quyen-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_42_nut_gan_vai_tro_chuc_nang.png,Nút Gán vai trò trên dòng chức năng được khoanh,gan-vai-tro-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_43_man_hinh_gan_vai_tro_chuc_nang.png,Màn hình Gán vai trò chức năng với cây vai trò và ô chọn,gan-vai-tro-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_44_tich_vai_tro.png,Ô chọn ở đầu dòng vai trò được khoanh,gan-vai-tro-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_45_xac_nhan_gan_vai_tro_chuc_nang.png,Nút Xác nhận ở cuối màn hình Gán vai trò chức năng được khoanh,gan-vai-tro-cho-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_46_nut_them_nhom_quyen.png,Nút Thêm nhóm quyền ở góc trên bên phải được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_47_man_hinh_them_nhom_quyen.png,Màn hình Thêm mới nhóm quyền,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_48_xac_nhan_nhom_quyen.png,Nút Xác nhận ở cuối màn hình Thêm mới nhóm quyền được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_49_nut_them_quyen.png,Nút Thêm quyền ở góc trên bên phải được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_50_man_hinh_them_quyen.png,Màn hình Thêm mới quyền,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_51_method_va_scope.png,Hai ô Method và Scope được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_52_pattern_path.png,Ô Pattern Path được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_53_xac_nhan_quyen.png,Nút Xác nhận ở cuối màn hình Thêm mới quyền được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_54_thao_tac_dong_nhom_quyen.png,Cụm nút thao tác bên phải dòng nhóm quyền được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_55_thao_tac_dong_quyen.png,Biểu tượng bút chì và dấu X đỏ trên dòng quyền được khoanh,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_56_xac_nhan_xoa_quyen.png,Hộp xác nhận Xác nhận xoá quyền này?,quan-ly-nhom-quyen-va-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_57_nut_gan_chuc_nang_quyen.png,Biểu tượng cái ghim ở cột Thao tác của dòng quyền được khoanh,gan-chuc-nang-cho-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_58_man_hinh_phan_quyen_chuc_nang.png,Màn hình Phân quyền chức năng với cây chức năng và ô chọn,gan-chuc-nang-cho-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_59_tich_chuc_nang_cho_quyen.png,Ô chọn ở đầu dòng chức năng trong cây được khoanh,gan-chuc-nang-cho-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_60_xac_nhan_phan_quyen.png,Nút Xác nhận ở cuối màn hình Phân quyền chức năng được khoanh,gan-chuc-nang-cho-quyen,x
+docs/31-quan-ly-phan-quyen/img/,hd_61_nut_chi_tiet_quyen.png,Biểu tượng chữ i ở cột Thao tác của dòng quyền được khoanh,xem-chi-tiet-quyen-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_62_man_hinh_chi_tiet_quyen.png,Màn hình Chi tiết quyền với khối Thông tin quyền và khối Chức năng được phép truy cập,xem-chi-tiet-quyen-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_63_mo_chi_tiet_chuc_nang.png,Tên chức năng trên cây được khoanh,xem-chi-tiet-quyen-va-chuc-nang,x
+docs/31-quan-ly-phan-quyen/img/,hd_64_man_hinh_chi_tiet_chuc_nang.png,Màn hình Chi tiết chức năng với bảng Danh sách API phân quyền,xem-chi-tiet-quyen-va-chuc-nang,x
+docs/32-mo-hinh-to-chuc/img/,hd_02_menu_mo_hinh.png,Đường vào chức năng: menu Vận hành rồi mục Mô hình tổ chức,tra-cuu-cay-to-chuc,x
+docs/32-mo-hinh-to-chuc/img/,hd_03_o_tim_kiem.png,Ô Tìm kiếm trên cây tổ chức được khoanh,tra-cuu-cay-to-chuc,x
+docs/32-mo-hinh-to-chuc/img/,hd_04_loc_vung.png,Ô Lọc theo vùng được khoanh,tra-cuu-cay-to-chuc,x
+docs/32-mo-hinh-to-chuc/img/,hd_05_loc_trang_thai.png,Ô Trạng thái được khoanh,tra-cuu-cay-to-chuc,x
+docs/32-mo-hinh-to-chuc/img/,hd_06_bung_nut.png,Dấu cộng ở đầu nút Bưu điện tỉnh Nghệ An được khoanh,tra-cuu-cay-to-chuc,x
+docs/32-mo-hinh-to-chuc/img/,hd_07_chi_tiet_don_vi.png,Khung chi tiết của Bưu điện xã Nghi Lộc bên phải cây tổ chức,tra-cuu-cay-to-chuc,x
+docs/32-mo-hinh-to-chuc/img/,hd_08_thu_gon_cay.png,Nút thu gọn cây tổ chức được khoanh,tra-cuu-cay-to-chuc,x
+docs/32-mo-hinh-to-chuc/img/,hd_09_nut_them_don_vi.png,Nút Thêm đơn vị ở góc trên bên phải được khoanh,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_10_form_them_don_vi.png,Màn hình Thêm đơn vị tổ chức với đầy đủ các trường,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_46_o_don_vi_cha.png,Ô Đơn vị cha trên biểu mẫu thêm đơn vị được khoanh,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_11_nut_xac_nhan_don_vi.png,Nút Xác nhận ở chân màn hình Thêm đơn vị tổ chức được khoanh,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_12_nut_them_nhanh.png,Dấu cộng màu xanh ở cuối nút Bưu điện tỉnh Nghệ An được khoanh,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_13_nut_cap_nhat.png,Nút Cập nhật ở khung chi tiết đơn vị được khoanh,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_14_form_cap_nhat.png,Màn hình Cập nhật đơn vị tổ chức với dữ liệu đã nạp sẵn,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_47_nut_xac_nhan_sua.png,Nút Xác nhận ở chân màn hình Cập nhật đơn vị tổ chức được khoanh,them-va-cap-nhat-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_15_nut_xoa.png,Nút Xoá ở khung chi tiết đơn vị được khoanh,xoa-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_16_xac_nhan_xoa.png,Hộp xác nhận Xoá đơn vị với hai nút Xoá và Huỷ,xoa-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_17_nut_nhap_excel.png,Nút Nhập từ excel ở góc trên bên phải được khoanh,nhap-cay-tu-excel,x
+docs/32-mo-hinh-to-chuc/img/,hd_18_man_nhap_excel.png,Màn hình Nhập mô hình tổ chức từ file excel ở thẻ Nhập file,nhap-cay-tu-excel,x
+docs/32-mo-hinh-to-chuc/img/,hd_19_nut_tai_file_mau.png,Nút tải tệp mẫu ở góc trên bên phải màn hình nhập được khoanh,nhap-cay-tu-excel,x
+docs/32-mo-hinh-to-chuc/img/,hd_20_vung_chon_tep.png,Vùng kéo thả tệp Excel được khoanh,nhap-cay-tu-excel,x
+docs/32-mo-hinh-to-chuc/img/,hd_21_o_dung_khi_loi.png,Ô Dừng lại khi có lỗi được khoanh,nhap-cay-tu-excel,x
+docs/32-mo-hinh-to-chuc/img/,hd_22_nut_xac_nhan_nhap.png,Nút Xác nhận nhập ở chân màn hình được khoanh,nhap-cay-tu-excel,x
+docs/32-mo-hinh-to-chuc/img/,hd_23_the_lich_su.png,Thẻ Lịch sử nhập với danh sách các lần nhập trước,nhap-cay-tu-excel,x
+docs/32-mo-hinh-to-chuc/img/,hd_24_nut_tao_diem_ban.png,Nút Tạo điểm bán/hub ở khung chi tiết đơn vị được khoanh,tao-diem-ban-tu-cay,x
+docs/32-mo-hinh-to-chuc/img/,hd_25_form_diem_ban.png,Màn hình Thêm điểm bán / hub mở từ cây tổ chức,tao-diem-ban-tu-cay,x
+docs/32-mo-hinh-to-chuc/img/,hd_48_phan_loai_diem_ban.png,Vùng chọn Phân loại trên màn hình Thêm điểm bán / hub được khoanh,tao-diem-ban-tu-cay,x
+docs/32-mo-hinh-to-chuc/img/,hd_26_nut_gan_nhan_vien.png,Nút Gán nhân viên ở khung chi tiết đơn vị được khoanh,gan-nhan-vien-vao-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_27_man_gan_nhan_vien.png,Màn hình Gắn nhân viên với ba dòng phân công hiện có,gan-nhan-vien-vao-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_28_nut_them_nhan_vien.png,Nút Thêm nhân viên và vai trò dưới danh sách được khoanh,gan-nhan-vien-vao-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_29_nut_xac_nhan_gan.png,Nút Xác nhận ở chân màn hình Gắn nhân viên được khoanh,gan-nhan-vien-vao-don-vi,x
+docs/32-mo-hinh-to-chuc/img/,hd_30_menu_tachgop.png,Menu Vận hành với mục Tách / gộp đơn vị,lap-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_32_nut_tao_quyet_dinh.png,Nút Tạo quyết định được khoanh,lap-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_49_qd_buoc1_trong.png,"Bước 1 trống, nhóm Loại quyết định được khoanh số 4 và ô đơn vị nguồn số 5",lap-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_50_qd_buoc1_da_nhap.png,"Bước 1 đã khai đủ, ô Mã đơn vị và nút Tiếp tục được khoanh",lap-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_51_qd_buoc2.png,"Bước 2, ô Pod chỉ định khoanh số 8, nút Áp dụng mã gợi ý cho tất cả khoanh số 9",lap-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_52_qd_buoc3.png,"Bước 3 Ảnh hưởng với bốn chỉ số, cảnh báo và bảng chứng từ dở dang",lap-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_53_qd_buoc4.png,"Bước 4, ô Số quyết định khoanh số 13 và nút Lưu nháp khoanh số 14",lap-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_31_ds_quyet_dinh.png,Danh sách quyết định tách / gộp với các trạng thái khác nhau,duyet-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_37_bo_loc_quyet_dinh.png,"Ba ô lọc số quyết định, loại quyết định và khoảng ngày hiệu lực được khoanh",duyet-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_38_nut_trinh_duyet.png,Nút Trình duyệt trên dòng quyết định ở trạng thái Nháp được khoanh,duyet-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_39_xac_nhan_trinh_duyet.png,Hộp xác nhận Trình duyệt quyết định,duyet-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_40_nut_duyet_tu_choi.png,Hai nút Duyệt và Từ chối trên dòng quyết định Chờ duyệt được khoanh,duyet-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_41_xac_nhan_duyet.png,Hộp xác nhận Duyệt quyết định,duyet-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_42_nut_ap_dung_huy.png,Hai nút Áp dụng và Huỷ trên dòng quyết định đã duyệt được khoanh,duyet-quyet-dinh-tach-gop,x
+docs/32-mo-hinh-to-chuc/img/,hd_54_nut_chay_lai.png,Nút Chạy lại trên dòng quyết định đã áp dụng được khoanh,duyet-quyet-dinh-tach-gop,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_01_menu.png,Mục Lịch sử người dùng trong menu Vận hành được khoanh,mo-va-doc-danh-sach,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_02_man_hinh_chinh.png,Màn hình lịch sử thao tác người dùng với hàng bộ lọc và bảng kết quả,mo-va-doc-danh-sach,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_03_phan_trang.png,Thanh phân trang phía dưới bảng lịch sử thao tác được khoanh,mo-va-doc-danh-sach,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_04_o_tim_nguoi.png,Ô Tìm theo tên người thao tác trên hàng bộ lọc được khoanh,loc-tim-thao-tac,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_05_o_nhom_nghiep_vu.png,"Ô Nhóm nghiệp vụ đang mở danh sách lựa chọn, được khoanh",loc-tim-thao-tac,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_06_o_hanh_dong.png,"Ô Hành động đang mở danh sách lựa chọn, được khoanh",loc-tim-thao-tac,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_07_o_thoi_gian.png,Ô chọn khoảng thời gian Từ ngày Đến ngày được khoanh,loc-tim-thao-tac,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_08_ket_qua_loc.png,Danh sách sau khi lọc theo nhóm nghiệp vụ Bảng giá sản phẩm,loc-tim-thao-tac,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_09_khong_co_du_lieu.png,Bảng lịch sử thao tác ở trạng thái không có dữ liệu,loc-tim-thao-tac,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_10_nut_xem_chi_tiet.png,Biểu tượng Xem chi tiết ở cuối dòng đầu tiên của bảng được khoanh,xem-chi-tiet-thay-doi,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_11_thong_tin_chung.png,Khối Thông tin chung trên màn hình chi tiết lịch sử thao tác,xem-chi-tiet-thay-doi,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_12_bang_so_sanh.png,"Bảng So sánh thuộc tính với các cột Thuộc tính, Giá trị cũ, Giá trị mới",xem-chi-tiet-thay-doi,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_13_the_json.png,Thẻ JSON đầy đủ trong khối Chi tiết thay đổi được khoanh,doi-chieu-toan-van,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_14_json_hai_ben.png,Toàn văn dữ liệu trước và sau thay đổi trình bày ở hai cột cạnh nhau,doi-chieu-toan-van,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_15_json_khong_co_truoc.png,Cột Trước thay đổi ghi không có dữ liệu ở một bản ghi thêm mới,doi-chieu-toan-van,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_16_nhat_ky_trang_chu.png,Khối Nhật ký thao tác gần đây ở Trang chủ,theo-doi-o-trang-chu,x
+docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_17_nut_xem_tat_ca.png,Nút Xem tất cả ở góc trên bên phải khối Nhật ký thao tác gần đây được khoanh,theo-doi-o-trang-chu,x
+docs/34-cong-no-khach-hang/img/,hd_00_menu.png,"Menu Đối soát, công nợ với mục Công nợ khách hàng",tra-cuu-cong-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_02_nam_the_tong.png,Năm thẻ chỉ tiêu tổng hợp phía trên bảng được khoanh,tra-cuu-cong-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_03_o_tim_kiem.png,Ô tìm kiếm theo tên hoặc số điện thoại khách hàng được khoanh,tra-cuu-cong-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_04_chon_diem_ban.png,Ô chọn điểm bán hoặc kho được khoanh,tra-cuu-cong-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_05_chon_ky.png,Ô chọn kỳ xem được khoanh,tra-cuu-cong-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_07_khach_vang_lai.png,Dòng Khách vãng lai trong bảng danh sách được khoanh,tra-cuu-cong-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_06_nut_chi_tiet.png,Nút Chi tiết ở cột Thao tác được khoanh,tra-cuu-cong-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_08_the_cong_no.png,Thẻ Công nợ khách hàng trong hồ sơ khách hàng,cong-no-chi-tiet-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_09_bon_the_tong.png,Bốn thẻ chỉ tiêu của riêng khách hàng được khoanh,cong-no-chi-tiet-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_10_chon_ky_khach.png,Ô chọn kỳ trên thẻ Công nợ khách hàng được khoanh,cong-no-chi-tiet-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_11_ma_don_hang.png,Mã đơn hàng trong cột Mã phiếu / mã đơn được khoanh,cong-no-chi-tiet-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_12_ma_phieu_cong_no.png,Mã phiếu ghi nợ trong bảng được khoanh,xem-chi-tiet-phieu-cong-no,x
+docs/34-cong-no-khach-hang/img/,hd_13_chi_tiet_phieu.png,Màn hình chi tiết phiếu ghi nợ,xem-chi-tiet-phieu-cong-no,x
+docs/34-cong-no-khach-hang/img/,hd_14_nut_thanh_toan.png,Nút Thanh toán trên thẻ Công nợ khách hàng được khoanh,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_15_man_hinh_lap_phieu.png,Màn hình lập phiếu thanh toán nợ khách hàng,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_16_so_tien_thanh_toan.png,Ô Số tiền thanh toán được khoanh,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_17_phan_bo_tu_dong.png,"Bảng danh sách phiếu được thanh toán sau khi hệ thống chia tiền, được khoanh",thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_18_chon_phieu.png,Ô chọn ở đầu dòng trong bảng danh sách phiếu được khoanh,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_19_phuong_thuc_thanh_toan.png,Ô Phương thức thanh toán được khoanh,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_20_quy_thu.png,Ô Quỹ thu được khoanh,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_21_ghi_chu_va_anh.png,Ô Ghi chú và nút Thêm ảnh được khoanh,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_22_nut_luu.png,Nút Lưu ở góc trên bên phải được khoanh,thu-hoi-no-khach-hang,x
+docs/34-cong-no-khach-hang/img/,hd_23_tai_khoan_ngan_hang.png,"Ô Tài khoản hiện ra khi chọn phương thức Chuyển khoản, được khoanh",thu-hoi-no-khach-hang,x
+docs/35-tach-gop-don-vi/img/,hd_01_danh_sach.png,Danh sách quyết định tách / gộp với đủ các trạng thái,tra-cuu-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_02_bo_loc.png,"Ô tìm kiếm, ô Loại quyết định và khoảng ngày hiệu lực được khoanh",tra-cuu-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_11_chi_tiet.png,Màn hình chi tiết một quyết định đang chờ duyệt,tra-cuu-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_00_menu.png,Menu Vận hành với mục Tách / gộp đơn vị,lap-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_03_nut_tao.png,Nút Tạo quyết định được khoanh,lap-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_04_buoc1_trong.png,"Bước 1 trống, nhóm Loại quyết định được khoanh số 4 và ô đơn vị nguồn số 5",lap-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_05_buoc1_da_nhap.png,"Bước 1 đã khai đủ, ô Mã đơn vị và nút Tiếp tục được khoanh",lap-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_06_buoc2.png,"Bước 2, ô Pod chỉ định khoanh số 8, nút Áp dụng mã gợi ý cho tất cả khoanh số 9",lap-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_07_buoc3.png,"Bước 3 Ảnh hưởng với bốn chỉ số, cảnh báo và bảng chứng từ dở dang",lap-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_08_buoc4.png,"Bước 4, ô Số quyết định khoanh số 13 và nút Lưu nháp khoanh số 14",lap-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_09_nut_trinh_duyet.png,Nút Trình duyệt trên dòng quyết định Nháp được khoanh,trinh-duyet,x
+docs/35-tach-gop-don-vi/img/,hd_10_xac_nhan_trinh.png,"Hộp xác nhận Trình duyệt quyết định, nút xác nhận được khoanh",trinh-duyet,x
+docs/35-tach-gop-don-vi/img/,hd_11_chi_tiet.png,Màn hình chi tiết quyết định đang chờ duyệt,duyet-tu-choi,x
+docs/35-tach-gop-don-vi/img/,hd_12_nut_duyet.png,Nút Duyệt khoanh số 2 và nút Từ chối khoanh số 4,duyet-tu-choi,x
+docs/35-tach-gop-don-vi/img/,hd_13_xac_nhan_duyet.png,"Hộp xác nhận Duyệt quyết định, nút xác nhận được khoanh",duyet-tu-choi,x
+docs/35-tach-gop-don-vi/img/,hd_14_tu_choi.png,"Màn hình Từ chối quyết định, ô Lý do từ chối được khoanh",duyet-tu-choi,x
+docs/35-tach-gop-don-vi/img/,hd_15_nut_huy.png,Nút Huỷ trên một dòng quyết định được khoanh,huy-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_16_xac_nhan_huy.png,"Hộp xác nhận Huỷ quyết định, nút xác nhận được khoanh",huy-quyet-dinh,x
+docs/35-tach-gop-don-vi/img/,hd_18_chi_tiet_ap_dung.png,Chi tiết quyết định đã áp dụng với bảng các bước sau áp dụng,ap-dung-va-theo-doi,x
+docs/35-tach-gop-don-vi/img/,hd_17_nut_ap_dung.png,Nút Áp dụng trên dòng quyết định được khoanh,ap-dung-va-theo-doi,x
+docs/35-tach-gop-don-vi/img/,hd_19_nut_chay_lai.png,Nút Chạy lại trên dòng quyết định đã áp dụng được khoanh,ap-dung-va-theo-doi,x
+docs/35-tach-gop-don-vi/img/,hd_20_cay_to_chuc.png,Cây tổ chức với nhãn tách / gộp và dòng Tách / gộp trong chi tiết đơn vị,don-vi-dang-dong-va-lich-su,x
+docs/35-tach-gop-don-vi/img/,hd_18_chi_tiet_ap_dung.png,"Chi tiết quyết định đã áp dụng, nơi xem kết chuyển của đơn vị nguồn",don-vi-dang-dong-va-lich-su,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_01_bao_cao_ngay.png,"Thẻ Báo cáo ngày, ô chọn ngày được khoanh",xem-bao-cao-ngay,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_02_dashboard.png,Thẻ Dashboard được khoanh,xem-bao-cao-ngay,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_03_kinh_doanh.png,"Thẻ Kinh doanh được khoanh, bảng Tổng hợp và Theo Quản lý khu vực",xem-chi-so-kinh-doanh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_04_tim_cua_hang.png,Ô tìm mã / tên cửa hàng ở bảng Theo cửa hàng được khoanh,xem-chi-so-kinh-doanh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_05_ton_kho.png,Thẻ Tồn kho và Hủy được khoanh,ton-kho-xep-hang-nganh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_06_xep_hang.png,Thẻ Xếp hạng cửa hàng được khoanh,ton-kho-xep-hang-nganh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_07_nganh_hang.png,Thẻ Ngành hàng được khoanh,ton-kho-xep-hang-nganh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_08_xu_huong.png,Thẻ Xu hướng tháng được khoanh,ton-kho-xep-hang-nganh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_09_bao_cao_tuan.png,Thẻ Báo cáo tuần được khoanh,bao-cao-tuan,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_10_tuan_ket_qua.png,Báo cáo tuần với các thẻ con,bao-cao-tuan,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_11_kiem_tra.png,Thẻ Kiểm tra số liệu được khoanh,kiem-tra-so-lieu,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_12_nut_nguong.png,Nút Cấu hình ngưỡng được khoanh,kiem-tra-so-lieu,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_13_cau_hinh_nguong.png,"Màn hình Cấu hình ngưỡng giá vốn bất thường, nút Lưu được khoanh",kiem-tra-so-lieu,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_14_nut_tinh_lai.png,Ô chọn ngày khoanh số 1 và nút Tính lại khoanh số 2,tinh-lai-ban-chot,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_15_xac_nhan_tinh_lai.png,"Hộp xác nhận tính lại, nút xác nhận được khoanh",tinh-lai-ban-chot,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_01_bao_cao_ngay.png,Màn hình báo cáo ngày đang xem,xuat-excel,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_16_nut_xuat_excel.png,Nút Xuất Excel được khoanh,xuat-excel,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_17_nut_cau_hinh_nganh.png,Nút Cấu hình ngành được khoanh,cau-hinh-nganh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_18_cau_hinh_nganh.png,"Màn hình Cấu hình ngành báo cáo, nút Thêm ngành khoanh số 2 và ô tìm danh mục khoanh số 4",cau-hinh-nganh,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_19_kh_cua_hang.png,Danh sách chỉ tiêu doanh thu cửa hàng,chi-tieu-cua-hang,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_20_nut_them_chi_tieu.png,Nút Thêm chỉ tiêu được khoanh,chi-tieu-cua-hang,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_21_them_chi_tieu.png,"Màn hình thêm chỉ tiêu, nút Lưu được khoanh",chi-tieu-cua-hang,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_22_nut_nhap_excel.png,Nút Tải file mẫu khoanh số 1 và Nhập Excel khoanh số 2,chi-tieu-cua-hang,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_23_ket_qua_nhap.png,Màn hình kết quả nhập chỉ tiêu,chi-tieu-cua-hang,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_24_kh_don_vi.png,Thẻ KH đơn vị được khoanh,kh-don-vi,x
+docs/36-bao-cao-kinh-doanh-ngay/img/,hd_25_giao_kh.png,"Màn hình Giao KH đơn vị, Cấp đơn vị khoanh số 3 và nút Lưu khoanh số 4",kh-don-vi,x
+docs/37-dong-bo-cas/img/,hd_00_warmup.png,Thẻ Chứng từ của màn hình Đồng bộ CAS,tra-cuu-chung-tu,x
+docs/37-dong-bo-cas/img/,hd_01_chung_tu.png,Ô khoảng ngày giao dịch được khoanh,tra-cuu-chung-tu,x
+docs/37-dong-bo-cas/img/,hd_02_ma_chung_tu.png,Mã chứng từ trên dòng đầu tiên được khoanh,xem-noi-dung,x
+docs/37-dong-bo-cas/img/,hd_03_noi_dung.png,Màn hình nội dung thông điệp của một chứng từ,xem-noi-dung,x
+docs/37-dong-bo-cas/img/,hd_04_chon_gui_lai.png,"Ba chứng từ đã chọn, nút Gửi lại (3) và Huỷ chứng từ (3) được khoanh",gui-lai-huy-da-chon,x
+docs/37-dong-bo-cas/img/,hd_05_nhap_ly_do.png,"Hộp xác nhận gửi lại, ô Lý do được khoanh",gui-lai-huy-da-chon,x
+docs/37-dong-bo-cas/img/,hd_06_nut_theo_ma.png,Nút Gửi lại theo mã / khoảng ngày được khoanh,gui-lai-theo-ma-ngay,x
+docs/37-dong-bo-cas/img/,hd_07_theo_ma.png,"Màn hình Gửi lại chứng từ sang CAS, ô danh sách mã được khoanh",gui-lai-theo-ma-ngay,x
+docs/37-dong-bo-cas/img/,hd_08_theo_khoang_ngay.png,"Thẻ Theo khoảng ngày, ô Ngày giao dịch được khoanh",gui-lai-theo-ma-ngay,x
+docs/37-dong-bo-cas/img/,hd_09_loi_hong.png,Thẻ Lỗi / hỏng khoanh số 1 và nút Gửi lại thông điệp hỏng khoanh số 3,xu-ly-loi-hong,x
+docs/37-dong-bo-cas/img/,hd_01_chung_tu.png,Thẻ Chứng từ để kiểm trạng thái sau khi gửi lại,xu-ly-loi-hong,x
+docs/37-dong-bo-cas/img/,hd_10_chua_gui.png,"Thẻ Chưa gửi khoanh số 1, nút Gửi ngay khoanh số 3",gui-chung-tu-chua-gui,x
+docs/37-dong-bo-cas/img/,hd_00_warmup.png,Thẻ Chứng từ để kiểm chứng từ vừa gửi,gui-chung-tu-chua-gui,x
+docs/37-dong-bo-cas/img/,hd_11_nut_sai_lech.png,Nút Nhập file sai lệch CAS được khoanh,nhap-file-sai-lech,x
+docs/37-dong-bo-cas/img/,hd_12_sai_lech.png,"Màn hình Nhập file sai lệch CAS với bảng đề xuất, nút Xác nhận xử lý được khoanh",nhap-file-sai-lech,x
+docs/37-dong-bo-cas/img/,hd_13_bang_ke.png,Thẻ Bảng kê được khoanh,bang-ke-nhat-ky,x
+docs/37-dong-bo-cas/img/,hd_14_nhat_ky.png,Thẻ Nhật ký thao tác được khoanh,bang-ke-nhat-ky,x
