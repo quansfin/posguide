@@ -5,6 +5,7 @@ Mỗi quy trình: 1 slide workflow (ô biểu tượng chạy zig-zag, tô màu 
 Biểu tượng lấy từ bộ Material Design Icons đi kèm mkdocs-material (nhúng SVG, chạy không cần mạng).
 """
 import os, re, html, math, random
+import slide_overview
 
 e = html.escape
 
@@ -270,7 +271,7 @@ def build_decks(code_list, procs, lanes_all, quiz, fix0, links_for, LANES, LANE_
 
         # ---- bản đồ buổi học
         span = 4 - len(order) % 4  # ô Tổng quan trải ngang để các hàng 4 ô đều nhau
-        tiles = [f'<div class="mtile intro{" wide" if span > 1 else ""}" style="grid-column:span {span}">' + icon('map-marker-path') + '<b>Tổng quan</b><span>POS là gì · 4 cấp · quy tắc</span></div>']
+        tiles = [f'<div class="mtile intro{" wide" if span > 1 else ""}" style="grid-column:span {span}">' + icon('map-marker-path') + '<b>Tổng quan</b><span>Phân hệ · tổ chức · một ngày với POS</span></div>']
         for i in order:
             p = procs[i - 1]
             star = len(mine_all[i]) * 2 >= len(p['buoc'])
@@ -280,25 +281,8 @@ def build_decks(code_list, procs, lanes_all, quiz, fix0, links_for, LANES, LANE_
               '<p class="mlegend"><span class="core-dot"></span> Quy trình bạn làm nhiều bước nhất – học kỹ và thực hành</p>',
               tag='Chương trình')
 
-        # ---- POS là gì
-        d.add('content', 'Hệ thống POS là gì?', (
-            '<div class="stats"><div><b>~11.000</b><span>điểm bán</span></div><div><b>34</b><span>tỉnh, thành</span></div>'
-            '<div><b>1</b><span>hệ thống chung – dữ liệu tự chuyển giữa các bước</span></div></div>'
-            '<div class="two">'
-            f'<div class="panel pos">{icon("cash-register", "pic")}<div><h3>Màn hình bán hàng</h3><p class="sm">Thu ngân, giao dịch viên tại quầy</p>'
-            '<p>Mở ca · bán hàng · thu tiền · in biên lai · xuất hoá đơn · đổi trả · chốt ca</p></div></div>'
-            f'<div class="panel tinh">{icon("monitor-dashboard", "pic")}<div><h3>Trang quản trị</h3><p class="sm">Quản lý các cấp, trên trình duyệt web</p>'
-            '<p>Tổ chức · sản phẩm · giá · khuyến mại · mua hàng · kho · tiền · kế toán · báo cáo</p></div></div></div>'),
-              tag='Tổng quan')
-
-        # ---- 4 cấp + việc của bạn
-        lv = ''.join(f'<div class="lvl {c}{" me" if r == code else ""}">{icon(ic)}<div><b>{e(t)}</b><span>{e(x)}</span></div></div>'
-                     + ('<div class="lvl-arr">▼</div>' if n < 3 else '') for n, (c, ic, t, x, r) in enumerate(LEVELS))
-        jobs = ''.join(f'<div class="job">{icon(ic)}<div><b>{e(a)}</b><span>{e(b)}</span></div></div>' for ic, a, b in ROLE_JOBS[code])
-        d.add('content', 'Bốn cấp tổ chức và việc của bạn', (
-            f'<div class="lv-wrap"><div class="levels">{lv}</div><div class="jobs"><h3>{icon(ROLE_ICON[code])} Việc của {e(aname)}</h3>{jobs}'
-            '<p class="sm">Cấp trên xem được dữ liệu cấp dưới; tỉnh này không xem được tỉnh khác. Vai trò được gán quyết định menu và nút bấm bạn thấy.</p></div></div>'),
-              tag='Tổng quan')
+        # ---- tổng quan: hệ thống & kết nối, phân hệ, cây tổ chức, việc của bạn, POS làm được gì, một ngày (slide_overview.py)
+        slide_overview.build_overview(d, code, aname, icon, ROLE_JOBS, LEVELS, ROLE_ICON, order)
 
         # ---- hàng – tiền – dữ liệu
         rows = []

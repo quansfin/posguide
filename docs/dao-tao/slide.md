@@ -16,7 +16,7 @@ Mỗi bộ slide gồm phần tổng quan dạng mô hình (4 cấp, dòng hàng
 
     Quản lý điểm bán, thu ngân, giao dịch viên, nhân viên kho tại điểm bán
 
-    <span class="meta">46 slide · 10 quy trình · 42 bước thao tác</span>
+    <span class="meta">50 slide · 10 quy trình · 42 bước thao tác</span>
 
     <a class="md-button md-button--primary" href="../../slides/diem-ban/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-diem-ban">Bài kiểm tra cuối</a>
 
@@ -26,7 +26,7 @@ Mỗi bộ slide gồm phần tổng quan dạng mô hình (4 cấp, dòng hàng
 
     Quản lý kinh doanh, mua hàng, kho, đối soát, kế toán, thủ quỹ, lãnh đạo Bưu điện tỉnh và Bưu điện xã
 
-    <span class="meta">59 slide · 11 quy trình · 71 bước thao tác</span>
+    <span class="meta">63 slide · 11 quy trình · 71 bước thao tác</span>
 
     <a class="md-button md-button--primary" href="../../slides/tinh/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-tinh">Bài kiểm tra cuối</a>
 
@@ -36,7 +36,7 @@ Mỗi bộ slide gồm phần tổng quan dạng mô hình (4 cấp, dòng hàng
 
     Lãnh đạo, các ban nghiệp vụ, kế toán, quản trị hệ thống Tổng công ty
 
-    <span class="meta">60 slide · 11 quy trình · 70 bước thao tác</span>
+    <span class="meta">64 slide · 11 quy trình · 70 bước thao tác</span>
 
     <a class="md-button md-button--primary" href="../../slides/tct/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-tct">Bài kiểm tra cuối</a>
 
