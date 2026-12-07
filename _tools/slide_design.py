@@ -77,7 +77,7 @@ LEVELS = [('tct', 'office-building', 'Tổng công ty', 'Dữ liệu gốc · c�
           ('pos', 'store', 'Điểm bán', 'Mở ca · bán hàng · thu tiền · nhập/kiểm kho · chốt ca', 'POS')]
 ROLE_JOBS = {
     'POS': [('cash-register', 'Bán hàng, thu tiền', 'Mở ca, bán, in biên lai, xuất hoá đơn'),
-            ('keyboard-return', 'Đổi trả, bán chịu', 'Xử lý đổi trả và công nợ khách hàng'),
+            ('keyboard-return', 'Đổi trả hàng', 'Đổi, trả hàng cho khách tại quầy'),
             ('bank-transfer', 'Chốt ca, nộp tiền', 'Chốt ca, nộp tiền về quỹ, chốt ngày'),
             ('warehouse', 'Kho tại điểm bán', 'Nhận hàng, kiểm kho, đề xuất đặt hàng')],
     'TINH': [('store', 'Mạng lưới điểm bán', 'Mở điểm bán, khai báo nhân viên trong tỉnh'),
@@ -97,11 +97,11 @@ RULES = [('database', 'Dữ liệu gốc tập trung', 'Sản phẩm dùng chung
          ('lock-check', 'Đã chốt là khoá', 'Ca đã chốt, kỳ kho đã chốt không sửa')]
 PAY_AUTO = [('clipboard-check-outline', 'Kiểm tra tồn kho'), ('package-variant-closed', 'Trừ tồn kho điểm bán'),
             ('cash', 'Sinh phiếu thu vào sổ quỹ'), ('receipt-text-outline', 'Phát hành hoá đơn điện tử'),
-            ('account-heart', 'Tích điểm khách hàng'), ('cash-clock', 'Ghi công nợ nếu trả chưa đủ')]
+            ('account-heart', 'Tích điểm khách hàng'), ('chart-line', 'Cộng vào số liệu ca, báo cáo')]
 # dòng chảy hàng – tiền – dữ liệu: (nhãn, biểu tượng, [(số quy trình, nhãn ngắn)])
 FLOWS = [('Hàng hoá', 'package-variant-closed', [(2, 'Sản phẩm, giá'), (7, 'Đặt hàng NCC'), (8, 'Nhập, chuyển kho'),
                                                 (3, 'Bán tại quầy'), (4, 'Đổi trả')]),
-         ('Tiền', 'cash', [(3, 'Thu tiền tại quầy'), (5, 'Công nợ khách'), (6, 'Nộp tiền lên tỉnh'),
+         ('Tiền', 'cash', [(3, 'Thu tiền tại quầy'), (6, 'Nộp tiền lên tỉnh'),
                            (6, 'Nộp lên Tổng công ty'), (12, 'Quyết toán, kế toán')]),
          ('Dữ liệu', 'chart-line', [(3, 'Hoá đơn, phiếu thu'), (8, 'Phiếu kho'), (12, 'Kế toán, đồng bộ'),
                                     (13, 'Báo cáo điều hành')])]
@@ -189,12 +189,73 @@ def workflow(steps, lanes, mine, LANES, fix, H=440):
     return ''.join(out)
 
 
-def build_decks(code_list, procs, lanes_all, quiz, fix, links_for, LANES, LANE_ORDER, DOCS, write, ORDER, qr_box, QB):
+# Nội dung không đưa vào slide đào tạo: bán chịu / bán nợ khách hàng, công nợ nhân viên
+BC_RE = re.compile(r'bán chịu|bán nợ|ghi nợ toàn bộ|thanh toán sau|công nợ khách|công nợ nhân viên|nợ nhân viên|'
+                   r'thu hồi công nợ', re.I)
+
+
+def is_bc(*txt):
+    return bool(BC_RE.search(' '.join(t or '' for t in txt)))
+
+
+# công nợ nhân viên khi kiểm kho hao hụt (thao tác "Ghi nhận công nợ" theo nhân viên)
+NV_DEBT_RE = re.compile(r'ghi nhận công nợ|số tiền ghi nợ|ghi nợ ai', re.I)
+
+
+def scrub(t):
+    """Bỏ nhắc tới công nợ khách (bán chịu) trong câu tổng kết ca."""
+    return re.sub(r',\s*công nợ(?=,\s*hoàn trả)', '', t or '')
+
+
+def slide_view(procs, lanes_all):
+    """Bản quy trình dùng cho slide: bỏ quy trình bán chịu, bỏ bước/lưu ý bán chịu, công nợ nhân viên.
+    Mỗi bước giữ chỉ số gốc ở '_k' (để tra liên kết hướng dẫn)."""
+    vp, vl = [], []
+    for p, ln in zip(procs, lanes_all):
+        if is_bc(p['ten']):
+            vp.append(None); vl.append(None); continue
+        st, ls = [], []
+        for k, (x, l) in enumerate(zip(p['buoc'], ln)):
+            if is_bc(x['ten'], x['muc_dich']):
+                continue
+            x = dict(x, _k=k, luu_y=[y for y in x['luu_y'] if not is_bc(y)])
+            st.append(x); ls.append(l)
+        vp.append(dict(p, buoc=st)); vl.append(ls)
+    return vp, vl
+
+
+def slide_img(src_rel):
+    """Ảnh cắt cho slide (docs/slides/img/...), tạo bởi crop_slide_images.py."""
+    g, _, f = src_rel.split('/', 2)
+    return f'slides/img/{g}__{os.path.splitext(f)[0]}.jpg'
+
+
+def crop_images(DOCS, pairs):
+    import json, subprocess, sys
+    if not pairs:
+        return
+    here = os.path.dirname(os.path.abspath(__file__))
+    lst = os.path.join(DOCS, 'slides', 'img', '_list.json')
+    os.makedirs(os.path.dirname(lst), exist_ok=True)
+    json.dump(sorted(set(pairs)), open(lst, 'w', encoding='utf-8'), ensure_ascii=False)
+    try:
+        import PIL, numpy  # noqa
+        py = sys.executable
+    except ImportError:
+        py = '/usr/bin/python3'  # python hệ thống macOS có numpy + Pillow
+    subprocess.run([py, os.path.join(here, 'crop_slide_images.py'), DOCS, lst], check=True)
+    os.remove(lst)
+
+
+def build_decks(code_list, procs, lanes_all, quiz, fix0, links_for, LANES, LANE_ORDER, DOCS, write, ORDER, qr_box, QB):
+    fix = lambda t: scrub(fix0(t))  # noqa: E731
+    procs, lanes_all = slide_view(procs, lanes_all)
+    pairs = []
     IMG_RE = re.compile(r'!\[([^\]]*)\]\(\.\./screenshots/([^)\s]+)\)')
     stats = []
     for code, slug, aname, who in code_list:
         d = Deck(aname)
-        order = [i for i in ORDER[code] if any(code in s['aud'] for s in procs[i - 1]['buoc'])]
+        order = [i for i in ORDER[code] if procs[i - 1] and any(code in s['aud'] for s in procs[i - 1]['buoc'])]
         mine_all = {i: [k for k, s in enumerate(procs[i - 1]['buoc']) if code in s['aud']] for i in order}
 
         # ---- bìa
@@ -208,8 +269,8 @@ def build_decks(code_list, procs, lanes_all, quiz, fix, links_for, LANES, LANE_O
               notes='<p>Giới thiệu mục tiêu: hiểu bức tranh chung → nắm các quy trình cấp mình tham gia → thực hành → làm quiz.</p>')
 
         # ---- bản đồ buổi học
-        wide = ' wide' if len(order) % 4 == 0 else ''  # 12 quy trình: ô Tổng quan trải ngang để 3 hàng × 4 ô đều nhau
-        tiles = [f'<div class="mtile intro{wide}">' + icon('map-marker-path') + '<b>Tổng quan</b><span>POS là gì · 4 cấp · quy tắc</span></div>']
+        span = 4 - len(order) % 4  # ô Tổng quan trải ngang để các hàng 4 ô đều nhau
+        tiles = [f'<div class="mtile intro{" wide" if span > 1 else ""}" style="grid-column:span {span}">' + icon('map-marker-path') + '<b>Tổng quan</b><span>POS là gì · 4 cấp · quy tắc</span></div>']
         for i in order:
             p = procs[i - 1]
             star = len(mine_all[i]) * 2 >= len(p['buoc'])
@@ -284,14 +345,16 @@ def build_decks(code_list, procs, lanes_all, quiz, fix, links_for, LANES, LANE_O
                 cards, notes = [], []
                 for k in grp:
                     s = steps[k]
-                    ts, g = links_for(s, (p['code'], k + 1))
+                    ts, g = links_for(s, (p['code'], s['_k'] + 1))
                     img = None
                     for t in ts:
                         ims = [(a, f) for a, f in IMG_RE.findall(t['body'])
                                if os.path.exists(os.path.join(DOCS, t['group']['slug'], 'img', f))]
                         if ims:
                             a, f = ims[len(ims) // 2]
-                            img = (f'../../{t["group"]["slug"]}/img/{f}', a)
+                            src = f'{t["group"]["slug"]}/img/{f}'
+                            pairs.append((src, slide_img(src)))
+                            img = ('../../' + slide_img(src), a)
                             break
                     href = (f'../../{ts[0]["group"]["slug"]}/{ts[0]["slug"]}/' if ts else f'../../{g["slug"]}/' if g else '')
                     vid = bool(ts and any(t['videos'] for t in ts))
@@ -315,7 +378,8 @@ def build_decks(code_list, procs, lanes_all, quiz, fix, links_for, LANES, LANE_O
                     if s['luu_y']:
                         nt.append('<p><b>Lưu ý:</b></p><ul>' + ''.join(f'<li>{e(fix(x))}</li>' for x in s['luu_y']) + '</ul>')
                     for t in ts[:1]:
-                        st = [clean_md(m) for m in re.findall(r'(?m)^\s{0,4}\d+\.\s+(.+)$', t['body'])][:10]
+                        st = [clean_md(m) for m in re.findall(r'(?m)^\s{0,4}\d+\.\s+(.+)$', t['body'])]
+                        st = [x for x in st if not (is_bc(x) or NV_DEBT_RE.search(x))][:10]
                         if st:
                             nt.append(f'<p><b>Thao tác ({e(t["fm"]["tieu_de"])}):</b></p><ol>' + ''.join(f'<li>{e(x)}</li>' for x in st) + '</ol>')
                     notes.append(''.join(nt))
@@ -327,7 +391,9 @@ def build_decks(code_list, procs, lanes_all, quiz, fix, links_for, LANES, LANE_O
             # câu hỏi + QR
             qs = quiz[i - 1]['qs']
             rnd = random.Random(f'deck-{code}-{i}')
-            cand = [q for q in qs if q['k'] and q['k'] - 1 in mine and len(' '.join(q['o'])) < 330] or \
+            mine_k = {steps[k]['_k'] for k in mine}
+            qs = [dict(q, q=scrub(q['q']), o=[scrub(o) for o in q['o']], why=scrub(q['why'])) for q in qs if not q.get('x')]
+            cand = [q for q in qs if q['k'] and q['k'] - 1 in mine_k and len(' '.join(q['o'])) < 330] or \
                    [q for q in qs if code in q['aud'] and len(' '.join(q['o'])) < 330] or qs
             q = rnd.choice(cand)
             opts = ''.join(f'<li data-ok="{1 if j == q["a"] else 0}"><b>{"ABCD"[j]}</b><span>{e(clip(o, 120))}</span></li>' for j, o in enumerate(q['o']))
@@ -350,4 +416,5 @@ def build_decks(code_list, procs, lanes_all, quiz, fix, links_for, LANES, LANE_O
               '<p class="who">Tra cứu cách làm từng thao tác (có ảnh, video) trên trang Hướng dẫn sử dụng hệ thống POS.</p>', head=False)
         write(f'slides/{slug}/index.html', d.html(f'Đào tạo POS – {aname}'))
         stats.append((code, slug, aname, who, len(d.s), len(order), nstep))
+    crop_images(DOCS, pairs)
     return stats

@@ -214,4 +214,10 @@ svg.warr marker path { fill:#5d6d82; stroke:none; }
 .cards.n1 .scard .sw { font-size:16px !important; }
 .cards.n1 .sl { grid-column:2; grid-row:8; align-self:end; font-size:16px; }
 .cards.n1 .noimg svg { width:160px; height:160px; }
-.mtile.intro.wide { grid-column:1 / -1; grid-template-columns:54px auto 1fr; } .mtile.intro.wide svg { grid-row:auto; } .mtile.intro.wide span { margin-left:16px; }
+.mtile.intro.wide { grid-template-columns:54px auto 1fr; } .mtile.intro.wide svg { grid-row:auto; } .mtile.intro.wide span { margin-left:16px; }
+/* v3: ảnh bước (đã cắt sát vùng thao tác) giãn hết chỗ trống trong thẻ cho to, rõ */
+.scard { width:392px; }
+.cards.n2 .scard { width:570px; }
+.cards:not(.n1) .spic { flex:1 1 230px; height:auto; min-height:200px; }
+.cards:not(.n1) .sl { margin-top:8px; }
+.spic img { image-rendering:auto; }

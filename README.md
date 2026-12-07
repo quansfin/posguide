@@ -114,3 +114,7 @@ Tham số thứ 4 (thư mục digest) dùng để sinh lại trang Hỏi đáp v
   Sau khi sửa `site_url` thành địa chỉ GitHub Pages thật, chạy lại `./cap_nhat.sh` để QR trỏ đúng.
   Muốn học viên quét QR khi chạy trên máy giảng viên trong cùng mạng LAN:
   `QR_BASE=http://<IP-máy-giảng-viên>:8000/ ./cap_nhat.sh` rồi chạy server với `-a 0.0.0.0:8000`.
+
+### Slide: nội dung loại trừ và ảnh cắt
+- Slide **không** đưa nội dung bán chịu / bán nợ khách hàng và công nợ nhân viên: quy trình "Bán chịu…" bị bỏ, bước/lưu ý/câu hỏi khớp `BC_RE` trong `_tools/slide_design.py` bị lọc (công nợ NCC, nội bộ, vận chuyển vẫn giữ). Câu hỏi bị lọc có cờ `x` trong `quiz-e2e-data.js`, không vào bài kiểm tra cuối.
+- Ảnh trong thẻ bước là ảnh **cắt sát vùng khoanh đỏ** (`_tools/crop_slide_images.py`, cần numpy + Pillow — python3 hệ thống macOS có sẵn), lưu ở `docs/slides/img/`. Ảnh gốc của trang hướng dẫn giữ nguyên.

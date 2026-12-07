@@ -29,13 +29,15 @@
   function pool(v) {
     if (v.indexOf('qt-') === 0) {
       var p = D.procs[parseInt(v.slice(3), 10) - 1];
-      return { title: 'Quy trình ' + v.slice(3) + '. ' + p.ten, n: 10, qs: p.qs.slice() };
+      var qq = p.x ? p.qs.slice() : p.qs.filter(function (q) { return !q.x; });
+      return { title: 'Quy trình ' + v.slice(3) + '. ' + p.ten, n: 10, qs: qq };
     }
     var a = D.auds.filter(function (x) { return 'dt-' + x.slug === v; })[0];
     var qs = [];
     // bài cuối: mỗi quy trình có cấp này tham gia góp câu, ưu tiên câu về bước cấp này làm
     D.procs.forEach(function (p) {
-      var mine = p.qs.filter(function (q) { return q.aud.indexOf(a.code) >= 0; });
+      if (p.x) return;
+      var mine = p.qs.filter(function (q) { return !q.x && q.aud.indexOf(a.code) >= 0; });
       if (mine.length) qs.push(shuffle(mine).slice(0, 4));
     });
     var out = [], round = 0;

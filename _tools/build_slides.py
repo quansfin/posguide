@@ -149,6 +149,14 @@ def build(ctx, api):
         bank = json.loads(t[t.index('['):t.rindex(']') + 1])
     lanes_all = [[lane_of(p['code'], s) for s in p['buoc']] for p in procs]
     quiz = make_quiz(procs, lanes_all, fix, bank)
+    import slide_design
+    # đánh dấu nội dung bán chịu / công nợ nhân viên: không lấy vào slide và bài kiểm tra cuối
+    for p, qz in zip(procs, quiz):
+        if slide_design.is_bc(p['ten']):
+            qz['x'] = 1
+        for q in qz['qs']:
+            if slide_design.is_bc(q['q'], *q['o']):
+                q['x'] = 1
     meta = {'auds': [{'code': c, 'slug': sl, 'ten': nm} for c, sl, nm, _ in AUDS], 'procs': quiz}
     write('javascripts/quiz-e2e-data.js', 'window.QUIZ_E2E=' + json.dumps(meta, ensure_ascii=False, separators=(',', ':')) + ';')
     nq = sum(len(p['qs']) for p in quiz)
