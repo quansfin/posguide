@@ -49,7 +49,53 @@ REPLACE = {
         ('hoặc cuối ngày bạn phát hành gộp cho các đơn đã tích chọn xuất hoá đơn.',
          'hoặc cuối ngày bạn phát hành hàng loạt cho các đơn đã tích chọn xuất hoá đơn (mỗi đơn một hoá đơn).'),
     ],
+    # Góp ý 10/12/2026: luồng nhân viên trả nợ cửa hàng
+    ('hdsd24_cong_no_nhan_vien', '070_ghi_nhan_nhan_vien_tra_no.md'): [
+        ('tieu_de: Ghi nhận nhân viên nộp tiền trả nợ cửa hàng', 'tieu_de: Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng'),
+        ('vai_tro: [TONG_CONG_TY, BUU_DIEN_TINH, BUU_DIEN_XA, DIEM_BAN]', 'vai_tro: [BUU_DIEN_XA]'),
+        ('tu_khoa: [nhân viên trả nợ, thanh toán công nợ nhân viên, nộp tiền trả nợ, phân bổ tự động]',
+         'tu_khoa: [nhân viên trả nợ, gạch nợ nhân viên, nộp tiền trả nợ, tài khoản điểm bán, nhân viên thu gom, hậu kiểm]'),
+        ('**Khi nào dùng:** Khi nhân viên nộp tiền trả cho khoản nợ với cửa hàng, dù trả đủ hay trả một phần.',
+         '**Khi nào dùng:** Khi nhân viên đã nộp tiền trả khoản nợ với cửa hàng (trả đủ hoặc một phần) mà khoản nợ chưa được hệ thống tự gạch. '
+         'Nhân viên trả nợ theo một trong hai cách: **chuyển khoản vào tài khoản của điểm bán**, hoặc **nộp tiền mặt cho nhân viên thu gom** — '
+         'hai bên ký chứng từ và chứng từ được đưa lên POS.'),
+        ('**Trước khi bắt đầu:** Chỉ người dùng vai trò **cấp điểm bán**, tại đúng điểm bán của mình, mới thấy nút **Thanh toán**; cấp trên điểm bán chỉ xem. Bạn',
+         '**Trước khi bắt đầu:** Việc gạch nợ bằng tay do **kế toán Bưu điện xã** thực hiện. Bạn'),
+        ('Đếm sẵn số tiền nhân viên nộp và biết họ nộp bằng hình thức nào.',
+         'Có sẵn chứng từ nộp tiền: giao dịch chuyển khoản vào tài khoản điểm bán, hoặc chứng từ nộp tiền mặt có chữ ký của nhân viên thu gom đã đưa lên POS.'),
+        ('| **Phương thức thanh toán** | Có | Chọn **Tiền mặt** hoặc **Chuyển khoản**. Mặc định là **Tiền mặt**. |',
+         '| **Phương thức thanh toán** | Có | Chọn **Chuyển khoản** nếu nhân viên chuyển vào tài khoản điểm bán, **Tiền mặt** nếu nhân viên nộp cho nhân viên thu gom. Mặc định là **Tiền mặt**. |'),
+        ('| **Ghi chú** | Không | Ghi lý do hoặc cách thức nhân viên nộp tiền. |',
+         '| **Ghi chú** | Không | Ghi số, ngày của chứng từ nộp tiền (giao dịch chuyển khoản hoặc chứng từ thu gom) để hậu kiểm. |'),
+        ('> ⚠️ **Lưu ý:** Đây là thao tác **ghi nhận tiền đã thu thật**',
+         '> ⚠️ **Lưu ý:** Khoản nhân viên nộp có thể được **hệ thống tự gạch nợ**, sau đó kế toán hậu kiểm. '
+         'Trước khi gạch tay, xem cột **Còn lại** để chắc khoản nợ chưa được tự gạch, tránh gạch hai lần.\n\n'
+         '> ⚠️ **Lưu ý:** Đây là thao tác **ghi nhận tiền đã thu thật**'),
+    ],
 }
+
+
+# Đoạn giới thiệu chèn đầu trang nhóm (mã nhóm -> markdown)
+GROUP_INTRO = {
+    '24': '!!! info "Nhân viên trả nợ cửa hàng như thế nào?"\n\n'
+          '    1. **Chuyển khoản**: nhân viên chuyển tiền vào **tài khoản của điểm bán**.\n'
+          '    2. **Tiền mặt**: nhân viên nộp cho **nhân viên thu gom**; hai bên ký chứng từ, chứng từ được đưa lên POS.\n'
+          '    3. **Gạch nợ**: hệ thống tự gạch nợ (kế toán hậu kiểm sau), hoặc **kế toán Bưu điện xã** gạch nợ bằng tay — '
+          'xem [Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng](ghi-nhan-nhan-vien-tra-no.md).\n',
+}
+
+# Hỏi đáp bổ sung (tên phân hệ trong digest -> [(hỏi, đáp)]), chèn đầu mục
+EXTRA_FAQ = {
+    'Công nợ nhân viên': [
+        ('Nhân viên trả nợ cửa hàng bằng cách nào?',
+         'Có hai cách: chuyển khoản vào tài khoản của điểm bán, hoặc nộp tiền mặt cho nhân viên thu gom (hai bên ký chứng từ, chứng từ được đưa lên POS).'),
+        ('Ai gạch nợ khi nhân viên đã nộp tiền?',
+         'Hệ thống tự gạch nợ và kế toán hậu kiểm sau. Trường hợp chưa được tự gạch thì kế toán Bưu điện xã gạch nợ bằng tay trên màn hình Chi tiết công nợ nhân viên.'),
+    ],
+}
+
+# Bỏ câu hỏi đáp/kiểm tra mâu thuẫn nghiệp vụ trên (chỉ cấp điểm bán mới thanh toán)
+DROP_QA = r'[Cc]hỉ người dùng cấp điểm bán[^.]{0,40}mới (?:thấy nút Thanh toán|thanh toán)|có thanh toán được công nợ cho nhân viên|không thấy nút Thanh toán trên chi tiết công nợ'
 
 
 def apply(folder, fname, text):

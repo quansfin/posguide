@@ -7,6 +7,7 @@ title: "06. Hóa đơn điện tử"
 <span class="doc-code">Nhóm hướng dẫn 06 · 8 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

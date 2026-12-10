@@ -7,6 +7,7 @@ title: "12.2. Sản phẩm và bảng giá nhà cung cấp"
 <span class="doc-code">Nhóm hướng dẫn 12.2 · 6 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

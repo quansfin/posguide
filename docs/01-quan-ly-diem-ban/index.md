@@ -7,6 +7,7 @@ title: "01. Quản lý điểm bán"
 <span class="doc-code">Nhóm hướng dẫn 01 · 9 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

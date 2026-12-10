@@ -7,6 +7,7 @@ title: "17. Quản lý quầy thu ngân"
 <span class="doc-code">Nhóm hướng dẫn 17 · 5 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

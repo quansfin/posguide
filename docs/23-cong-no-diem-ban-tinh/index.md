@@ -7,6 +7,7 @@ title: "23. Công nợ điểm bán – tỉnh"
 <span class="doc-code">Nhóm hướng dẫn 23 · 11 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

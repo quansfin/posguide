@@ -7,6 +7,7 @@ title: "12.3. Công nợ nhà cung cấp"
 <span class="doc-code">Nhóm hướng dẫn 12.3 · 7 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

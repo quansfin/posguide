@@ -9,6 +9,7 @@ title: "03a. Quản lý ca và lịch làm việc"
 <div class="admonition video"><p class="admonition-title">Video của nhóm</p><div class="video-box"><p class="video-cap">Video tổng hợp: Quản lý ca và lịch làm việc</p><div class="video-wrap"><iframe src="https://drive.google.com/file/d/1vnXZvdiR2JIpF_7Bs7msyg7N46fPxzwC/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video hướng dẫn"></iframe></div><p class="video-link"><a href="https://drive.google.com/file/d/1vnXZvdiR2JIpF_7Bs7msyg7N46fPxzwC/view" target="_blank" rel="noopener">Mở video trên Google Drive (xem toàn màn hình / tải về)</a></p></div></div>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

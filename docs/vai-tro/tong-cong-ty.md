@@ -241,7 +241,6 @@ Danh sách các thao tác người dùng **Tổng công ty** thực hiện, xế
 - [Ghi nhận tiền khách trả cho các phiếu còn nợ](../24-cong-no-nhan-vien/ghi-nhan-tien-khach-tra.md)
 - [Tra cứu công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Ghi nhận nhân viên nộp tiền trả nợ cửa hàng](../24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### 25. Công nợ tỉnh – Tổng công ty
 

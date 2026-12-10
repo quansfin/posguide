@@ -682,13 +682,17 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ## Công nợ nhân viên
 
+??? question "Nhân viên trả nợ cửa hàng bằng cách nào?"
+
+    Có hai cách: chuyển khoản vào tài khoản của điểm bán, hoặc nộp tiền mặt cho nhân viên thu gom (hai bên ký chứng từ, chứng từ được đưa lên POS).
+
+??? question "Ai gạch nợ khi nhân viên đã nộp tiền?"
+
+    Hệ thống tự gạch nợ và kế toán hậu kiểm sau. Trường hợp chưa được tự gạch thì kế toán Bưu điện xã gạch nợ bằng tay trên màn hình Chi tiết công nợ nhân viên.
+
 ??? question "Công nợ theo đơn hàng và công nợ với cửa hàng khác nhau thế nào?"
 
     Công nợ theo đơn hàng là tiền khách hàng còn nợ trên các đơn do nhân viên lập (ghi nợ khi bán). Công nợ với cửa hàng là tiền nhân viên nợ cửa hàng do thiếu hụt khi kiểm kho hoặc hàng hỏng khi xuất kho. Hai loại này theo dõi trên hai tab riêng.
-
-??? question "Tôi là quản lý cấp tỉnh, có thanh toán được công nợ cho nhân viên không?"
-
-    Không. Chỉ người dùng cấp điểm bán tại đúng điểm bán của mình mới thấy nút Thanh toán và thực hiện được. Cấp trên (xã, tỉnh, Tổng công ty) chỉ xem.
 
 ??? question "Hệ thống phân bổ tiền thanh toán như thế nào?"
 
@@ -705,10 +709,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Nhân viên làm ở nhiều điểm bán thì xem công nợ thế nào?"
 
     Trên tab Công nợ với cửa hàng, nhân viên làm nhiều điểm bán hiện thành nhiều dòng (mỗi dòng một điểm bán). Chi tiết công nợ theo đơn hàng có ô chọn cửa hàng để chuyển đổi.
-
-??? question "Tại sao tôi không thấy nút Thanh toán trên chi tiết công nợ?"
-
-    Hai trường hợp: (1) Nhân viên không còn khoản nợ nào chưa thanh toán → nút bị khóa; (2) Bạn là người dùng cấp trên điểm bán → chỉ xem, không có nút Thanh toán.
 
 ## Công nợ nội bộ giữa Bưu điện tỉnh và Tổng công ty
 

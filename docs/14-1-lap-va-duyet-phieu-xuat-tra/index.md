@@ -7,6 +7,7 @@ title: "14.1. Lập và duyệt phiếu xuất trả"
 <span class="doc-code">Nhóm hướng dẫn 14.1 · 7 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

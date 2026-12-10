@@ -401,6 +401,7 @@ for code, g in groups.items():
             f'# {g["title"]}', '',
             f'<span class="doc-code">Nhóm hướng dẫn {code_disp(code)} · {len(g["tasks"])} thao tác</span>', '',
             video_html(gv, 'Video của nhóm') if gv else '',
+            overrides.GROUP_INTRO.get(code, ''),
             '## Danh sách thao tác', '',
             '| # | Hướng dẫn | Dành cho | Video |', '|---|---|---|:-:|', *rows, '']
     write(f"{g['slug']}/index.md", '\n'.join(page))
@@ -487,7 +488,7 @@ write('vai-tro/index.md', '\n'.join(vt_index))
 # ---------------------------------------------------------------- hỏi đáp + kiểm tra (từ digest)
 TECH = re.compile(r'SRS|UC-\d|BR-\d|\bAPI\b|phiên bản v\d|\bv5\b', re.I)
 # VNP phát hành hoá đơn theo từng đơn hàng, không có hoá đơn tổng (góp ý 10/12/2026)
-NO_TONG = re.compile(r'(?:hoá|hóa|hoa) đơn tổng|gom (?:hoá|hóa) đơn', re.I)
+NO_TONG = re.compile(r'(?:hoá|hóa|hoa) đơn tổng|gom (?:hoá|hóa) đơn|' + overrides.DROP_QA, re.I)
 # Tài liệu người dùng cuối: không mã quy tắc (FR-/CT-/RB-/AS-…), không lịch sử thay đổi
 _CODE = r'(?:N?FR|CT|RB|AS|BR|UC)-\d[\w.]*'
 _CODES = _CODE + r'(?:\s*(?:,|/|và)\s*' + _CODE + r')*'
@@ -512,6 +513,7 @@ if DIGEST and os.path.isdir(DIGEST):
         items = [x for x in d.get('faq', []) if not TECH.search(json.dumps(x, ensure_ascii=False))
                  and not NO_TONG.search(json.dumps(x, ensure_ascii=False))
                  and not HIST.search(json.dumps(x, ensure_ascii=False))]
+        items = [{'hoi': h, 'dap': a} for h, a in overrides.EXTRA_FAQ.get(ph, [])] + items
         if items:
             faq += [f'## {ph}', '']
             for x in items:

@@ -7,6 +7,7 @@ title: "37. Đồng bộ chứng từ sang CAS"
 <span class="doc-code">Nhóm hướng dẫn 37 · 8 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

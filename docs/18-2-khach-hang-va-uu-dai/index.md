@@ -7,6 +7,7 @@ title: "18.2. Khách hàng và ưu đãi trên đơn"
 <span class="doc-code">Nhóm hướng dẫn 18.2 · 4 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

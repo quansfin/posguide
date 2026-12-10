@@ -9,6 +9,7 @@ title: "04.3. Nhập, xuất và chuyển kho"
 <div class="admonition video"><p class="admonition-title">Video của nhóm</p><div class="video-box"><p class="video-cap">Chuyển kho</p><div class="video-wrap"><iframe src="https://drive.google.com/file/d/1SR8_0erBunOJk4IUhDGQcj7Jf9ZV4gSy/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video hướng dẫn"></iframe></div><p class="video-link"><a href="https://drive.google.com/file/d/1SR8_0erBunOJk4IUhDGQcj7Jf9ZV4gSy/view" target="_blank" rel="noopener">Mở video trên Google Drive (xem toàn màn hình / tải về)</a></p></div><div class="video-box"><p class="video-cap">Nhập kho và xuất hủy</p><div class="video-wrap"><iframe src="https://drive.google.com/file/d/1aoLvDGYFhoq67rqUg8mWV_sxO_HBiYw2/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video hướng dẫn"></iframe></div><p class="video-link"><a href="https://drive.google.com/file/d/1aoLvDGYFhoq67rqUg8mWV_sxO_HBiYw2/view" target="_blank" rel="noopener">Mở video trên Google Drive (xem toàn màn hình / tải về)</a></p></div></div>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

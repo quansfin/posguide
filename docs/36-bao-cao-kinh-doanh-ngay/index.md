@@ -7,6 +7,7 @@ title: "36. Báo cáo kinh doanh ngày"
 <span class="doc-code">Nhóm hướng dẫn 36 · 10 thao tác</span>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

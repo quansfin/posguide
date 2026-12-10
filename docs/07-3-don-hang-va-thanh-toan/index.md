@@ -9,6 +9,7 @@ title: "07.3. Cấu hình đơn hàng và thanh toán"
 <div class="admonition video"><p class="admonition-title">Video của nhóm</p><div class="video-box"><p class="video-cap">Video tổng hợp: Cấu hình đơn hàng và thanh toán</p><div class="video-wrap"><iframe src="https://drive.google.com/file/d/1CmejIqY4Qv14nV0RK-jMvC8peUkiKnjZ/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video hướng dẫn"></iframe></div><p class="video-link"><a href="https://drive.google.com/file/d/1CmejIqY4Qv14nV0RK-jMvC8peUkiKnjZ/view" target="_blank" rel="noopener">Mở video trên Google Drive (xem toàn màn hình / tải về)</a></p></div></div>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |

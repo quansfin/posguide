@@ -65,7 +65,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    271 hướng dẫn dành cho Tổng công ty.
+    270 hướng dẫn dành cho Tổng công ty.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/tong-cong-ty.md)
 
@@ -73,7 +73,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    265 hướng dẫn dành cho bưu điện tỉnh.
+    264 hướng dẫn dành cho bưu điện tỉnh.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/buu-dien-tinh.md)
 
@@ -89,7 +89,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    173 hướng dẫn dành cho điểm bán.
+    172 hướng dẫn dành cho điểm bán.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/diem-ban.md)
 

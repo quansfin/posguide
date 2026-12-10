@@ -9,6 +9,7 @@ title: "30. Báo cáo chương trình khuyến mại"
 <div class="admonition video"><p class="admonition-title">Video của nhóm</p><div class="video-box"><p class="video-cap">Video dùng chung cho: Tra cứu hiệu quả các chương trình khuyến mại trong kỳ; Lọc báo cáo theo tiêu chí; Xem chi tiết hiệu quả một chương trình; Xuất báo cáo hiệu quả ra tệp Excel</p><div class="video-wrap"><iframe src="https://drive.google.com/file/d/1iFgaHeWI_g1JBG2t2kdJUQzh9289Z-hq/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video hướng dẫn"></iframe></div><p class="video-link"><a href="https://drive.google.com/file/d/1iFgaHeWI_g1JBG2t2kdJUQzh9289Z-hq/view" target="_blank" rel="noopener">Mở video trên Google Drive (xem toàn màn hình / tải về)</a></p></div></div>
 
 
+
 ## Danh sách thao tác
 
 | # | Hướng dẫn | Dành cho | Video |
