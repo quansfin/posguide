@@ -281,7 +281,6 @@ Danh sách các thao tác người dùng **Bưu điện tỉnh** thực hiện, 
 - [Sửa thông tin và xuất lại hóa đơn lỗi phát hành](../06-hoa-don-dien-tu/xu-ly-hoa-don-loi.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết một hóa đơn điện tử](../06-hoa-don-dien-tu/xem-chi-tiet-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Điều chỉnh hoặc thay thế hóa đơn đã phát hành](../06-hoa-don-dien-tu/dieu-chinh-thay-the.md)
-- [Theo dõi và phát hành hóa đơn tổng cuối ngày](../06-hoa-don-dien-tu/hoa-don-tong-cuoi-ngay.md)
 - [Theo dõi yêu cầu xuất hóa đơn của khách qua mã QR](../06-hoa-don-dien-tu/yeu-cau-cua-khach.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Theo dõi hóa đơn điều chỉnh khi trả, đổi, bổ sung hàng](../06-hoa-don-dien-tu/hoa-don-dieu-chinh-tra-doi.md)
 

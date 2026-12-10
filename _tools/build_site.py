@@ -6,6 +6,8 @@ Dùng: python3 build_site.py <thư_mục_hdsh_tasks> <thư_mục_repo_đầu_ra>
 """
 import json, os, re, shutil, sys, html, glob, csv
 from collections import defaultdict, OrderedDict
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import overrides  # ghi đè nội dung (góp ý VNP), không sửa nguồn Drive
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 VIDEOS = sys.argv[3] if len(sys.argv) > 3 else None
@@ -104,7 +106,9 @@ for d in sorted(os.listdir(SRC)):
     for f in os.listdir(g['tdir']):
         if not f.endswith('.md'):
             continue
-        fm, body = parse_fm(open(os.path.join(g['tdir'], f), encoding='utf-8').read())
+        if (d, f) in overrides.SKIP:
+            continue
+        fm, body = parse_fm(overrides.apply(d, f, open(os.path.join(g['tdir'], f), encoding='utf-8').read()))
         mm = re.match(r'(\d+)_(.+)\.md$', f)
         t = {'fm': fm, 'body': body, 'file': f, 'step': int(mm.group(1)),
              'slug': slugify(mm.group(2)), 'group': g, 'videos': []}
@@ -484,6 +488,20 @@ write('vai-tro/index.md', '\n'.join(vt_index))
 TECH = re.compile(r'SRS|UC-\d|BR-\d|\bAPI\b|phiên bản v\d|\bv5\b', re.I)
 # VNP phát hành hoá đơn theo từng đơn hàng, không có hoá đơn tổng (góp ý 10/12/2026)
 NO_TONG = re.compile(r'(?:hoá|hóa|hoa) đơn tổng|gom (?:hoá|hóa) đơn', re.I)
+# Tài liệu người dùng cuối: không mã quy tắc (FR-/CT-/RB-/AS-…), không lịch sử thay đổi
+_CODE = r'(?:N?FR|CT|RB|AS|BR|UC)-\d[\w.]*'
+_CODES = _CODE + r'(?:\s*(?:,|/|và)\s*' + _CODE + r')*'
+HIST = re.compile(r'phiên bản \d|\bv\d+\.\d|(?:đã|bị) (?:loại )?bỏ\b[^.]{0,60}\btừ \d|ngừng sử dụng từ|\b[Tt]ừ (?:ngày )?\d\d?/\d\d?/20\d\d|loại bỏ (?:khỏi [^?]{0,40})?từ \d')
+
+
+def clean_codes(s):
+    if not isinstance(s, str):
+        return s
+    s = re.sub(r'^\s*(?:Theo\s+)?' + _CODES + r'\s*[:,]\s*', '', s)
+    s = re.sub(r'\s*\(\s*' + _CODES + r'\s*\)', '', s)
+    s = re.sub(r'\b(?:theo|xem)\s+' + _CODES, '', s, flags=re.I)
+    s = re.sub(r'\s{2,}', ' ', s).strip()
+    return s[:1].upper() + s[1:] if s else s
 if DIGEST and os.path.isdir(DIGEST):
     faq = ['---', 'title: Hỏi đáp thường gặp', '---', '', '# Hỏi đáp thường gặp', '',
            'Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu hỏi để xem câu trả lời.', '']
@@ -492,17 +510,19 @@ if DIGEST and os.path.isdir(DIGEST):
         d = json.load(open(f, encoding='utf-8'))
         ph = d.get('phan_he', '').strip()
         items = [x for x in d.get('faq', []) if not TECH.search(json.dumps(x, ensure_ascii=False))
-                 and not NO_TONG.search(json.dumps(x, ensure_ascii=False))]
+                 and not NO_TONG.search(json.dumps(x, ensure_ascii=False))
+                 and not HIST.search(json.dumps(x, ensure_ascii=False))]
         if items:
             faq += [f'## {ph}', '']
             for x in items:
-                faq += [f'??? question "{x["hoi"].replace(chr(34), chr(39))}"', '',
-                        '    ' + esc_lt(x['dap']).replace('\n', '\n    '), '']
+                faq += [f'??? question "{clean_codes(x["hoi"]).replace(chr(34), chr(39))}"', '',
+                        '    ' + esc_lt(clean_codes(x['dap'])).replace('\n', '\n    '), '']
         qs = [x for x in d.get('cau_hoi', []) if not TECH.search(json.dumps(x, ensure_ascii=False))
-                 and not NO_TONG.search(json.dumps(x, ensure_ascii=False))]
+                 and not NO_TONG.search(json.dumps(x, ensure_ascii=False))
+                 and not HIST.search(json.dumps(x, ensure_ascii=False))]
         if qs:
-            quiz.append({'ph': ph, 'qs': [{'q': x['hoi'], 'o': [x.get(k, '') for k in 'ABCD'],
-                                          'a': 'ABCD'.index(x['dap_an'].strip()[0]), 'why': x.get('giai_thich', '')}
+            quiz.append({'ph': ph, 'qs': [{'q': clean_codes(x['hoi']), 'o': [clean_codes(x.get(k, '')) for k in 'ABCD'],
+                                          'a': 'ABCD'.index(x['dap_an'].strip()[0]), 'why': clean_codes(x.get('giai_thich', ''))}
                                          for x in qs if x.get('dap_an', '').strip()[:1] in 'ABCD']})
     write('hoi-dap.md', '\n'.join(faq))
     os.makedirs(os.path.join(DOCS, 'javascripts'), exist_ok=True)

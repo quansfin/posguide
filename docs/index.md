@@ -19,7 +19,7 @@ hide:
 
 </div>
 
-<p class="stats"><b>53</b> nhóm chức năng · <b>355</b> hướng dẫn thao tác · <b>358</b> video</p>
+<p class="stats"><b>53</b> nhóm chức năng · <b>354</b> hướng dẫn thao tác · <b>358</b> video</p>
 
 ## Đào tạo
 
@@ -65,7 +65,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    272 hướng dẫn dành cho Tổng công ty.
+    271 hướng dẫn dành cho Tổng công ty.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/tong-cong-ty.md)
 
@@ -73,7 +73,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    266 hướng dẫn dành cho bưu điện tỉnh.
+    265 hướng dẫn dành cho bưu điện tỉnh.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/buu-dien-tinh.md)
 
@@ -479,7 +479,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     Kết nối phần mềm hóa đơn điện tử cho đơn vị phát hành; Khai báo chính sách phát hành hóa đơn; Theo dõi và tra cứu hóa đơn điện tử
 
-    <span class="meta">9 hướng dẫn · 5 có video</span>
+    <span class="meta">8 hướng dẫn · 5 có video</span>
 
     [:octicons-arrow-right-24: Xem hướng dẫn](06-hoa-don-dien-tu/index.md)
 

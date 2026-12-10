@@ -5,11 +5,11 @@ description: "Hóa đơn điện tử – Theo dõi hóa đơn điều chỉnh k
 
 # Theo dõi hóa đơn điều chỉnh khi trả, đổi, bổ sung hàng
 
-<span class="doc-code">Hướng dẫn 06.9 · Hóa đơn điện tử</span>
+<span class="doc-code">Hướng dẫn 06.8 · Hóa đơn điện tử</span>
 
 | Thông tin | Nội dung |
 |---|---|
-| **Khi nào dùng** | Khi khách trả, đổi hoặc bổ sung hàng và cần biết hệ thống đã xử lý hóa đơn thế nào — lập chứng từ điều chỉnh, trừ khi gom hóa đơn tổng hay không cần chứng từ — và xử lý các dòng lỗi. |
+| **Khi nào dùng** | Khi khách trả, đổi hoặc bổ sung hàng và cần biết hệ thống đã xử lý hóa đơn thế nào — sửa hóa đơn nháp hay lập chứng từ điều chỉnh — và xử lý các dòng lỗi. |
 | **Trước khi bắt đầu** | Phiếu trả, đổi hàng đã hoàn tất tại điểm bán. Hệ thống tự xác định cách xử lý theo trạng thái hóa đơn gốc, bạn không phải lập chứng từ tay. |
 | **Ai thực hiện** | [:material-office-building: Tổng công ty](../vai-tro/tong-cong-ty.md){ .role-chip } [:material-city: Bưu điện tỉnh](../vai-tro/buu-dien-tinh.md){ .role-chip } |
 
@@ -34,12 +34,12 @@ Dòng thử lại thành công chuyển sang **Đã phát hành** kèm số **H�
 
 !!! warning "Lưu ý"
 
-    Cách xử lý phụ thuộc **hóa đơn gốc**, không phụ thuộc trả toàn bộ hay một phần: hóa đơn nháp chưa gửi thì sửa thẳng vào nháp; đơn chưa vào hóa đơn tổng thì trừ, cộng khi gom (**Không cần chứng từ**); hóa đơn riêng đã phát hành thì tự lập **Hóa đơn điều chỉnh giảm** hoặc **tăng**.
+    Cách xử lý phụ thuộc **hóa đơn gốc**, không phụ thuộc trả toàn bộ hay một phần: hóa đơn nháp chưa gửi thì sửa thẳng vào nháp; hóa đơn đã phát hành thì tự lập **Hóa đơn điều chỉnh giảm** hoặc **tăng**.
 
 
 !!! warning "Lưu ý"
 
-    Đơn nằm trong **hóa đơn tổng đã ký** thì luôn lập chứng từ điều chỉnh, **không hủy hóa đơn tổng** (dòng có thẻ **HĐ tổng**). Hàng đổi, bổ sung là chứng từ tăng riêng, tách khỏi chứng từ giảm của hàng trả.
+    Hóa đơn đã ký thì luôn lập chứng từ điều chỉnh, **không hủy hóa đơn gốc**. Hàng đổi, bổ sung là chứng từ tăng riêng, tách khỏi chứng từ giảm của hàng trả.
 
 
 !!! warning "Lưu ý"

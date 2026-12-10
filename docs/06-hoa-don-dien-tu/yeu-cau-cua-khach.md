@@ -5,7 +5,7 @@ description: "Hóa đơn điện tử – Theo dõi yêu cầu xuất hóa đơn
 
 # Theo dõi yêu cầu xuất hóa đơn của khách qua mã QR
 
-<span class="doc-code">Hướng dẫn 06.8 · Hóa đơn điện tử</span>
+<span class="doc-code">Hướng dẫn 06.7 · Hóa đơn điện tử</span>
 
 | Thông tin | Nội dung |
 |---|---|
@@ -39,7 +39,6 @@ Hệ thống báo **Đã đưa yêu cầu trở lại hàng đợi**; yêu cầu
 | **Đang xuất** | Đã gửi lệnh xuất, đang chờ kết quả từ phần mềm hóa đơn điện tử. |
 | **Đã có hóa đơn** | Hóa đơn đã phát hành và gửi tới email khách. |
 | **Lỗi** | Xuất hóa đơn lỗi; lý do ghi dưới trạng thái. |
-| **Quá hạn đăng ký** | Đơn đã nằm trong hóa đơn tổng đã ký nên không tách ra xuất riêng được; phải xử lý bằng hóa đơn điều chỉnh. |
 
 *Bảng: Trạng thái yêu cầu xuất hóa đơn của khách*{ .tbl-cap }
 

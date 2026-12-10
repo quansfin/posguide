@@ -46,7 +46,7 @@ Bạn nắm đủ thông tin của hóa đơn và có **Đường dẫn tra cứ
 
 !!! tip "Mẹo"
 
-    Tiêu đề màn hình ghi **Hóa đơn chưa có số** khi hóa đơn chưa được phát hành. Hóa đơn tổng không gắn một đơn hàng cụ thể nên ô **Đơn hàng** hiện dấu gạch.
+    Tiêu đề màn hình ghi **Hóa đơn chưa có số** khi hóa đơn chưa được phát hành.
 
 
 

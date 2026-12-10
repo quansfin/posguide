@@ -247,7 +247,6 @@ docs/06-hoa-don-dien-tu/img/,hd_11_nut_ket_noi.png,Nút Kết nối ở cột Th
 docs/06-hoa-don-dien-tu/img/,hd_12_chon_mau_luu.png,"Màn hình Kết nối hóa đơn điện tử của một đơn vị, chọn Mẫu hóa đơn rồi bấm Lưu kết nối",ket-noi-hoa-don-dien-tu,x
 docs/06-hoa-don-dien-tu/img/,hd_20_chinh_sach_danh_sach.png,Màn hình Chính sách phát hành hóa đơn,chinh-sach-phat-hanh,x
 docs/06-hoa-don-dien-tu/img/,hd_21_nut_them_chinh_sach.png,Nút Thêm chính sách ở góc trên bên phải,chinh-sach-phat-hanh,x
-docs/06-hoa-don-dien-tu/img/,hd_22_form_chinh_sach.png,Màn hình Thêm chính sách phát hành với các trường của hóa đơn tổng,chinh-sach-phat-hanh,x
 docs/06-hoa-don-dien-tu/img/,hd_30_theo_doi_danh_sach.png,"Màn hình Theo dõi hóa đơn điện tử, thẻ Phát hành bán lẻ",theo-doi-hoa-don,x
 docs/06-hoa-don-dien-tu/img/,hd_31_bo_loc.png,Ô tìm kiếm và các ô lọc của màn hình Theo dõi hóa đơn điện tử,theo-doi-hoa-don,x
 docs/06-hoa-don-dien-tu/img/,hd_32_tai_pdf.png,Nút Tải PDF ở cột Thao tác của hóa đơn đã phát hành,theo-doi-hoa-don,x
@@ -258,9 +257,6 @@ docs/06-hoa-don-dien-tu/img/,hd_51_chi_tiet_thong_tin.png,Màn hình chi tiết 
 docs/06-hoa-don-dien-tu/img/,hd_52_chuoi_chung_tu.png,Khối Chuỗi chứng từ liên quan và Lịch sử xử lý,xem-chi-tiet-hoa-don,x
 docs/06-hoa-don-dien-tu/img/,hd_60_nut_dieu_chinh.png,Nút Điều chỉnh và Thay thế ở góc trên bên phải màn hình chi tiết hóa đơn,dieu-chinh-thay-the,x
 docs/06-hoa-don-dien-tu/img/,hd_61_form_dieu_chinh.png,"Màn hình Điều chỉnh hóa đơn với Loại điều chỉnh, Mã nguyên nhân và Lý do",dieu-chinh-thay-the,x
-docs/06-hoa-don-dien-tu/img/,hd_70_hoa_don_tong.png,Màn hình Hóa đơn tổng cuối ngày,hoa-don-tong-cuoi-ngay,x
-docs/06-hoa-don-dien-tu/img/,hd_71_don_da_gop.png,Danh sách đơn đã gộp khi bung một dòng hóa đơn tổng,hoa-don-tong-cuoi-ngay,x
-docs/06-hoa-don-dien-tu/img/,hd_72_phat_hanh_ngay.png,Nút Phát hành ngay trên dòng hóa đơn tổng Chờ phát hành,hoa-don-tong-cuoi-ngay,x
 docs/06-hoa-don-dien-tu/img/,hd_80_yeu_cau_cua_khach.png,Màn hình Yêu cầu xuất hóa đơn của khách,yeu-cau-cua-khach,x
 docs/06-hoa-don-dien-tu/img/,hd_81_thu_lai.png,Nút Thử lại trên dòng yêu cầu Lỗi,yeu-cau-cua-khach,x
 docs/06-hoa-don-dien-tu/img/,hd_90_dieu_chinh_danh_sach.png,Màn hình Hóa đơn điều chỉnh,hoa-don-dieu-chinh-tra-doi,x

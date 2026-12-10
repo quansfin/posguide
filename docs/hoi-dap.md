@@ -10,7 +10,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Tại sao không thấy nút Thiết lập và Gắn nhân viên trên dòng Hub?"
 
-    Hub là điểm trung chuyển, không bán lẻ. Theo FR-2.7, dòng Hub trong danh sách ẩn nút Thiết lập và Gắn nhân viên.
+    Hub là điểm trung chuyển, không bán lẻ. , dòng Hub trong danh sách ẩn nút Thiết lập và Gắn nhân viên.
 
 ??? question "Muốn tạm ngừng điểm bán nhưng hệ thống báo lỗi thì sao?"
 
@@ -26,7 +26,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Nhập Excel với mã cửa hàng đã có thì sao?"
 
-    Hệ thống cập nhật thông tin điểm bán theo mã đó thay vì tạo mới (FR-5.5).
+    Hệ thống cập nhật thông tin điểm bán theo mã đó thay vì tạo mới.
 
 ??? question "Mã điểm bán phải đúng 6 chữ số không?"
 
@@ -44,23 +44,23 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Mã nhân viên và tên đăng nhập có sửa được không?"
 
-    Không. Mã nhân viên và tên đăng nhập chỉ đặt một lần khi khai báo, sau đó bị khoá không cho sửa ở mọi chức năng (CT-1, CT-2).
+    Không. Mã nhân viên và tên đăng nhập chỉ đặt một lần khi khai báo, sau đó bị khoá không cho sửa ở mọi chức năng.
 
 ??? question "Nhân viên có thể công tác tại nhiều đơn vị không?"
 
-    Có. Mỗi nhân viên có thể có nhiều phân công tại nhiều đơn vị khác nhau, mỗi phân công gắn với một vai trò. Tuy nhiên không được gán trùng đơn vị cho cùng một nhân viên (CT-4).
+    Có. Mỗi nhân viên có thể có nhiều phân công tại nhiều đơn vị khác nhau, mỗi phân công gắn với một vai trò. Tuy nhiên không được gán trùng đơn vị cho cùng một nhân viên.
 
 ??? question "Cổng SSO lỗi thì nhân viên có đăng nhập được không?"
 
-    Có. Khi cổng SSO không phản hồi hoặc chưa cấu hình, hệ thống tự chuyển sang kiểm tra tài khoản nội bộ của POS, không gián đoạn việc đăng nhập (FR-7.4).
+    Có. Khi cổng SSO không phản hồi hoặc chưa cấu hình, hệ thống tự chuyển sang kiểm tra tài khoản nội bộ của POS, không gián đoạn việc đăng nhập.
 
 ??? question "Hồ sơ do HRM quản lý thì sửa ở đâu?"
 
-    Các trường có nguồn gốc từ HRM (mã NV, họ tên, chức vụ, đơn vị, trạng thái) bị khoá trên POS. Phải điều chỉnh trên hệ thống HRM, dữ liệu sẽ được đồng bộ về POS ở phiên đồng bộ tiếp theo (FR-9.9, FR-9.10).
+    Các trường có nguồn gốc từ HRM (mã NV, họ tên, chức vụ, đơn vị, trạng thái) bị khoá trên POS. Phải điều chỉnh trên hệ thống HRM, dữ liệu sẽ được đồng bộ về POS ở phiên đồng bộ tiếp theo.
 
 ??? question "Tài khoản bị khoá thì xử lý thế nào?"
 
-    Tài khoản bị tạm khoá 30 phút sau 5 lần đăng nhập sai liên tiếp. Có thể chờ hết thời gian khoá hoặc nhờ quản trị viên mở khoá trước thời hạn (NFR-25, NFR-26).
+    Tài khoản bị tạm khoá 30 phút sau 5 lần đăng nhập sai liên tiếp. Có thể chờ hết thời gian khoá hoặc nhờ quản trị viên mở khoá trước thời hạn.
 
 ??? question "Người ở điểm bán có quyền thêm hoặc sửa nhân viên không?"
 
@@ -96,15 +96,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Máy bán hàng ngoại tuyến có màn hình Ca làm việc offline riêng. Mở/chốt ca lưu trên máy, khi có mạng sẽ tự đồng bộ lên hệ thống. Ca đồng bộ lỗi sẽ hiện nút 'Xem lỗi'.
 
-??? question "Báo cáo chốt ca hiển thị chênh lệch trống là sao?"
-
-    Từ phiên bản 1.8, chênh lệch chưa tính được (ví dụ đơn offline chưa về đủ) hiển thị trống thay vì 0 đ để tránh nhầm lẫn.
-
 ## Quản lý kho hàng
-
-??? question "Phiếu xuất kho lập ở đâu?"
-
-    Từ phiên bản 1.4, không lập phiếu xuất kho thủ công nữa. Phiếu xuất do hệ thống tự sinh khi bán hàng, chuyển kho, trả hàng NCC, xuất huỷ. Nhân viên tra cứu tại tab Phiếu xuất kho trong Lịch sử xuất nhập kho.
 
 ??? question "Có mấy phương pháp tính giá vốn?"
 
@@ -148,10 +140,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Hệ thống ghi nhận trạng thái 'Đã bù một phần' và tiếp tục cân chỉnh ở các lần nhập bù sau cho tới khi bù đủ.
 
-??? question "Chuyển kho có được bán âm (vượt tồn) không?"
-
-    Không. Từ phiên bản 1.6, bán âm chỉ áp dụng cho nghiệp vụ bán hàng. Chuyển kho (kể cả chuyển xuất ngay) và nghiệp vụ xuất khác luôn bị chặn khi vượt tồn khả dụng.
-
 ??? question "Hàng ký gửi bán vượt tồn có được cân chỉnh giá vốn không?"
 
     Không. Hàng ký gửi vẫn cho bán vượt tồn nhưng không gán giá vốn tạm tính, không lưu bản ghi theo dõi bán âm, giá vốn giữ theo giá hợp đồng ký gửi tại ngày bán.
@@ -168,19 +156,19 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Hóa đơn bị phần mềm hóa đơn điện tử từ chối thì xử lý thế nào?"
 
-    Trên màn hình Theo dõi hóa đơn, bấm 'Sửa thông tin người mua & phát hành lại' để sửa thông tin rồi phát hành lại trên chính hóa đơn đó (FR-8.5). Lượt bị từ chối được giữ trong lịch sử xử lý.
+    Trên màn hình Theo dõi hóa đơn, bấm 'Sửa thông tin người mua & phát hành lại' để sửa thông tin rồi phát hành lại trên chính hóa đơn đó. Lượt bị từ chối được giữ trong lịch sử xử lý.
 
 ??? question "Yêu cầu xuất hóa đơn của khách gửi qua mã QR bị lỗi, kế toán xử lý thế nào?"
 
-    Mở màn hình 'Yêu cầu xuất hóa đơn của khách', xem cột Diễn giải để biết nguyên nhân (thường do tỉnh chưa khai MST hoặc chưa kết nối), xử lý xong bấm 'Thử lại' mà không cần khách gửi lại (FR-6.13).
+    Mở màn hình 'Yêu cầu xuất hóa đơn của khách', xem cột Diễn giải để biết nguyên nhân (thường do tỉnh chưa khai MST hoặc chưa kết nối), xử lý xong bấm 'Thử lại' mà không cần khách gửi lại.
 
 ??? question "Khách trả hàng nhưng hóa đơn gốc chưa ký xong, hệ thống xử lý thế nào?"
 
-    Hệ thống không tự hủy hay điều chỉnh. Phiếu trả chuyển sang trạng thái chờ người xử lý thủ công (FR-5.3).
+    Hệ thống không tự hủy hay điều chỉnh. Phiếu trả chuyển sang trạng thái chờ người xử lý thủ công.
 
 ??? question "Thông tin người mua cá nhân khi xuất hóa đơn có bắt buộc không?"
 
-    Không bắt buộc (FR-8.13). Khách không nhập thì hóa đơn ghi 'Bán cho người tiêu dùng'. CCCD chỉ nhận đúng 12 chữ số.
+    Không bắt buộc. Khách không nhập thì hóa đơn ghi 'Bán cho người tiêu dùng'. CCCD chỉ nhận đúng 12 chữ số.
 
 ## Cấu hình
 
@@ -195,10 +183,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Cấu hình bán tồn kho âm có thể tạo nhiều cấu hình khác nhau không?"
 
     Không. Hệ thống chỉ giữ duy nhất một cấu hình bán tồn kho âm; lần lưu sau ghi đè cấu hình trước. Tương tự với cấu hình nhận đặt hàng trước.
-
-??? question "Phương thức Thẻ VISA còn dùng được không?"
-
-    Không. Phương thức Thẻ VISA đã bỏ khỏi cấu hình và màn bán hàng từ 17/11/2026.
 
 ??? question "Nếu cấu hình hạn mức duyệt có nhiều khoảng tiền, thứ tự bước duyệt được xử lý thế nào?"
 
@@ -221,10 +205,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Ai được phép sửa và xoá sản phẩm?"
 
     Với sản phẩm thường và sản phẩm sản xuất, chỉ người dùng cấp tổng công ty mới thấy và dùng được nút sửa, xoá, cấu hình ngừng kích hoạt (kể cả khi cấp khác có quyền tương ứng). Sản phẩm gộp không giới hạn cấp tổng công ty cho cấu hình ngừng kích hoạt.
-
-??? question "Mã vạch có bắt buộc không?"
-
-    Từ phiên bản 1.12, mã vạch không bắt buộc khi thêm sản phẩm. Nếu nhập thì vẫn phải duy nhất trong hệ thống.
 
 ??? question "Thay đổi phương pháp giá vốn có cần lưu ý gì?"
 
@@ -251,10 +231,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
     Ngừng kích hoạt danh mục sẽ đồng thời ngừng kích hoạt tất cả danh mục con và sản phẩm trực thuộc theo phạm vi khu vực đã chọn. Phạm vi kế thừa từ danh mục cha không bỏ chọn được.
 
 ## Sản xuất sản phẩm (Kho hàng)
-
-??? question "Phiếu sản xuất có thể gồm nhiều thành phẩm không?"
-
-    Có, từ phiên bản 1.1 hệ thống hỗ trợ nhiều thành phẩm trên một phiếu sản xuất.
 
 ??? question "Nguyên liệu tiêu hao được tính như thế nào?"
 
@@ -340,13 +316,9 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Có. Mọi nơi cho phép chọn sản phẩm trong chương trình đều cho phép chọn combo thay thế, thông qua ô chọn loại đối tượng (Sản phẩm / Combo sản phẩm / Sản phẩm trong danh mục). Cũng có thể chọn theo danh mục combo.
 
-??? question "Từ 26/11/2026, tùy chọn 'xác định nhóm khách hàng ngay trong đơn' còn tác dụng không?"
-
-    Tùy chọn được giữ trên form cấu hình nhưng không còn tác dụng khi bán. Mọi chương trình chỉ xét nhóm khách hiện tại của khách (FR-4.15).
-
 ??? question "Có thể xoá mã coupon đã sử dụng không?"
 
-    Không. Chỉ mã coupon ở trạng thái chưa sử dụng mới được xoá (CT-7).
+    Không. Chỉ mã coupon ở trạng thái chưa sử dụng mới được xoá.
 
 ??? question "Mã coupon có thể in ra giấy không?"
 
@@ -381,10 +353,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Hợp đồng ngừng kích hoạt khác gì hết hiệu lực?"
 
     Ngừng kích hoạt là tạm dừng thủ công bởi người dùng (có thể kích hoạt lại), hợp đồng vẫn ở trạng thái Hiệu lực nhưng không được chọn cho nghiệp vụ mới. Hết hiệu lực là do quá ngày kết thúc, hệ thống tự chuyển.
-
-??? question "Giá nhập trước VAT hay sau VAT là giá gốc?"
-
-    Từ v1.7, giá nhập trước VAT là giá nguồn (nhận tối đa 6 chữ số lẻ). Giá sau VAT chỉ đọc, hệ thống tự tính. Đơn đặt hàng, phiếu nhập, đối soát hoá đơn đều tính từ giá trước VAT.
 
 ## Đặt hàng nhà cung cấp
 
@@ -421,10 +389,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Tồn kho điểm bán bị trừ lúc nào?"
 
     Tồn kho chỉ bị trừ khi cấp tỉnh (hoặc TCT) duyệt phiếu, theo số lượng duyệt. Lúc tạo phiếu, tồn kho chưa thay đổi.
-
-??? question "Phiếu trả có mấy luồng duyệt?"
-
-    Từ 29/10/2026 có bốn luồng: Điểm bán – theo lô; Điểm bán – không theo lô (thêm bước Kinh doanh Tỉnh chọn NCC + giá và xác nhận xuất kho); Kho tỉnh – gắn PNK; Kho TCT – gắn PNK. Các luồng gom/tách phiếu cũ đã gỡ.
 
 ??? question "Muốn sửa phiếu đã nộp (Chờ duyệt) thì làm sao?"
 
@@ -492,7 +456,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Nghĩa vụ phải trả NCC có giảm khi bán giá thấp hơn giá ký gửi không?"
 
-    Không. Nghĩa vụ luôn tính đủ theo đơn giá ký gửi, không giảm theo khuyến mãi hoặc giá bán thực tế (CT-5).
+    Không. Nghĩa vụ luôn tính đủ theo đơn giá ký gửi, không giảm theo khuyến mãi hoặc giá bán thực tế.
 
 ??? question "Chốt kỳ rồi phát hiện sai số liệu thì xử lý thế nào?"
 
@@ -540,10 +504,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Ca có đơn offline chưa đồng bộ đủ hoặc bút toán chưa khớp sẽ được đánh dấu Tạm tính. Bấm Tính lại để hệ thống tính lại; nếu vẫn chưa đủ, bấm Chốt số nhập lý do để chốt dù đơn chưa về đủ.
 
-??? question "Sổ quỹ cửa hàng / Quỹ thu từ bán hàng còn dùng không?"
-
-    Đã ngừng sử dụng từ 25/09/2026. Tiền mặt bán hàng chỉ ghi vào quỹ của quầy thu ngân.
-
 ## Bán hàng (Đơn hàng)
 
 ??? question "Có thể mở nhiều đơn hàng cùng lúc không?"
@@ -553,14 +513,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Nếu chưa mở ca tại quầy thì có bán được không?"
 
     Vẫn tạo đơn được nhưng không thu được tiền mặt. Hệ thống chặn với thông báo 'Chưa mở ca tại quầy nên không ghi nhận được tiền mặt'. Thanh toán bằng phương thức khác (QR, chuyển khoản) không bị chặn.
-
-??? question "Đơn nháp và Đặt hàng trước khác nhau thế nào?"
-
-    Từ phiên bản 1.4, nút 'Lưu nháp' đổi thành 'Đặt hàng trước' và trạng thái đơn hiển thị 'Đặt hàng trước' thay cho 'Đơn nháp'. Nghiệp vụ giống nhau: đơn được lưu tạm, chưa thanh toán, có thể mở lại để tiếp tục.
-
-??? question "Phương thức thanh toán nào có thể dùng?"
-
-    Tiền mặt, Chuyển khoản, Quét QR (VietQR/PostPay), Thanh toán bằng điểm, Đa phương thức kết hợp. Thẻ VISA đã bỏ từ 17/11/2026. Bán ngoại tuyến chỉ dùng tiền mặt.
 
 ??? question "Đổi trả hàng xả kho được không?"
 
@@ -579,10 +531,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Mã khách hàng có bắt buộc không? Có thể tự đặt hay hệ thống tự sinh?"
 
     Mã khách hàng bắt buộc, không được trùng trong chuỗi, chỉ gồm chữ/số/-/_, tối thiểu 2 ký tự. Trên biểu mẫu có nút biểu tượng bánh răng để sinh mã ngẫu nhiên.
-
-??? question "Số điện thoại có được trùng giữa các khách hàng không?"
-
-    Có, từ phiên bản 1.3 số điện thoại được phép trùng. Khách hàng được định danh bằng mã khách hàng, không phải số điện thoại.
 
 ??? question "Có thể sửa mã khách hàng hoặc số điện thoại sau khi tạo không?"
 
@@ -612,7 +560,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Mỗi điểm bán có thể chạy bao nhiêu chương trình tích điểm cùng lúc?"
 
-    Mỗi chuỗi chỉ có tối đa một chương trình tích điểm và một chương trình đổi điểm đang bật tại một thời điểm (CT-1). Muốn bật chương trình mới phải tắt chương trình hiện tại trước.
+    Mỗi chuỗi chỉ có tối đa một chương trình tích điểm và một chương trình đổi điểm đang bật tại một thời điểm. Muốn bật chương trình mới phải tắt chương trình hiện tại trước.
 
 ??? question "Xoá chương trình có mất dữ liệu không?"
 
@@ -624,19 +572,19 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Khách thanh toán một phần bằng điểm thì phần còn lại có được tích điểm không?"
 
-    Có. Cấu hình 'Không tích điểm cho hóa đơn thanh toán bằng điểm' chỉ quyết định có cộng thêm điểm tương ứng phần tiền đã trả bằng điểm hay không — phần tiền còn lại vẫn được tích điểm (FR-1.6).
+    Có. Cấu hình 'Không tích điểm cho hóa đơn thanh toán bằng điểm' chỉ quyết định có cộng thêm điểm tương ứng phần tiền đã trả bằng điểm hay không — phần tiền còn lại vẫn được tích điểm.
 
 ??? question "Có thể giới hạn chương trình cho một số điểm bán cụ thể không?"
 
-    Có. Ở thẻ 'Phạm vi áp dụng', chọn 'Chọn phạm vi cụ thể' rồi chọn đơn vị theo bưu điện tỉnh, bưu điện xã hoặc điểm bán (FR-1.11, FR-2.7).
+    Có. Ở thẻ 'Phạm vi áp dụng', chọn 'Chọn phạm vi cụ thể' rồi chọn đơn vị theo bưu điện tỉnh, bưu điện xã hoặc điểm bán.
 
 ??? question "Điểm được tính như thế nào khi bán hàng?"
 
-    Số điểm = phần nguyên của (số tiền làm căn cứ ÷ số tiền chi tiêu cho 1 điểm). Ví dụ tỷ lệ 10.000đ = 1 điểm, đơn 95.000đ → 9 điểm. Không tích điểm (0 điểm) khi khách ngoài nhóm áp dụng, đơn dưới giá trị tối thiểu, hoặc vi phạm điều kiện loại trừ (FR-1.12).
+    Số điểm = phần nguyên của (số tiền làm căn cứ ÷ số tiền chi tiêu cho 1 điểm). Ví dụ tỷ lệ 10.000đ = 1 điểm, đơn 95.000đ → 9 điểm. Không tích điểm (0 điểm) khi khách ngoài nhóm áp dụng, đơn dưới giá trị tối thiểu, hoặc vi phạm điều kiện loại trừ.
 
 ??? question "Khách đổi điểm được giảm trừ bao nhiêu tiền?"
 
-    Số tiền giảm trừ = số điểm sử dụng × giá trị 1 điểm, tối đa bằng tổng tiền đơn hàng. Phải thỏa: chương trình đang bật, trong thời gian hiệu lực, điểm bán thuộc phạm vi, đơn đạt giá trị tối thiểu, khách đủ điểm (FR-2.8).
+    Số tiền giảm trừ = số điểm sử dụng × giá trị 1 điểm, tối đa bằng tổng tiền đơn hàng. Phải thỏa: chương trình đang bật, trong thời gian hiệu lực, điểm bán thuộc phạm vi, đơn đạt giá trị tối thiểu, khách đủ điểm.
 
 ## Hoàn trả và Đổi hàng cho khách
 
@@ -676,31 +624,27 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Số còn nợ trên màn hình danh sách được tính như thế nào?"
 
-    Số còn nợ = Tổng tiền phát sinh − Đã thanh toán − Hoàn trả hàng − Chiết khấu ngoài hoá đơn − Điều chỉnh đối chiếu đã duyệt (FR-1.5).
-
-??? question "Tại sao phiếu nhập đã có nhưng chưa thấy ghi nợ trên sổ?"
-
-    Từ v1.5, nợ phiếu nhập mua hàng chỉ ghi khi kế toán duyệt bảng kê hoá đơn ở màn Kế toán duyệt công nợ NCC, không còn ghi ngay khi xác nhận hạch toán theo PO (FR-3.4).
+    Số còn nợ = Tổng tiền phát sinh − Đã thanh toán − Hoàn trả hàng − Chiết khấu ngoài hoá đơn − Điều chỉnh đối chiếu đã duyệt.
 
 ??? question "Tôi lập chứng từ điều chỉnh xong mà số dư chưa thay đổi?"
 
-    Chứng từ điều chỉnh chỉ cộng vào số dư sau khi được người khác duyệt (CT-6). Nháp và chờ duyệt chưa ảnh hưởng số dư.
+    Chứng từ điều chỉnh chỉ cộng vào số dư sau khi được người khác duyệt. Nháp và chờ duyệt chưa ảnh hưởng số dư.
 
 ??? question "Tại sao tôi không duyệt được chứng từ điều chỉnh mình vừa lập?"
 
-    Người lập không được tự duyệt chứng từ của mình (CT-5). Phải nhờ người quản lý cấp trên khác duyệt.
+    Người lập không được tự duyệt chứng từ của mình. Phải nhờ người quản lý cấp trên khác duyệt.
 
 ??? question "Chứng từ đã duyệt bị sai thì sửa thế nào?"
 
-    Không được sửa hay xoá chứng từ đã duyệt. Phải dùng chức năng Đảo chứng từ để ghi thêm một chứng từ ngược dấu, sau đó lập chứng từ mới nếu cần (CT-7).
+    Không được sửa hay xoá chứng từ đã duyệt. Phải dùng chức năng Đảo chứng từ để ghi thêm một chứng từ ngược dấu, sau đó lập chứng từ mới nếu cần.
 
 ??? question "Tại sao hệ thống chặn thanh toán và báo NCC còn hàng ký gửi?"
 
-    Nếu NCC còn hàng ký gửi chưa đối soát, hệ thống không cho chi tiền (CT-10). Cần hoàn tất đối soát hàng ký gửi trước.
+    Nếu NCC còn hàng ký gửi chưa đối soát, hệ thống không cho chi tiền. Cần hoàn tất đối soát hàng ký gửi trước.
 
 ??? question "Nhóm PO chưa xác định hạn gồm những đơn nào?"
 
-    Là các PO còn nợ nhưng chưa gắn hợp đồng NCC, nên không suy ra được hạn thanh toán. Cột hạn thanh toán bị ẩn hẳn ở nhóm này (FR-5.8).
+    Là các PO còn nợ nhưng chưa gắn hợp đồng NCC, nên không suy ra được hạn thanh toán. Cột hạn thanh toán bị ẩn hẳn ở nhóm này.
 
 ## Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty
 
@@ -804,7 +748,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Phiếu thu bán hàng có sửa hoặc xoá được không?"
 
-    Không. Phiếu thu tiền bán hàng và phiếu thu do hệ thống tự sinh không được chỉnh sửa và không được xoá (CT-5). Biểu tượng sửa và xoá bị vô hiệu trên các phiếu này.
+    Không. Phiếu thu tiền bán hàng và phiếu thu do hệ thống tự sinh không được chỉnh sửa và không được xoá. Biểu tượng sửa và xoá bị vô hiệu trên các phiếu này.
 
 ??? question "Thu tiền mặt mà chưa mở ca thì có lập phiếu thu được không?"
 
@@ -816,23 +760,15 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Xoá phiếu thu có mất dữ liệu không?"
 
-    Xoá phiếu thu là xoá mềm: phiếu ra khỏi danh sách và huỷ ghi nhận quỹ, nhưng dữ liệu vẫn được lưu để phục vụ tra soát (CT-7).
+    Xoá phiếu thu là xoá mềm: phiếu ra khỏi danh sách và huỷ ghi nhận quỹ, nhưng dữ liệu vẫn được lưu để phục vụ tra soát.
 
 ??? question "Người dùng bị giới hạn phạm vi dữ liệu thì thấy gì?"
 
-    Chỉ thấy phiếu thu do chính mình lập (CT-9, FR-1.13). Các phiếu thu do người khác lập hoặc hệ thống tự sinh sẽ không hiển thị.
-
-??? question "Thẻ VISA còn dùng để thu phiếu thu không?"
-
-    Từ phiên bản 1.2, thẻ VISA đã bỏ khỏi phương thức thanh toán (FR-1.6). Chỉ phiếu cũ trước đó mới có phương thức thẻ VISA.
+    Chỉ thấy phiếu thu do chính mình lập. Các phiếu thu do người khác lập hoặc hệ thống tự sinh sẽ không hiển thị.
 
 ??? question "Danh mục mặc định của hệ thống có xoá hoặc sửa được không?"
 
-    Không. Danh mục mặc định của hệ thống chỉ được xem, không được sửa và không được xoá (CT-8, FR-4.6).
-
-??? question "Cấp trên (xã/tỉnh/TCT) có xem được phiếu thu của điểm bán cấp dưới không?"
-
-    Có, từ phiên bản 1.2 (FR-1.1), cấp trên chọn đơn vị hoặc điểm bán để xem danh sách, chi tiết, in và xuất Excel phiếu thu.
+    Không. Danh mục mặc định của hệ thống chỉ được xem, không được sửa và không được xoá.
 
 ## Đối soát hoá đơn
 
@@ -847,10 +783,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Duyệt nhầm hoá đơn thì sửa được không?"
 
     Nếu hoá đơn còn ở trạng thái Duyệt (chưa gửi kế toán), bấm Huỷ duyệt để đưa hoá đơn về Kiểm tra lại.
-
-??? question "Khi nào công nợ nhà cung cấp được ghi nhận?"
-
-    Từ phiên bản 2.0, không còn tự động hạch toán. Bộ phận đối soát Duyệt rồi Gửi kế toán tạo bảng kê. Kế toán duyệt hoá đơn trong bảng kê thì hệ thống mới ghi nợ nhà cung cấp (trạng thái Chốt).
 
 ??? question "Có thể nạp hoá đơn tự động từ email không?"
 
@@ -918,7 +850,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Muốn chốt lại trị giá tồn kho tháng trước được không?"
 
-    Được. Hệ thống cho phép chốt muộn tháng trước và chốt lại khi cần điều chỉnh (FR-3.4).
+    Được. Hệ thống cho phép chốt muộn tháng trước và chốt lại khi cần điều chỉnh.
 
 ??? question "Thẻ kho yêu cầu chọn những gì?"
 
@@ -954,14 +886,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Tệp xuất chứa toàn bộ kết quả thoả tiêu chí lọc, không giới hạn theo trang đang xem trên giao diện.
 
-??? question "Tệp Excel xuất nền, tải ở đâu?"
-
-    Từ phiên bản 1.4, xuất Excel chạy nền; tệp nằm ở mục tệp đã xuất trong hệ thống để tải lại bất cứ lúc nào.
-
-??? question "Màn hình chi tiết chương trình lấy số liệu theo kỳ nào?"
-
-    Từ phiên bản 1.4, màn hình chi tiết lấy số liệu theo đúng khoảng ngày đang lọc ở danh sách, không phải toàn bộ thời gian hiệu lực chương trình.
-
 ## Quản lý phân quyền, chức năng, vai trò
 
 ??? question "Phân quyền trong hệ thống POS được tổ chức theo mô hình gì?"
@@ -970,7 +894,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Mã vai trò/chức năng/quyền có sửa được sau khi tạo không?"
 
-    Không. Mã là duy nhất và bị khoá không cho sửa sau khi đã tạo (CT-2).
+    Không. Mã là duy nhất và bị khoá không cho sửa sau khi đã tạo.
 
 ??? question "Xoá vai trò có ảnh hưởng gì đến nhân viên đang được gán?"
 
@@ -978,15 +902,11 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Một nhân viên có thể giữ cùng một vai trò tại nhiều đơn vị không?"
 
-    Có thể, miễn mỗi phân công ở đơn vị/chi nhánh khác nhau. Hệ thống chỉ chặn khi nhân viên bị khai báo trùng trong cùng một đơn vị cho cùng một vai trò (CT-7).
+    Có thể, miễn mỗi phân công ở đơn vị/chi nhánh khác nhau. Hệ thống chỉ chặn khi nhân viên bị khai báo trùng trong cùng một đơn vị cho cùng một vai trò.
 
 ??? question "Có thể xuất danh sách phân quyền ra Excel không?"
 
     Có. Trên màn hình Quản lý vai trò có nút 'Xuất excel' để xuất ma trận vai trò – quyền theo phạm vi đơn vị đang làm việc.
-
-??? question "Nếu truy cập trực tiếp đường dẫn màn hình mà không có quyền thì sao?"
-
-    Hệ thống chặn không cho mở màn hình (FR-4.4, bổ sung từ v1.4).
 
 ??? question "Dòng phân công nhân viên đã lưu có xoá được trên màn gán nhân viên không?"
 
@@ -1005,10 +925,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Tại sao không xóa được đơn vị?"
 
     Đơn vị có thể là Điểm bán (không xóa được từ cây) hoặc đang còn đơn vị cấp dưới. Cần xử lý hết cấp dưới trước.
-
-??? question "Mã điểm bán có bắt buộc bắt đầu bằng mã đơn vị cấp trên không?"
-
-    Từ phiên bản 1.3 trở đi, mã điểm bán được nhập linh hoạt, không bắt buộc bắt đầu bằng mã đơn vị cấp trên.
 
 ??? question "Mỗi nhân viên có thể gán nhiều vai trò trong cùng đơn vị không?"
 
@@ -1038,7 +954,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Tôi có thể sửa hoặc xóa bản ghi lịch sử không?"
 
-    Không. Bản ghi lịch sử chỉ ghi thêm, không có chức năng sửa hoặc xóa (CT-1). Điều này đảm bảo tính toàn vẹn khi đối chiếu.
+    Không. Bản ghi lịch sử chỉ ghi thêm, không có chức năng sửa hoặc xóa. Điều này đảm bảo tính toàn vẹn khi đối chiếu.
 
 ??? question "Tại sao tên người thao tác hiển thị dấu gạch?"
 
@@ -1046,15 +962,11 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Bản ghi có thể xuất hiện chậm hơn thời điểm thao tác không?"
 
-    Có. Bản ghi được chuyển bất đồng bộ nên có thể xuất hiện trên màn hình tra cứu chậm hơn thời điểm thao tác một khoảng ngắn (AS-3).
+    Có. Bản ghi được chuyển bất đồng bộ nên có thể xuất hiện trên màn hình tra cứu chậm hơn thời điểm thao tác một khoảng ngắn.
 
 ??? question "Người cấp tỉnh có thấy bản ghi của tỉnh khác không?"
 
     Không. Người xem chỉ thấy bản ghi của đơn vị nằm trong cây đơn vị của mình. Chỉ người dùng cấp tổng công ty mới thấy toàn chuỗi.
-
-??? question "Lọc theo vai trò có ảnh hưởng gì đặc biệt không?"
-
-    Từ phiên bản 1.1, hệ thống không tự thêm vai trò người xem làm điều kiện lọc. Bạn thấy toàn bộ bản ghi trong phạm vi đơn vị, bất kể vai trò nào thực hiện; lọc vai trò chỉ áp dụng khi bạn chủ động chọn.
 
 ## Công nợ khách hàng
 
@@ -1102,11 +1014,11 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Người lập có duyệt được quyết định do mình lập không?"
 
-    Không. Hệ thống bắt buộc người duyệt phải khác người lập (CT-6).
+    Không. Hệ thống bắt buộc người duyệt phải khác người lập.
 
 ??? question "Khi áp dụng, chứng từ dở dang có chặn việc áp dụng không?"
 
-    Không. Ngày hiệu lực cố định, chứng từ dở dang không chặn áp dụng (CT-8). Chứng từ được xử lý tự động theo nhóm: tự huỷ, giao đơn vị mới, chạy nốt dưới đơn vị cũ, hoặc xử lý khi chuyển vùng.
+    Không. Ngày hiệu lực cố định, chứng từ dở dang không chặn áp dụng. Chứng từ được xử lý tự động theo nhóm: tự huỷ, giao đơn vị mới, chạy nốt dưới đơn vị cũ, hoặc xử lý khi chuyển vùng.
 
 ??? question "Điểm bán có bán được trong lúc chuyển vùng xử lý không?"
 

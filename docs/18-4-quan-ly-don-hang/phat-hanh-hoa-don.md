@@ -9,7 +9,7 @@ description: "Quản lý đơn hàng – Phát hành hoá đơn điện tử cho
 
 | Thông tin | Nội dung |
 |---|---|
-| **Khi nào dùng** | Khách yêu cầu hoá đơn điện tử cho đơn đã mua, hoặc cuối ngày bạn phát hành gộp cho các đơn đã tích chọn xuất hoá đơn. |
+| **Khi nào dùng** | Khách yêu cầu hoá đơn điện tử cho đơn đã mua, hoặc cuối ngày bạn phát hành hàng loạt cho các đơn đã tích chọn xuất hoá đơn (mỗi đơn một hoá đơn). |
 | **Trước khi bắt đầu** | Điểm bán phải được bật chức năng hoá đơn điện tử; không bật thì các mục về hoá đơn không hiện. Đơn phải đủ điều kiện phát hành — đơn đã huỷ hoặc đã phát hành rồi thì không chọn được. |
 | **Ai thực hiện** | [:material-storefront: Điểm bán](../vai-tro/diem-ban.md){ .role-chip } |
 
