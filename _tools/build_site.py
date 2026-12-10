@@ -482,6 +482,8 @@ write('vai-tro/index.md', '\n'.join(vt_index))
 
 # ---------------------------------------------------------------- hỏi đáp + kiểm tra (từ digest)
 TECH = re.compile(r'SRS|UC-\d|BR-\d|\bAPI\b|phiên bản v\d|\bv5\b', re.I)
+# VNP phát hành hoá đơn theo từng đơn hàng, không có hoá đơn tổng (góp ý 10/12/2026)
+NO_TONG = re.compile(r'(?:hoá|hóa|hoa) đơn tổng|gom (?:hoá|hóa) đơn', re.I)
 if DIGEST and os.path.isdir(DIGEST):
     faq = ['---', 'title: Hỏi đáp thường gặp', '---', '', '# Hỏi đáp thường gặp', '',
            'Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu hỏi để xem câu trả lời.', '']
@@ -489,13 +491,15 @@ if DIGEST and os.path.isdir(DIGEST):
     for f in sorted(glob.glob(os.path.join(DIGEST, '*.json'))):
         d = json.load(open(f, encoding='utf-8'))
         ph = d.get('phan_he', '').strip()
-        items = [x for x in d.get('faq', []) if not TECH.search(json.dumps(x, ensure_ascii=False))]
+        items = [x for x in d.get('faq', []) if not TECH.search(json.dumps(x, ensure_ascii=False))
+                 and not NO_TONG.search(json.dumps(x, ensure_ascii=False))]
         if items:
             faq += [f'## {ph}', '']
             for x in items:
                 faq += [f'??? question "{x["hoi"].replace(chr(34), chr(39))}"', '',
                         '    ' + esc_lt(x['dap']).replace('\n', '\n    '), '']
-        qs = [x for x in d.get('cau_hoi', []) if not TECH.search(json.dumps(x, ensure_ascii=False))]
+        qs = [x for x in d.get('cau_hoi', []) if not TECH.search(json.dumps(x, ensure_ascii=False))
+                 and not NO_TONG.search(json.dumps(x, ensure_ascii=False))]
         if qs:
             quiz.append({'ph': ph, 'qs': [{'q': x['hoi'], 'o': [x.get(k, '') for k in 'ABCD'],
                                           'a': 'ABCD'.index(x['dap_an'].strip()[0]), 'why': x.get('giai_thich', '')}

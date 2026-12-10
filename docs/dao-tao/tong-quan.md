@@ -62,7 +62,7 @@ flowchart TB
   P4["04 · Đổi trả hàng"]:::pos
   P5["05 · Bán chịu, thu hồi<br/>công nợ khách hàng"]:::pos
   P6["06 · Tiền bán hàng:<br/>điểm bán → tỉnh → TCT"]:::pos
-  P12["12 · Hoá đơn tổng,<br/>kế toán, đồng bộ CAS"]:::tct
+  P12["12 · Hoá đơn điện tử,<br/>kế toán, đồng bộ CAS"]:::tct
   P13["13 · Chỉ tiêu và<br/>báo cáo điều hành"]:::tct
   P1 --> P2 --> P3
   P1 --> P7 --> P8 --> P3

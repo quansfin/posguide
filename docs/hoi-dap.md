@@ -166,25 +166,9 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ## Hóa đơn điện tử
 
-??? question "Phương án 'chỉ xuất khi khách yêu cầu' có còn không?"
-
-    Không, phương án này đã bỏ từ 08/11/2026 (FR-1.2). Hiện chỉ còn hai phương án: xuất theo từng giao dịch hoặc xuất hóa đơn tổng cuối ngày.
-
-??? question "Khách hàng quét mã QR trên biên lai nhưng thấy thông báo 'đã quá hạn đăng ký'. Vì sao?"
-
-    Giao dịch đã được gom vào hóa đơn tổng đã ký trước khi yêu cầu của khách được xử lý. Hệ thống không xuất thêm hóa đơn riêng cho trường hợp này (FR-6.7).
-
 ??? question "Hóa đơn bị phần mềm hóa đơn điện tử từ chối thì xử lý thế nào?"
 
     Trên màn hình Theo dõi hóa đơn, bấm 'Sửa thông tin người mua & phát hành lại' để sửa thông tin rồi phát hành lại trên chính hóa đơn đó (FR-8.5). Lượt bị từ chối được giữ trong lịch sử xử lý.
-
-??? question "Tại sao hóa đơn tổng bị chặn phát hành?"
-
-    Thường do Bưu điện Tỉnh chưa khai báo mã số thuế hoặc chưa kết nối phần mềm hóa đơn điện tử (CT-1), hoặc tổng tiền hóa đơn tổng lệch tổng tiền các giao dịch (CT-8), hoặc điểm bán lệch vùng dữ liệu (CT-10).
-
-??? question "Kế toán có thể gom hóa đơn tổng sớm hơn mốc chốt không?"
-
-    Có, Nhân viên kế toán có quyền chủ động gom và phát hành hóa đơn tổng ngay (FR-4.12). Hệ thống cảnh báo giao dịch phát sinh sau thời điểm gom sẽ không nằm trong hóa đơn vừa phát hành. Ở cấp Tổng công ty, phải gõ lại ngày gom để xác nhận (FR-4.16).
 
 ??? question "Yêu cầu xuất hóa đơn của khách gửi qua mã QR bị lỗi, kế toán xử lý thế nào?"
 

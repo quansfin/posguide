@@ -126,12 +126,17 @@ def build_overview(d, code, aname, icon, ROLE_JOBS, LEVELS, ROLE_ICON, order):
     T = 'Tổng quan'
 
     # 1. Hệ thống POS là gì? – trục, hai cửa vào, kết nối
-    links = [('receipt-text-outline', 'Hoá đơn điện tử', 'Phát hành ngay khi thanh toán'),
+    links = [('receipt-text-outline', 'Hoá đơn điện tử', 'Phát hành theo từng đơn hàng'),
              ('calculator-variant', 'Phần mềm kế toán CAS', 'Đồng bộ chứng từ, bút toán'),
-             ('qrcode-scan', 'Ngân hàng', 'Chuyển khoản, quét mã QR'),
+             ('qrcode-scan', 'Ngân hàng/Thanh toán', 'Chuyển khoản, quét mã QR'),
              ('login-variant', 'Cổng đăng nhập tập trung', 'Một tài khoản đăng nhập'),
-             ('truck-outline', 'Đơn vị vận chuyển', 'Giao hàng, cước, bồi thường')]
-    lk = ''.join(f'<div class="lk">{icon(ic)}<div><b>{e(a)}</b><span>{e(b)}</span></div></div>' for ic, a, b in links)
+             ('account-group', 'HRM', 'Hồ sơ nhân sự, đơn vị'),
+             ('map-marker-radius', 'iPostMap', 'Vị trí điểm bán'),
+             ('factory', 'Nhà cung cấp', 'Đặt hàng, đối soát'),
+             ('truck-outline', 'Hệ thống vận chuyển', 'Sắp tích hợp')]
+    lk = ''.join(f'<div class="lk{" soon" if "Sắp" in b else ""}">{icon(ic)}<div><b>{e(a)}</b><span>{e(b)}</span></div></div>'
+                 for ic, a, b in links)
+    lk = f'<div class="lks">{lk}</div>'
     d.add('content sysov', 'Hệ thống POS là gì?', (
         '<div class="sysg">'
         '<div class="sys-in">'
@@ -148,7 +153,8 @@ def build_overview(d, code, aname, icon, ROLE_JOBS, LEVELS, ROLE_ICON, order):
         '</div>'
         '<p class="note">Dữ liệu nhập một lần, tự chuyển giữa các bước và các cấp: bán ở quầy → tồn kho, tiền, hoá đơn, kế toán, báo cáo.</p>'),
         tag=T, notes='<p>Nhấn mạnh: chỉ có một hệ thống, hai cách vào. Thu ngân dùng màn hình bán hàng; các cấp quản lý dùng trang quản trị. '
-                     'Hệ thống tự trao đổi dữ liệu với hoá đơn điện tử, CAS, ngân hàng, cổng đăng nhập tập trung.</p>')
+                     'Hệ thống tự trao đổi dữ liệu với hoá đơn điện tử, CAS, ngân hàng/thanh toán, cổng đăng nhập tập trung, HRM, iPostMap, nhà cung cấp; '
+                     'hệ thống vận chuyển sắp tích hợp.</p>')
 
     # 2. Bản đồ phân hệ
     hot = HOT[code]

@@ -1,16 +1,16 @@
 ---
-title: "Quy trình 12. Hoá đơn tổng, kế toán và đồng bộ sang CAS"
+title: "Quy trình 12. Hoá đơn điện tử, kế toán và đồng bộ sang CAS"
 ---
 
-# Hoá đơn tổng, kế toán và đồng bộ sang CAS
+# Hoá đơn điện tử, kế toán và đồng bộ sang CAS
 
 <span class="doc-code">Quy trình E2E 12 / 13</span>
 
 | Thông tin | Nội dung |
 |---|---|
-| **Mục tiêu** | Cuối ngày gom hoá đơn tổng, theo dõi hoá đơn phát hành lỗi; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi. |
+| **Mục tiêu** | Hoá đơn điện tử được phát hành theo từng đơn hàng; kế toán theo dõi hoá đơn phát hành lỗi và phát hành lại; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi. |
 | **Các cấp tham gia** | <span class="role-chip">Tổng công ty</span> <span class="role-chip">Bưu điện tỉnh/xã</span> |
-| **Số bước** | 7 bước |
+| **Số bước** | 6 bước |
 
 ## Sơ đồ quy trình
 
@@ -19,17 +19,14 @@ Mỗi ô là một bước, đánh số theo thứ tự thực hiện; ô đư�
 ```mermaid
 flowchart TB
   subgraph L_CT["Cấp trên: Bưu điện tỉnh/xã, Tổng công ty"]
-    S2["<b>2</b> · Theo dõi, phát hành<br/>lại và gửi lại hóa đơn<br/>qua email"]:::ct
-    S3["<b>3</b> · Đồng bộ bút toán sang<br/>phần mềm kế toán"]:::ct
-    S4["<b>4</b> · Xử lý hàng đợi bút<br/>toán lỗi"]:::ct
-    S5["<b>5</b> · Đối soát ghi nhận giá<br/>vốn, doanh thu và công<br/>nợ"]:::ct
-    S6["<b>6</b> · Tra cứu nhật ký chứng<br/>từ"]:::ct
-    S7["<b>7</b> · Xử lý chứng từ lỗi /<br/>hỏng"]:::ct
+    S1["<b>1</b> · Theo dõi, phát hành<br/>lại và gửi lại hóa đơn<br/>qua email"]:::ct
+    S2["<b>2</b> · Đồng bộ bút toán sang<br/>phần mềm kế toán"]:::ct
+    S3["<b>3</b> · Xử lý hàng đợi bút<br/>toán lỗi"]:::ct
+    S4["<b>4</b> · Đối soát ghi nhận giá<br/>vốn, doanh thu và công<br/>nợ"]:::ct
+    S5["<b>5</b> · Tra cứu nhật ký chứng<br/>từ"]:::ct
+    S6["<b>6</b> · Xử lý chứng từ lỗi /<br/>hỏng"]:::ct
   end
-  subgraph L_SYS["Hệ thống tự động"]
-    S1["<b>1</b> · Gom và phát hành hóa<br/>đơn tổng cuối ngày"]:::sys
-  end
-  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7
+  S1 --> S2 --> S3 --> S4 --> S5 --> S6
   classDef pos fill:#FFF4D6,stroke:#E0A000,color:#002060
   classDef tinh fill:#E3F0FF,stroke:#005299,color:#002060
   classDef ct fill:#E3F0FF,stroke:#005299,color:#002060
@@ -38,41 +35,22 @@ flowchart TB
   classDef sys fill:#F1F1F1,stroke:#888,color:#333,stroke-dasharray:4 3
 ```
 
-<div class="lane-legend"><span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span><span class="lane-chip lane-sys">Hệ thống tự động</span></div>
+<div class="lane-legend"><span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span></div>
 
 ## Tóm tắt các bước
 
 | Bước | Ai làm | Việc cần làm | Kết quả |
 |:-:|---|---|---|
-| [1](#buoc-1) | Hệ thống tự động | Gom và phát hành hóa đơn tổng cuối ngày | Hóa đơn tổng được ký số; mỗi giao dịch đánh dấu không vào hóa đơn tổng khác |
-| [2](#buoc-2) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Theo dõi, phát hành lại và gửi lại hóa đơn qua email | Hóa đơn được phát hành lại thành công hoặc giữ trạng thái lỗi kèm lý do; email gửi lại thành công |
-| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đồng bộ bút toán sang phần mềm kế toán | Bút toán được tiếp nhận mang trạng thái Đã đồng bộ; nội dung và số tiền bút toán không thay đổi |
-| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý hàng đợi bút toán lỗi | Chứng từ đã khắc phục được ghi sổ; dòng lỗi đánh dấu Đã xử lý |
-| [5](#buoc-5) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đối soát ghi nhận giá vốn, doanh thu và công nợ | Trường hợp thiếu vế giá vốn hoặc doanh thu được phát hiện và ghi vào hàng đợi lỗi |
-| [6](#buoc-6) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Tra cứu nhật ký chứng từ | Danh sách chứng từ hiển thị theo bộ lọc, không thay đổi dữ liệu |
-| [7](#buoc-7) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý chứng từ lỗi / hỏng | Chứng từ Gửi hỏng về Chờ gửi, đếm lại số lần thử từ đầu |
+| [1](#buoc-1) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Theo dõi, phát hành lại và gửi lại hóa đơn qua email | Hóa đơn được phát hành lại thành công hoặc giữ trạng thái lỗi kèm lý do; email gửi lại thành công |
+| [2](#buoc-2) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đồng bộ bút toán sang phần mềm kế toán | Bút toán được tiếp nhận mang trạng thái Đã đồng bộ; nội dung và số tiền bút toán không thay đổi |
+| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý hàng đợi bút toán lỗi | Chứng từ đã khắc phục được ghi sổ; dòng lỗi đánh dấu Đã xử lý |
+| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đối soát ghi nhận giá vốn, doanh thu và công nợ | Trường hợp thiếu vế giá vốn hoặc doanh thu được phát hiện và ghi vào hàng đợi lỗi |
+| [5](#buoc-5) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Tra cứu nhật ký chứng từ | Danh sách chứng từ hiển thị theo bộ lọc, không thay đổi dữ liệu |
+| [6](#buoc-6) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý chứng từ lỗi / hỏng | Chứng từ Gửi hỏng về Chờ gửi, đếm lại số lần thử từ đầu |
 
 ## Chi tiết từng bước
 
-### Bước 1. Gom và phát hành hóa đơn tổng cuối ngày { #buoc-1 }
-
-<span class="lane-chip lane-sys">Hệ thống tự động</span> <span class="who">Hệ thống (tự gom theo mốc chốt), Nhân viên kế toán (gom sớm, đối soát)</span>
-
-**Mục đích:** Gom giao dịch khách không lấy hóa đơn trong ngày thành hóa đơn tổng, gộp dòng hàng, đối soát và phát hành
-
-**Cần có trước:** Đơn vị có chính sách hóa đơn tổng; tỉnh đã có MST và kết nối
-
-**Kết quả:** Hóa đơn tổng được ký số; mỗi giao dịch đánh dấu không vào hóa đơn tổng khác
-
-!!! warning "Lưu ý"
-
-    - Gom sớm: hệ thống cảnh báo giao dịch phát sinh sau không nằm trong hóa đơn vừa phát hành
-    - Cấp Tổng công ty gom sớm: áp cho toàn hệ thống, phải gõ lại ngày gom để xác nhận
-    - Nhóm thiếu địa chỉ đơn vị đứng tên hoặc lệch vùng dữ liệu: chặn nhóm đó kèm lý do
-
-**Xem cách làm chi tiết:** [Theo dõi và phát hành hóa đơn tổng cuối ngày](../06-hoa-don-dien-tu/hoa-don-tong-cuoi-ngay.md)
-
-### Bước 2. Theo dõi, phát hành lại và gửi lại hóa đơn qua email { #buoc-2 }
+### Bước 1. Theo dõi, phát hành lại và gửi lại hóa đơn qua email { #buoc-1 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán</span>
 
@@ -90,7 +68,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Theo dõi và tra cứu hóa đơn điện tử](../06-hoa-don-dien-tu/theo-doi-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Sửa thông tin và xuất lại hóa đơn lỗi phát hành](../06-hoa-don-dien-tu/xu-ly-hoa-don-loi.md) :material-play-circle:{ .vid-ico title="Có video" } · [Xem chi tiết một hóa đơn điện tử](../06-hoa-don-dien-tu/xem-chi-tiet-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Điều chỉnh hoặc thay thế hóa đơn đã phát hành](../06-hoa-don-dien-tu/dieu-chinh-thay-the.md)
 
-### Bước 3. Đồng bộ bút toán sang phần mềm kế toán { #buoc-3 }
+### Bước 2. Đồng bộ bút toán sang phần mềm kế toán { #buoc-2 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán</span>
 
@@ -108,7 +86,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Đồng bộ dữ liệu sang phần mềm kế toán](../28-ke-toan/dong-bo-ke-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 4. Xử lý hàng đợi bút toán lỗi { #buoc-4 }
+### Bước 3. Xử lý hàng đợi bút toán lỗi { #buoc-3 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên kế toán trưởng</span>
 
@@ -126,7 +104,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Xử lý hàng đợi lỗi định khoản](../28-ke-toan/hang-doi-loi.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 5. Đối soát ghi nhận giá vốn, doanh thu và công nợ { #buoc-5 }
+### Bước 4. Đối soát ghi nhận giá vốn, doanh thu và công nợ { #buoc-4 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên kế toán trưởng</span>
 
@@ -143,7 +121,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** nhóm [Kế toán](../28-ke-toan/index.md)
 
-### Bước 6. Tra cứu nhật ký chứng từ { #buoc-6 }
+### Bước 5. Tra cứu nhật ký chứng từ { #buoc-5 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán / vận hành (xem đồng bộ CAS)</span>
 
@@ -160,7 +138,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Tra cứu chứng từ đã đồng bộ sang CAS](../37-dong-bo-cas/tra-cuu-chung-tu.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 7. Xử lý chứng từ lỗi / hỏng { #buoc-7 }
+### Bước 6. Xử lý chứng từ lỗi / hỏng { #buoc-6 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán / vận hành (quản lý đồng bộ CAS)</span>
 

@@ -118,9 +118,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     ---
 
-    Điểm bán đề xuất hàng cần mua, cấp trên duyệt, gộp và đặt hàng nhà cung cấp, nhận hàng và chuyển về điểm bán; hoá đơn nhà cung cấp được đối soát, kế toán duyệt và thanh toán công nợ.
+    Hợp đồng nhà cung cấp được nhập và phê duyệt trước; điểm bán đề xuất hàng cần mua, cấp trên duyệt, gộp và đặt hàng nhà cung cấp, nhận hàng và chuyển về điểm bán; hoá đơn nhà cung cấp được đối soát, kế toán duyệt và thanh toán công nợ.
 
-    <span class="meta">12 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
+    <span class="meta">13 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
     [:octicons-arrow-right-24: Xem quy trình](quy-trinh-07.md)
 
@@ -148,7 +148,7 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     ---
 
-    Khai báo hợp đồng và sản phẩm ký gửi, đặt và nhập hàng, bán tại quầy, định kỳ đối soát với nhà cung cấp và ghi nợ.
+    Nhập và phê duyệt hợp đồng ký gửi, khai báo sản phẩm ký gửi, đặt và nhập hàng, bán tại quầy, định kỳ đối soát với nhà cung cấp và ghi nợ.
 
     <span class="meta">8 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
@@ -164,13 +164,13 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     [:octicons-arrow-right-24: Xem quy trình](quy-trinh-11.md)
 
--   :material-calculator-variant:{ .lg } <span class="code">12</span> **Hoá đơn tổng, kế toán và đồng bộ sang CAS**
+-   :material-calculator-variant:{ .lg } <span class="code">12</span> **Hoá đơn điện tử, kế toán và đồng bộ sang CAS**
 
     ---
 
-    Cuối ngày gom hoá đơn tổng, theo dõi hoá đơn phát hành lỗi; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi.
+    Hoá đơn điện tử được phát hành theo từng đơn hàng; kế toán theo dõi hoá đơn phát hành lỗi và phát hành lại; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi.
 
-    <span class="meta">7 bước · Tổng công ty, Bưu điện tỉnh/xã</span>
+    <span class="meta">6 bước · Tổng công ty, Bưu điện tỉnh/xã</span>
 
     [:octicons-arrow-right-24: Xem quy trình](quy-trinh-12.md)
 

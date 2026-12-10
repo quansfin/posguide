@@ -7,8 +7,8 @@ DIGEST="$HOME/daotao2/digest"
 [ -d "$SRC" ] || { echo "Không thấy thư mục nguồn: $SRC"; exit 1; }
 [ -x .venv/bin/mkdocs ] || { python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt || exit 1; }
 if [ -d "$DIGEST" ]; then
-  python3 _tools/build_site.py "$SRC" . _tools/videos.json "$DIGEST" || exit 1
+  .venv/bin/python _tools/build_site.py "$SRC" . _tools/videos.json "$DIGEST" || exit 1
 else
-  python3 _tools/build_site.py "$SRC" . _tools/videos.json || exit 1
+  .venv/bin/python _tools/build_site.py "$SRC" . _tools/videos.json || exit 1
 fi
 .venv/bin/mkdocs build 2>&1 | grep -E "WARNING|ERROR|built in"

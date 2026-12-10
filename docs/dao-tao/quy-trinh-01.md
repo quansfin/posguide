@@ -138,7 +138,7 @@ flowchart TB
 
 <span class="lane-chip lane-tct">Tổng công ty</span> <span class="who">Quản trị viên</span>
 
-**Mục đích:** Chọn danh sách nhân viên được cấp một vai trò, gắn với đơn vị/chi nhánh và trạng thái làm việc
+**Mục đích:** Chọn danh sách nhân viên để cấp vai trò, gắn với đơn vị/chi nhánh và trạng thái làm việc
 
 **Cần có trước:** Đã tồn tại vai trò, danh mục nhân viên và cây đơn vị; có quyền gán nhân viên
 

@@ -60,6 +60,20 @@ def clean_md(s):
 
 
 # ================================================================== quiz
+# câu hỏi trong ngân hàng không đưa vào quiz đào tạo: hoá đơn tổng (VNP phát hành hoá đơn theo từng đơn hàng),
+# câu hỏi về lịch sử thay đổi / phương án đã bỏ
+BANK_SKIP = re.compile(r'(?:hoá|hóa|hoa) đơn tổng|gom (?:hoá|hóa) đơn|ngày gom|bị loại bỏ|đã bỏ|\bt[ừu] \d{1,2}/\d{1,2}/20\d\d|phiên bản', re.I)
+CODE_RE = r'(?:CT|FR|BR|UC|NFR|SRS)\s?-\s?\d+(?:\.\d+)*[a-z]?'
+
+
+def clean_why(t):
+    """Bỏ mã quy tắc (FR-/CT-/BR-…) trong phần giải thích đáp án."""
+    t = re.sub(rf'^Theo\s+{CODE_RE}(?:\s*(?:,|và)\s*{CODE_RE})*\s*,\s*', '', t or '')
+    t = re.sub(rf'\s*\(?\b(?:theo\s+)?{CODE_RE}(?:\s*(?:,|và)\s*{CODE_RE})*\)?', '', t)
+    t = re.sub(r'\s{2,}', ' ', t).strip()
+    return t[:1].upper() + t[1:]
+
+
 def make_quiz(procs, lanes_all, fix, bank):
     """Trả về [{i, code, ten, qs:[{q,o,a,why,aud,k}]}]; k = số bước (0 = câu ngân hàng)."""
     bank_by_ph = {b['ph']: b['qs'] for b in bank}
@@ -105,7 +119,9 @@ def make_quiz(procs, lanes_all, fix, bank):
                 o = [x for x in b['o'] if x]
                 if b['a'] >= len(b['o']) or not b['o'][b['a']] or len(o) < 2:
                     continue
-                qs.append({'q': b['q'], 'o': o, 'a': o.index(b['o'][b['a']]), 'why': b.get('why', ''),
+                if BANK_SKIP.search(' '.join([b['q']] + o)):
+                    continue
+                qs.append({'q': b['q'], 'o': o, 'a': o.index(b['o'][b['a']]), 'why': clean_why(b.get('why', '')),
                            'aud': sorted(aud), 'k': 0})
         out.append({'i': i, 'code': p['code'], 'ten': p['ten'], 'qs': qs})
     return out

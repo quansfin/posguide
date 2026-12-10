@@ -8,7 +8,7 @@ title: "Quy trình 10. Hàng ký gửi"
 
 | Thông tin | Nội dung |
 |---|---|
-| **Mục tiêu** | Khai báo hợp đồng và sản phẩm ký gửi, đặt và nhập hàng, bán tại quầy, định kỳ đối soát với nhà cung cấp và ghi nợ. |
+| **Mục tiêu** | Nhập và phê duyệt hợp đồng ký gửi, khai báo sản phẩm ký gửi, đặt và nhập hàng, bán tại quầy, định kỳ đối soát với nhà cung cấp và ghi nợ. |
 | **Các cấp tham gia** | <span class="role-chip">Tổng công ty</span> <span class="role-chip">Bưu điện tỉnh/xã</span> <span class="role-chip">Điểm bán</span> |
 | **Số bước** | 8 bước |
 
@@ -71,7 +71,7 @@ flowchart TB
     - Từ 11/2026: hợp đồng không còn chu kỳ đối soát và ngày neo kỳ; kỳ đối soát tạo tay
     - Thiếu thời hạn trả hàng tồn khi bật cờ ký gửi → báo lỗi
 
-**Xem cách làm chi tiết:** [Khai báo hợp đồng nhà cung cấp mới](../12-4-hop-dong-va-khuyen-mai-ncc/khai-bao-hop-dong.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Khai báo hợp đồng nhà cung cấp mới](../12-4-hop-dong-va-khuyen-mai-ncc/khai-bao-hop-dong.md) :material-play-circle:{ .vid-ico title="Có video" } · [Phê duyệt, ngừng kích hoạt và kích hoạt lại hợp đồng](../12-4-hop-dong-va-khuyen-mai-ncc/phe-duyet-va-kich-hoat-hop-dong.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### Bước 2. Gán sản phẩm ký gửi cho nhà cung cấp { #buoc-2 }
 

@@ -460,7 +460,6 @@
      "dieu_kien": "Tỉnh đã có MST và kết nối phần mềm hóa đơn; điểm bán có chính sách; giao dịch đã thanh toán",
      "ket_qua": "Hóa đơn được ký số, trạng thái hiển thị trên đơn hàng; biên lai in mã QR",
      "luu_y": [
-      "Khách không lấy hóa đơn + chính sách hóa đơn tổng: giao dịch chờ gom",
       "Lỗi phát hành không ảnh hưởng hoàn tất giao dịch; kế toán xử lý sau",
       "Giao dịch ngoại tuyến: hóa đơn phát hành khi đồng bộ về hệ thống"
      ],
@@ -993,8 +992,28 @@
   {
    "code": "P07",
    "ten": "Đặt hàng nhà cung cấp → nhập kho → thanh toán",
-   "muc_tieu": "Điểm bán đề xuất hàng cần mua, cấp trên duyệt, gộp và đặt hàng nhà cung cấp, nhận hàng và chuyển về điểm bán; hoá đơn nhà cung cấp được đối soát, kế toán duyệt và thanh toán công nợ.",
+   "muc_tieu": "Hợp đồng nhà cung cấp được nhập và phê duyệt trước; điểm bán đề xuất hàng cần mua, cấp trên duyệt, gộp và đặt hàng nhà cung cấp, nhận hàng và chuyển về điểm bán; hoá đơn nhà cung cấp được đối soát, kế toán duyệt và thanh toán công nợ.",
    "buoc": [
+    {
+     "nn": "12",
+     "j": 7,
+     "uc": "UC-11",
+     "ten": "Quản lý hợp đồng nhà cung cấp",
+     "muc_dich": "Khai báo, cập nhật, phê duyệt, ngừng/kích hoạt lại hợp đồng với NCC cấp chuỗi",
+     "ai_lam": "Điều phối kinh doanh TCT / Chuyên quản dịch vụ tỉnh",
+     "aud": [
+      "TCT",
+      "TINH"
+     ],
+     "dieu_kien": "NCC cấp chuỗi tồn tại; có quyền quản lý hợp đồng",
+     "ket_qua": "Hợp đồng được lưu/phê duyệt; gắn vào đơn đặt hàng và bảng giá; tra cứu PO và công nợ theo hợp đồng",
+     "luu_y": [
+      "Không cho hai hợp đồng hiệu lực cùng NCC giao thời gian",
+      "Không xoá được hợp đồng đã phát sinh bảng giá/kỳ đối soát/chứng từ",
+      "Hợp đồng TCT chỉ đọc với cấp dưới"
+     ],
+     "phan_he": "Quản lý nhà cung cấp"
+    },
     {
      "nn": "13",
      "j": 2,
@@ -1566,7 +1585,7 @@
   {
    "code": "P10",
    "ten": "Hàng ký gửi",
-   "muc_tieu": "Khai báo hợp đồng và sản phẩm ký gửi, đặt và nhập hàng, bán tại quầy, định kỳ đối soát với nhà cung cấp và ghi nợ.",
+   "muc_tieu": "Nhập và phê duyệt hợp đồng ký gửi, khai báo sản phẩm ký gửi, đặt và nhập hàng, bán tại quầy, định kỳ đối soát với nhà cung cấp và ghi nợ.",
    "buoc": [
     {
      "nn": "16",
@@ -1811,29 +1830,9 @@
   },
   {
    "code": "P12",
-   "ten": "Hoá đơn tổng, kế toán và đồng bộ sang CAS",
-   "muc_tieu": "Cuối ngày gom hoá đơn tổng, theo dõi hoá đơn phát hành lỗi; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi.",
+   "ten": "Hoá đơn điện tử, kế toán và đồng bộ sang CAS",
+   "muc_tieu": "Hoá đơn điện tử được phát hành theo từng đơn hàng; kế toán theo dõi hoá đơn phát hành lỗi và phát hành lại; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi.",
    "buoc": [
-    {
-     "nn": "06",
-     "j": 4,
-     "uc": "UC-04",
-     "ten": "Gom và phát hành hóa đơn tổng cuối ngày",
-     "muc_dich": "Gom giao dịch khách không lấy hóa đơn trong ngày thành hóa đơn tổng, gộp dòng hàng, đối soát và phát hành",
-     "ai_lam": "Hệ thống (tự gom theo mốc chốt), Nhân viên kế toán (gom sớm, đối soát)",
-     "aud": [
-      "TCT",
-      "TINH"
-     ],
-     "dieu_kien": "Đơn vị có chính sách hóa đơn tổng; tỉnh đã có MST và kết nối",
-     "ket_qua": "Hóa đơn tổng được ký số; mỗi giao dịch đánh dấu không vào hóa đơn tổng khác",
-     "luu_y": [
-      "Gom sớm: hệ thống cảnh báo giao dịch phát sinh sau không nằm trong hóa đơn vừa phát hành",
-      "Cấp Tổng công ty gom sớm: áp cho toàn hệ thống, phải gõ lại ngày gom để xác nhận",
-      "Nhóm thiếu địa chỉ đơn vị đứng tên hoặc lệch vùng dữ liệu: chặn nhóm đó kèm lý do"
-     ],
-     "phan_he": "Hóa đơn điện tử"
-    },
     {
      "nn": "06",
      "j": 8,

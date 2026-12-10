@@ -43,7 +43,8 @@ STEP_LINKS = {
     ('P06', 6): ['Lập chuyến bàn giao và xác nhận thực nhận tiền mặt'],
     ('P06', 9): ['g:25'], ('P06', 10): ['g:25'],
     ('P08', 5): ['Điều hành phiên và chốt phiên kiểm kho'],
-    ('P10', 1): ['Khai báo hợp đồng nhà cung cấp mới'],
+    ('P07', 1): ['Khai báo hợp đồng nhà cung cấp mới', 'Phê duyệt, ngừng kích hoạt và kích hoạt lại hợp đồng'],
+    ('P10', 1): ['Khai báo hợp đồng nhà cung cấp mới', 'Phê duyệt, ngừng kích hoạt và kích hoạt lại hợp đồng'],
     ('P10', 2): ['Gán thêm mặt hàng cho nhà cung cấp'],
     ('P10', 3): ['Tạo và gửi đơn đặt hàng nhà cung cấp'],
     ('P10', 4): ['Nhập hàng theo đơn đặt hàng, nhiều đợt'],
@@ -51,7 +52,8 @@ STEP_LINKS = {
 }
 POS_WORDS = re.compile(r'điểm bán|thu ngân|giao dịch viên|bán hàng|trực ca|kho tại điểm', re.I)
 FIX = [(r'Đăng nhập SSO', 'Đăng nhập lần đầu'), (r'cổng SSO', 'cổng đăng nhập tập trung'),
-       (r'\bSSO\b', 'cổng đăng nhập tập trung'), (r'hoá đơn XML', 'hoá đơn điện tử (tệp XML)')]
+       (r'\bSSO\b', 'cổng đăng nhập tập trung'), (r'hoá đơn XML', 'hoá đơn điện tử (tệp XML)'),
+       (r'nhân viên được cấp một vai trò', 'nhân viên để cấp vai trò')]
 ICON = {'P01': ':material-sitemap:', 'P02': ':material-tag-multiple:', 'P03': ':material-cash-register:',
         'P04': ':material-swap-horizontal:', 'P05': ':material-account-cash:', 'P06': ':material-bank-transfer:',
         'P07': ':material-truck-delivery:', 'P08': ':material-warehouse:', 'P09': ':material-truck-fast-outline:',
@@ -385,7 +387,7 @@ flowchart TB
   P4["04 · Đổi trả hàng"]:::pos
   P5["05 · Bán chịu, thu hồi<br/>công nợ khách hàng"]:::pos
   P6["06 · Tiền bán hàng:<br/>điểm bán → tỉnh → TCT"]:::pos
-  P12["12 · Hoá đơn tổng,<br/>kế toán, đồng bộ CAS"]:::tct
+  P12["12 · Hoá đơn điện tử,<br/>kế toán, đồng bộ CAS"]:::tct
   P13["13 · Chỉ tiêu và<br/>báo cáo điều hành"]:::tct
   P1 --> P2 --> P3
   P1 --> P7 --> P8 --> P3

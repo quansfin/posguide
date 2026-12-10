@@ -158,7 +158,6 @@ flowchart TB
 
 !!! warning "Lưu ý"
 
-    - Khách không lấy hóa đơn + chính sách hóa đơn tổng: giao dịch chờ gom
     - Lỗi phát hành không ảnh hưởng hoàn tất giao dịch; kế toán xử lý sau
     - Giao dịch ngoại tuyến: hóa đơn phát hành khi đồng bộ về hệ thống
 

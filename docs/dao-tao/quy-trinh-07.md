@@ -8,9 +8,9 @@ title: "Quy trình 7. Đặt hàng nhà cung cấp → nhập kho → thanh toá
 
 | Thông tin | Nội dung |
 |---|---|
-| **Mục tiêu** | Điểm bán đề xuất hàng cần mua, cấp trên duyệt, gộp và đặt hàng nhà cung cấp, nhận hàng và chuyển về điểm bán; hoá đơn nhà cung cấp được đối soát, kế toán duyệt và thanh toán công nợ. |
+| **Mục tiêu** | Hợp đồng nhà cung cấp được nhập và phê duyệt trước; điểm bán đề xuất hàng cần mua, cấp trên duyệt, gộp và đặt hàng nhà cung cấp, nhận hàng và chuyển về điểm bán; hoá đơn nhà cung cấp được đối soát, kế toán duyệt và thanh toán công nợ. |
 | **Các cấp tham gia** | <span class="role-chip">Tổng công ty</span> <span class="role-chip">Bưu điện tỉnh/xã</span> <span class="role-chip">Điểm bán</span> |
-| **Số bước** | 12 bước |
+| **Số bước** | 13 bước |
 
 ## Sơ đồ quy trình
 
@@ -19,24 +19,25 @@ Mỗi ô là một bước, đánh số theo thứ tự thực hiện; ô đư�
 ```mermaid
 flowchart TB
   subgraph L_POS["Điểm bán"]
-    S1["<b>1</b> · Tạo phiếu đề xuất đặt<br/>hàng"]:::pos
-    S8["<b>8</b> · Xác nhận nhận hàng<br/>chuyển kho"]:::pos
+    S2["<b>2</b> · Tạo phiếu đề xuất đặt<br/>hàng"]:::pos
+    S9["<b>9</b> · Xác nhận nhận hàng<br/>chuyển kho"]:::pos
   end
   subgraph L_TINH["Bưu điện tỉnh"]
-    S5["<b>5</b> · Gửi yêu cầu lên Tổng<br/>công ty"]:::tinh
+    S6["<b>6</b> · Gửi yêu cầu lên Tổng<br/>công ty"]:::tinh
   end
   subgraph L_CT["Cấp trên: Bưu điện tỉnh/xã, Tổng công ty"]
-    S2["<b>2</b> · Phê duyệt phiếu đề<br/>xuất"]:::ct
-    S3["<b>3</b> · Gộp tách phiếu đề xuất"]:::ct
-    S4["<b>4</b> · Kiểm tra tồn kho theo<br/>phạm vi"]:::ct
-    S6["<b>6</b> · Đặt hàng nhà cung cấp"]:::ct
-    S7["<b>7</b> · Nhập hàng và chuyển về<br/>kho yêu cầu"]:::ct
-    S9["<b>9</b> · Tải lên và đối soát<br/>hoá đơn điện tử (tệp<br/>XML)"]:::ct
-    S10["<b>10</b> · Duyệt hoá đơn và gửi<br/>kế toán"]:::ct
-    S11["<b>11</b> · Kế toán duyệt bảng kê<br/>và xác nhận thanh toán"]:::ct
-    S12["<b>12</b> · Thanh toán công nợ nhà<br/>cung cấp"]:::ct
+    S1["<b>1</b> · Quản lý hợp đồng nhà<br/>cung cấp"]:::ct
+    S3["<b>3</b> · Phê duyệt phiếu đề<br/>xuất"]:::ct
+    S4["<b>4</b> · Gộp tách phiếu đề xuất"]:::ct
+    S5["<b>5</b> · Kiểm tra tồn kho theo<br/>phạm vi"]:::ct
+    S7["<b>7</b> · Đặt hàng nhà cung cấp"]:::ct
+    S8["<b>8</b> · Nhập hàng và chuyển về<br/>kho yêu cầu"]:::ct
+    S10["<b>10</b> · Tải lên và đối soát<br/>hoá đơn điện tử (tệp<br/>XML)"]:::ct
+    S11["<b>11</b> · Duyệt hoá đơn và gửi<br/>kế toán"]:::ct
+    S12["<b>12</b> · Kế toán duyệt bảng kê<br/>và xác nhận thanh toán"]:::ct
+    S13["<b>13</b> · Thanh toán công nợ nhà<br/>cung cấp"]:::ct
   end
-  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9 --> S10 --> S11 --> S12
+  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9 --> S10 --> S11 --> S12 --> S13
   classDef pos fill:#FFF4D6,stroke:#E0A000,color:#002060
   classDef tinh fill:#E3F0FF,stroke:#005299,color:#002060
   classDef ct fill:#E3F0FF,stroke:#005299,color:#002060
@@ -51,22 +52,41 @@ flowchart TB
 
 | Bước | Ai làm | Việc cần làm | Kết quả |
 |:-:|---|---|---|
-| [1](#buoc-1) | Điểm bán | Tạo phiếu đề xuất đặt hàng | Phiếu đề xuất được tạo ở trạng thái nháp hoặc chờ duyệt; phiếu không gắn nhà cung cấp |
-| [2](#buoc-2) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Phê duyệt phiếu đề xuất | Phiếu chuyển sang Đã duyệt hoặc Từ chối |
-| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Gộp tách phiếu đề xuất | Phiếu kết quả được tạo với liên kết nguồn và lịch sử đầy đủ |
-| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Kiểm tra tồn kho theo phạm vi | Người dùng nắm khả năng đáp ứng nội bộ và chọn hướng điều phối phù hợp |
-| [5](#buoc-5) | Bưu điện tỉnh | Gửi yêu cầu lên Tổng công ty | Phiếu tỉnh phản ánh đúng kết quả xử lý của Tổng công ty |
-| [6](#buoc-6) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đặt hàng nhà cung cấp | Phiếu đặt hàng ở trạng thái Đã gửi NCC hoặc NCC xác nhận; phiếu đề xuất được đánh dấu đã đặt hàng |
-| [7](#buoc-7) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Nhập hàng và chuyển về kho yêu cầu | Hàng về đúng kho yêu cầu; tồn kho và phiếu được cập nhật; phiếu Đã giao khi nhận đủ |
-| [8](#buoc-8) | Điểm bán | Xác nhận nhận hàng chuyển kho | Tồn hai kho cập nhật; phiếu chuyển ở trạng thái Đã nhận |
-| [9](#buoc-9) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Tải lên và đối soát hoá đơn điện tử (tệp XML) | Hoá đơn được lưu kèm dòng hàng và tệp gốc; trạng thái đối soát (Khớp/Lệch/Chưa đối soát) được xác định |
-| [10](#buoc-10) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Duyệt hoá đơn và gửi kế toán | Bảng kê ở trạng thái Chờ kế toán; công nợ chưa ghi cho tới khi kế toán duyệt |
-| [11](#buoc-11) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Kế toán duyệt bảng kê và xác nhận thanh toán | Công nợ nhà cung cấp được ghi (Chốt) và thanh toán theo bảng kê |
-| [12](#buoc-12) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Thanh toán công nợ nhà cung cấp | Sổ công nợ có chứng từ thanh toán, phiếu chi được lập, số dư còn nợ giảm đúng |
+| [1](#buoc-1) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Quản lý hợp đồng nhà cung cấp | Hợp đồng được lưu/phê duyệt; gắn vào đơn đặt hàng và bảng giá; tra cứu PO và công nợ theo hợp đồng |
+| [2](#buoc-2) | Điểm bán | Tạo phiếu đề xuất đặt hàng | Phiếu đề xuất được tạo ở trạng thái nháp hoặc chờ duyệt; phiếu không gắn nhà cung cấp |
+| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Phê duyệt phiếu đề xuất | Phiếu chuyển sang Đã duyệt hoặc Từ chối |
+| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Gộp tách phiếu đề xuất | Phiếu kết quả được tạo với liên kết nguồn và lịch sử đầy đủ |
+| [5](#buoc-5) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Kiểm tra tồn kho theo phạm vi | Người dùng nắm khả năng đáp ứng nội bộ và chọn hướng điều phối phù hợp |
+| [6](#buoc-6) | Bưu điện tỉnh | Gửi yêu cầu lên Tổng công ty | Phiếu tỉnh phản ánh đúng kết quả xử lý của Tổng công ty |
+| [7](#buoc-7) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đặt hàng nhà cung cấp | Phiếu đặt hàng ở trạng thái Đã gửi NCC hoặc NCC xác nhận; phiếu đề xuất được đánh dấu đã đặt hàng |
+| [8](#buoc-8) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Nhập hàng và chuyển về kho yêu cầu | Hàng về đúng kho yêu cầu; tồn kho và phiếu được cập nhật; phiếu Đã giao khi nhận đủ |
+| [9](#buoc-9) | Điểm bán | Xác nhận nhận hàng chuyển kho | Tồn hai kho cập nhật; phiếu chuyển ở trạng thái Đã nhận |
+| [10](#buoc-10) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Tải lên và đối soát hoá đơn điện tử (tệp XML) | Hoá đơn được lưu kèm dòng hàng và tệp gốc; trạng thái đối soát (Khớp/Lệch/Chưa đối soát) được xác định |
+| [11](#buoc-11) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Duyệt hoá đơn và gửi kế toán | Bảng kê ở trạng thái Chờ kế toán; công nợ chưa ghi cho tới khi kế toán duyệt |
+| [12](#buoc-12) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Kế toán duyệt bảng kê và xác nhận thanh toán | Công nợ nhà cung cấp được ghi (Chốt) và thanh toán theo bảng kê |
+| [13](#buoc-13) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Thanh toán công nợ nhà cung cấp | Sổ công nợ có chứng từ thanh toán, phiếu chi được lập, số dư còn nợ giảm đúng |
 
 ## Chi tiết từng bước
 
-### Bước 1. Tạo phiếu đề xuất đặt hàng { #buoc-1 }
+### Bước 1. Quản lý hợp đồng nhà cung cấp { #buoc-1 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Điều phối kinh doanh TCT / Chuyên quản dịch vụ tỉnh</span>
+
+**Mục đích:** Khai báo, cập nhật, phê duyệt, ngừng/kích hoạt lại hợp đồng với NCC cấp chuỗi
+
+**Cần có trước:** NCC cấp chuỗi tồn tại; có quyền quản lý hợp đồng
+
+**Kết quả:** Hợp đồng được lưu/phê duyệt; gắn vào đơn đặt hàng và bảng giá; tra cứu PO và công nợ theo hợp đồng
+
+!!! warning "Lưu ý"
+
+    - Không cho hai hợp đồng hiệu lực cùng NCC giao thời gian
+    - Không xoá được hợp đồng đã phát sinh bảng giá/kỳ đối soát/chứng từ
+    - Hợp đồng TCT chỉ đọc với cấp dưới
+
+**Xem cách làm chi tiết:** [Khai báo hợp đồng nhà cung cấp mới](../12-4-hop-dong-va-khuyen-mai-ncc/khai-bao-hop-dong.md) :material-play-circle:{ .vid-ico title="Có video" } · [Phê duyệt, ngừng kích hoạt và kích hoạt lại hợp đồng](../12-4-hop-dong-va-khuyen-mai-ncc/phe-duyet-va-kich-hoat-hop-dong.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 2. Tạo phiếu đề xuất đặt hàng { #buoc-2 }
 
 <span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên quản lý điểm bán</span>
 
@@ -84,7 +104,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Tạo phiếu đề xuất từ gợi ý nhập hàng](../13-1-phieu-de-xuat-va-phe-duyet/goi-y-de-xuat-nhap-hang.md) :material-play-circle:{ .vid-ico title="Có video" } · [Lập phiếu đề xuất đặt hàng và gửi phê duyệt](../13-1-phieu-de-xuat-va-phe-duyet/tao-phieu-de-xuat.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 2. Phê duyệt phiếu đề xuất { #buoc-2 }
+### Bước 3. Phê duyệt phiếu đề xuất { #buoc-3 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý cấp trên</span>
 
@@ -102,7 +122,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Tra cứu, xem chi tiết và huỷ phiếu đề xuất](../13-1-phieu-de-xuat-va-phe-duyet/tra-cuu-phieu-de-xuat.md) :material-play-circle:{ .vid-ico title="Có video" } · [Duyệt hoặc từ chối phiếu đề xuất](../13-1-phieu-de-xuat-va-phe-duyet/phe-duyet-phieu-de-xuat.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 3. Gộp tách phiếu đề xuất { #buoc-3 }
+### Bước 4. Gộp tách phiếu đề xuất { #buoc-4 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý cấp trên</span>
 
@@ -120,7 +140,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Xem tổng hợp nhu cầu bổ sung hàng](../13-2-gop-tach-va-dieu-phoi/xem-tong-hop-nhu-cau.md) :material-play-circle:{ .vid-ico title="Có video" } · [Gộp nhiều phiếu đề xuất thành một phiếu](../13-2-gop-tach-va-dieu-phoi/gop-phieu-de-xuat.md) :material-play-circle:{ .vid-ico title="Có video" } · [Tách phiếu đề xuất thành nhiều phiếu con](../13-2-gop-tach-va-dieu-phoi/tach-phieu-de-xuat.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 4. Kiểm tra tồn kho theo phạm vi { #buoc-4 }
+### Bước 5. Kiểm tra tồn kho theo phạm vi { #buoc-5 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý cấp trên</span>
 
@@ -137,7 +157,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Kiểm tra tồn kho nội bộ và tạo phiếu chuyển kho](../13-2-gop-tach-va-dieu-phoi/kiem-tra-ton-kho-va-chuyen-kho.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 5. Gửi yêu cầu lên Tổng công ty { #buoc-5 }
+### Bước 6. Gửi yêu cầu lên Tổng công ty { #buoc-6 }
 
 <span class="lane-chip lane-tinh">Bưu điện tỉnh</span> <span class="who">Nhân viên quản lý cấp trên (cấp tỉnh)</span>
 
@@ -154,7 +174,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Gửi yêu cầu lên Tổng công ty](../13-2-gop-tach-va-dieu-phoi/gui-len-tong-cong-ty.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 6. Đặt hàng nhà cung cấp { #buoc-6 }
+### Bước 7. Đặt hàng nhà cung cấp { #buoc-7 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý các cấp (điểm bán POS PLUS, Bưu điện xã, Bưu điện tỉnh, Tổng công ty)</span>
 
@@ -172,7 +192,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Tạo và gửi đơn đặt hàng nhà cung cấp](../13-3-dat-hang-va-nhap-hang/tao-don-dat-hang.md) :material-play-circle:{ .vid-ico title="Có video" } · [Cấu hình mẫu thư đặt hàng và xem lịch sử gửi thư](../13-3-dat-hang-va-nhap-hang/mau-thu-dat-hang.md) :material-play-circle:{ .vid-ico title="Có video" } · [Theo dõi đơn và ghi nhận số lượng nhà cung cấp xác nhận](../13-3-dat-hang-va-nhap-hang/theo-doi-don-dat-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 7. Nhập hàng và chuyển về kho yêu cầu { #buoc-7 }
+### Bước 8. Nhập hàng và chuyển về kho yêu cầu { #buoc-8 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý cấp trên</span>
 
@@ -190,7 +210,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Nhập hàng theo đơn đặt hàng, nhiều đợt](../13-3-dat-hang-va-nhap-hang/nhap-hang-theo-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Xác nhận đơn giao thẳng và chuyển tiếp về kho yêu cầu](../13-3-dat-hang-va-nhap-hang/don-giao-thang.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 8. Xác nhận nhận hàng chuyển kho { #buoc-8 }
+### Bước 9. Xác nhận nhận hàng chuyển kho { #buoc-9 }
 
 <span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên kho tại điểm nhận</span>
 
@@ -207,7 +227,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Xác nhận nhận hàng chuyển kho](../04-3-nhap-xuat-chuyen-kho/xac-nhan-nhan-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 9. Tải lên và đối soát hoá đơn điện tử (tệp XML) { #buoc-9 }
+### Bước 10. Tải lên và đối soát hoá đơn điện tử (tệp XML) { #buoc-10 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên nghiệp vụ mua hàng</span>
 
@@ -225,7 +245,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Tải hoá đơn điện tử của nhà cung cấp lên hệ thống](../27-doi-soat-hoa-don/tai-len-hoa-don-xml.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 10. Duyệt hoá đơn và gửi kế toán { #buoc-10 }
+### Bước 11. Duyệt hoá đơn và gửi kế toán { #buoc-11 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên đối soát (mua hàng)</span>
 
@@ -243,7 +263,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Duyệt hoá đơn và gửi kế toán](../27-doi-soat-hoa-don/duyet-va-gui-ke-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 11. Kế toán duyệt bảng kê và xác nhận thanh toán { #buoc-11 }
+### Bước 12. Kế toán duyệt bảng kê và xác nhận thanh toán { #buoc-12 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán</span>
 
@@ -261,7 +281,7 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Xác nhận thanh toán theo bảng kê](../27-doi-soat-hoa-don/bang-ke-thanh-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 12. Thanh toán công nợ nhà cung cấp { #buoc-12 }
+### Bước 13. Thanh toán công nợ nhà cung cấp { #buoc-13 }
 
 <span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán công nợ</span>
 
