@@ -58,7 +58,7 @@ Bạn nắm được hệ thống đã đọc hoá đơn ra những con số nà
 
 !!! warning "Lưu ý"
 
-    Hoá đơn điều chỉnh có thêm dòng **Hoá đơn gốc liên quan** ghi số và ngày của hoá đơn bị điều chỉnh. Dòng này trống nghĩa là hệ thống không đọc được liên kết đó từ tệp — khi hạch toán sẽ phải chọn dấu điều chỉnh bằng tay, xem *(hướng dẫn liên quan)*.
+    Hoá đơn điều chỉnh có thêm dòng **Hoá đơn gốc liên quan** ghi số và ngày của hoá đơn bị điều chỉnh. Dòng này trống nghĩa là hệ thống không đọc được liên kết đó từ tệp — khi đối soát phải chọn dấu điều chỉnh bằng tay (bước 7), xem [Xem đối soát chi tiết hoá đơn với phiếu đặt hàng và phiếu nhập kho](../27-doi-soat-hoa-don/xem-doi-soat-chi-tiet.md).
 
 
 

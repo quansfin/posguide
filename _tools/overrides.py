@@ -36,6 +36,11 @@ INLINE_BC = [
 
 # (thư mục nhóm, tên tệp) -> danh sách (chuỗi cũ, chuỗi mới); chuỗi cũ phải có trong nguồn
 REPLACE = {
+    # liên kết gãy trong nguồn: trang "hạch toán công nợ" không tồn tại; chọn dấu điều chỉnh nằm ở bước 7 trang đối soát chi tiết
+    ('hdsd27_doi_soat_hoa_don', '030_xem_nhanh_hoa_don.md'): [
+        ('khi hạch toán sẽ phải chọn dấu điều chỉnh bằng tay, xem [[hdsd.doi_soat_hd.hach_toan_cong_no]].',
+         'khi đối soát phải chọn dấu điều chỉnh bằng tay (bước 7), xem [[hdsd.doi_soat_hd.doi_soat_chi_tiet]].'),
+    ],
     # 11/12/2026: bỏ bán chịu – gỡ liên kết sang trang theo dõi công nợ khách hàng đã bỏ
     ('hdsd19_quan_ly_khach_hang', '040_xem_ho_so_khach_hang.md'): [
         ('Bốn tab còn lại đi sâu vào từng mặt: [[hdsd.khach_hang.xem_don_hang]], [[hdsd.khach_hang.xem_vi_diem]], '
