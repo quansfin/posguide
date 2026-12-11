@@ -39,7 +39,6 @@ Danh sách các thao tác người dùng **Tổng công ty** thực hiện, xế
 - [Xem đơn hàng của khách hàng](../19-quan-ly-khach-hang/xem-don-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem ví điểm và lịch sử tích điểm của khách hàng](../19-quan-ly-khach-hang/xem-vi-diem.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem sản phẩm khách hàng đã mua](../19-quan-ly-khach-hang/xem-san-pham-da-mua.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Theo dõi và thu hồi công nợ khách hàng](../19-quan-ly-khach-hang/theo-doi-cong-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Nhập khách hàng từ tệp Excel](../19-quan-ly-khach-hang/nhap-khach-hang-tu-excel.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xuất danh sách khách hàng ra tệp Excel](../19-quan-ly-khach-hang/xuat-danh-sach-ra-excel.md) :material-play-circle:{ .vid-ico title="Có video" }
 
@@ -235,10 +234,6 @@ Danh sách các thao tác người dùng **Tổng công ty** thực hiện, xế
 
 ### 24. Công nợ nhân viên
 
-- [Tra cứu công nợ theo đơn hàng của nhân viên](../24-cong-no-nhan-vien/tra-cuu-cong-no-theo-don-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Kết xuất danh sách công nợ ra tệp Excel](../24-cong-no-nhan-vien/xuat-danh-sach-ra-excel.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Xem chi tiết công nợ theo đơn hàng của một nhân viên](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-theo-don-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Ghi nhận tiền khách trả cho các phiếu còn nợ](../24-cong-no-nhan-vien/ghi-nhan-tien-khach-tra.md)
 - [Tra cứu công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 
@@ -248,12 +243,6 @@ Danh sách các thao tác người dùng **Tổng công ty** thực hiện, xế
 - [Khai báo phiếu thanh toán công nợ nội bộ](../25-cong-no-tinh-va-tct/khai-bao-thanh-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xác nhận hoặc từ chối phiếu thanh toán](../25-cong-no-tinh-va-tct/xac-nhan-thanh-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xuất hoá đơn nội bộ](../25-cong-no-tinh-va-tct/hoa-don-noi-bo.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### 34. Công nợ khách hàng
-
-- [Tra cứu công nợ khách hàng của đơn vị](../34-cong-no-khach-hang/tra-cuu-cong-no-khach-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Xem công nợ chi tiết của một khách hàng](../34-cong-no-khach-hang/cong-no-chi-tiet-khach-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Xem lại chi tiết một phiếu công nợ](../34-cong-no-khach-hang/xem-chi-tiet-phieu-cong-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### 06. Hóa đơn điện tử
 

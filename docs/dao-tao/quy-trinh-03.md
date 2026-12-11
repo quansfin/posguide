@@ -4,7 +4,7 @@ title: "Quy trình 3. Một ca bán hàng tại quầy"
 
 # Một ca bán hàng tại quầy
 
-<span class="doc-code">Quy trình E2E 03 / 13</span>
+<span class="doc-code">Quy trình E2E 03 / 12</span>
 
 | Thông tin | Nội dung |
 |---|---|
@@ -25,7 +25,7 @@ flowchart TB
     S4["<b>4</b> · Tạo đơn hàng và thanh<br/>toán"]:::pos
     S5["<b>5</b> · Thu tiền đơn hàng"]:::pos
     S6["<b>6</b> · Phát hành hóa đơn điện<br/>tử cho giao dịch bán<br/>hàng"]:::pos
-    S7["<b>7</b> · Lưu nháp và thanh toán<br/>sau"]:::pos
+    S7["<b>7</b> · Lưu nháp đơn hàng (Đặt<br/>hàng trước)"]:::pos
     S8["<b>8</b> · Chốt ca"]:::pos
     S9["<b>9</b> · Chốt ca"]:::pos
     S10["<b>10</b> · Xem báo cáo ca vừa<br/>chốt"]:::pos
@@ -51,7 +51,7 @@ flowchart TB
 | [4](#buoc-4) | Điểm bán | Tạo đơn hàng và thanh toán | Đơn hàng ở trạng thái đã thanh toán; tồn kho cập nhật; biên lai sẵn sàng in |
 | [5](#buoc-5) | Điểm bán | Thu tiền đơn hàng | Số dư quỹ tiền mặt của quầy tăng theo số tiền thu |
 | [6](#buoc-6) | Điểm bán | Phát hành hóa đơn điện tử cho giao dịch bán hàng | Hóa đơn được ký số, trạng thái hiển thị trên đơn hàng; biên lai in mã QR |
-| [7](#buoc-7) | Điểm bán | Lưu nháp và thanh toán sau | Đơn ở trạng thái nháp hoặc đơn hoàn tất với công nợ ghi nhận |
+| [7](#buoc-7) | Điểm bán | Lưu nháp đơn hàng (Đặt hàng trước) | Đơn ở trạng thái nháp, mở lại để thanh toán khi khách sẵn sàng |
 | [8](#buoc-8) | Điểm bán | Chốt ca | Ca chuyển sang Đã chốt; báo cáo ca được tạo; phiếu chênh lệch (nếu có) |
 | [9](#buoc-9) | Điểm bán | Chốt ca | Ca chuyển sang Đã chốt; số liệu và chênh lệch tiền mặt được khoá |
 | [10](#buoc-10) | Điểm bán | Xem báo cáo ca vừa chốt | Người dùng nắm kết quả ca; có thể in phiếu chốt ca |
@@ -163,22 +163,22 @@ flowchart TB
 
 **Xem cách làm chi tiết:** [Bật xuất hoá đơn điện tử và nhập thông tin xuất hoá đơn](../18-2-khach-hang-va-uu-dai/xuat-hoa-don-dien-tu.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 7. Lưu nháp và thanh toán sau { #buoc-7 }
+### Bước 7. Lưu nháp đơn hàng (Đặt hàng trước) { #buoc-7 }
 
 <span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên bán hàng</span>
 
-**Mục đích:** Tạm lưu đơn để xử lý sau (đơn nháp) hoặc hoàn tất đơn ghi nợ toàn bộ
+**Mục đích:** Tạm lưu đơn để xử lý sau (đơn nháp)
 
 **Cần có trước:** Đơn đang mở có ít nhất một sản phẩm; điểm bán bật chức năng tương ứng
 
-**Kết quả:** Đơn ở trạng thái nháp hoặc đơn hoàn tất với công nợ ghi nhận
+**Kết quả:** Đơn ở trạng thái nháp, mở lại để thanh toán khi khách sẵn sàng
 
 !!! warning "Lưu ý"
 
-    - Đơn online không cho lưu nháp/thanh toán sau
+    - Đơn online không cho lưu nháp
     - Đơn có khuyến mãi nâng hạng realtime không cho lưu nháp
 
-**Xem cách làm chi tiết:** [Thu một phần và ghi nợ phần còn lại](../18-3-thanh-toan-va-bien-lai/thu-mot-phan-ghi-no.md) :material-play-circle:{ .vid-ico title="Có video" } · [Giữ đơn lại để xử lý sau bằng Đặt hàng trước](../18-3-thanh-toan-va-bien-lai/luu-don-nhap.md) :material-play-circle:{ .vid-ico title="Có video" } · [Tạo đơn theo hình thức thanh toán sau](../18-3-thanh-toan-va-bien-lai/thanh-toan-sau.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Giữ đơn lại để xử lý sau bằng Đặt hàng trước](../18-3-thanh-toan-va-bien-lai/luu-don-nhap.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### Bước 8. Chốt ca { #buoc-8 }
 

@@ -1,16 +1,16 @@
 ---
-title: "Quy trình 12. Hoá đơn điện tử, kế toán và đồng bộ sang CAS"
+title: "Quy trình 12. Chỉ tiêu và báo cáo điều hành"
 ---
 
-# Hoá đơn điện tử, kế toán và đồng bộ sang CAS
+# Chỉ tiêu và báo cáo điều hành
 
-<span class="doc-code">Quy trình E2E 12 / 13</span>
+<span class="doc-code">Quy trình E2E 12 / 12</span>
 
 | Thông tin | Nội dung |
 |---|---|
-| **Mục tiêu** | Hoá đơn điện tử được phát hành theo từng đơn hàng; kế toán theo dõi hoá đơn phát hành lỗi và phát hành lại; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi. |
-| **Các cấp tham gia** | <span class="role-chip">Tổng công ty</span> <span class="role-chip">Bưu điện tỉnh/xã</span> |
-| **Số bước** | 6 bước |
+| **Mục tiêu** | Tổng Công ty giao chỉ tiêu doanh thu, các cấp theo dõi kết quả hằng ngày qua báo cáo ngày, xếp hạng cửa hàng, báo cáo tuần, doanh thu, lãi lỗ. |
+| **Các cấp tham gia** | <span class="role-chip">Tổng công ty</span> <span class="role-chip">Bưu điện tỉnh/xã</span> <span class="role-chip">Điểm bán</span> |
+| **Số bước** | 7 bước |
 
 ## Sơ đồ quy trình
 
@@ -19,14 +19,19 @@ Mỗi ô là một bước, đánh số theo thứ tự thực hiện; ô đư�
 ```mermaid
 flowchart TB
   subgraph L_CT["Cấp trên: Bưu điện tỉnh/xã, Tổng công ty"]
-    S1["<b>1</b> · Theo dõi, phát hành<br/>lại và gửi lại hóa đơn<br/>qua email"]:::ct
-    S2["<b>2</b> · Đồng bộ bút toán sang<br/>phần mềm kế toán"]:::ct
-    S3["<b>3</b> · Xử lý hàng đợi bút<br/>toán lỗi"]:::ct
-    S4["<b>4</b> · Đối soát ghi nhận giá<br/>vốn, doanh thu và công<br/>nợ"]:::ct
-    S5["<b>5</b> · Tra cứu nhật ký chứng<br/>từ"]:::ct
-    S6["<b>6</b> · Xử lý chứng từ lỗi /<br/>hỏng"]:::ct
+    S2["<b>2</b> · Quản lý chỉ tiêu doanh<br/>thu cửa hàng"]:::ct
+    S7["<b>7</b> · Xem báo cáo lãi lỗ"]:::ct
   end
-  S1 --> S2 --> S3 --> S4 --> S5 --> S6
+  subgraph L_TCT["Tổng công ty"]
+    S1["<b>1</b> · Giao chỉ tiêu doanh<br/>thu đơn vị"]:::tct
+  end
+  subgraph L_ALL["Mọi cấp"]
+    S3["<b>3</b> · Xem Báo cáo ngày và<br/>Dashboard"]:::all
+    S4["<b>4</b> · Xem xếp hạng cửa hàng"]:::all
+    S5["<b>5</b> · Xem báo cáo tuần"]:::all
+    S6["<b>6</b> · Xem báo cáo doanh thu"]:::all
+  end
+  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7
   classDef pos fill:#FFF4D6,stroke:#E0A000,color:#002060
   classDef tinh fill:#E3F0FF,stroke:#005299,color:#002060
   classDef ct fill:#E3F0FF,stroke:#005299,color:#002060
@@ -35,125 +40,143 @@ flowchart TB
   classDef sys fill:#F1F1F1,stroke:#888,color:#333,stroke-dasharray:4 3
 ```
 
-<div class="lane-legend"><span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span></div>
+<div class="lane-legend"><span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span><span class="lane-chip lane-tct">Tổng công ty</span><span class="lane-chip lane-all">Mọi cấp</span></div>
 
 ## Tóm tắt các bước
 
 | Bước | Ai làm | Việc cần làm | Kết quả |
 |:-:|---|---|---|
-| [1](#buoc-1) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Theo dõi, phát hành lại và gửi lại hóa đơn qua email | Hóa đơn được phát hành lại thành công hoặc giữ trạng thái lỗi kèm lý do; email gửi lại thành công |
-| [2](#buoc-2) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đồng bộ bút toán sang phần mềm kế toán | Bút toán được tiếp nhận mang trạng thái Đã đồng bộ; nội dung và số tiền bút toán không thay đổi |
-| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý hàng đợi bút toán lỗi | Chứng từ đã khắc phục được ghi sổ; dòng lỗi đánh dấu Đã xử lý |
-| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đối soát ghi nhận giá vốn, doanh thu và công nợ | Trường hợp thiếu vế giá vốn hoặc doanh thu được phát hiện và ghi vào hàng đợi lỗi |
-| [5](#buoc-5) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Tra cứu nhật ký chứng từ | Danh sách chứng từ hiển thị theo bộ lọc, không thay đổi dữ liệu |
-| [6](#buoc-6) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý chứng từ lỗi / hỏng | Chứng từ Gửi hỏng về Chờ gửi, đếm lại số lần thử từ đầu |
+| [1](#buoc-1) | Tổng công ty | Giao chỉ tiêu doanh thu đơn vị | KH đơn vị được lưu; phần chưa phân bổ hiện thành dòng 'KH chưa phân bổ' trong báo cáo |
+| [2](#buoc-2) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Quản lý chỉ tiêu doanh thu cửa hàng | KH cửa hàng được lưu, dùng ở bản chốt kế tiếp |
+| [3](#buoc-3) | Mọi cấp | Xem Báo cáo ngày và Dashboard | Báo cáo kinh doanh ngày hiển thị đúng theo phạm vi đơn vị người xem |
+| [4](#buoc-4) | Mọi cấp | Xem xếp hạng cửa hàng | Bảng xếp hạng toàn chuỗi với điểm, nhóm và cảnh báo |
+| [5](#buoc-5) | Mọi cấp | Xem báo cáo tuần | Báo cáo tuần với so sánh tuần trước và cùng tuần năm trước |
+| [6](#buoc-6) | Mọi cấp | Xem báo cáo doanh thu | Số liệu doanh thu hiển thị đúng theo kỳ và phạm vi đã chọn |
+| [7](#buoc-7) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xem báo cáo lãi lỗ | Bảng kết quả kinh doanh hiển thị đầy đủ chỉ tiêu tài chính |
 
 ## Chi tiết từng bước
 
-### Bước 1. Theo dõi, phát hành lại và gửi lại hóa đơn qua email { #buoc-1 }
+### Bước 1. Giao chỉ tiêu doanh thu đơn vị { #buoc-1 }
 
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán</span>
+<span class="lane-chip lane-tct">Tổng công ty</span> <span class="who">Tổng công ty (giao/sửa/xoá); Bưu điện tỉnh (chỉ xem)</span>
 
-**Mục đích:** Tra soát vòng đời hóa đơn, xử lý hóa đơn lỗi, sửa thông tin và phát hành lại, gửi lại email
+**Mục đích:** Giao kế hoạch doanh thu tháng cho toàn chuỗi và từng tỉnh
 
-**Cần có trước:** Đã đăng nhập, có quyền theo dõi hóa đơn của đơn vị thuộc phạm vi quản lý
+**Cần có trước:** Có quyền quản lý chỉ tiêu; giao/sửa/xoá/nhập phải là Tổng công ty
 
-**Kết quả:** Hóa đơn được phát hành lại thành công hoặc giữ trạng thái lỗi kèm lý do; email gửi lại thành công
-
-!!! warning "Lưu ý"
-
-    - Hóa đơn bị từ chối: sửa thông tin người mua rồi phát hành lại trên chính hóa đơn đó
-    - Chưa có email người nhận: nhắc mở chi tiết bổ sung trước khi gửi lại
-    - Hệ thống tự phát hành lại theo lịch với số lần giới hạn
-
-**Xem cách làm chi tiết:** [Theo dõi và tra cứu hóa đơn điện tử](../06-hoa-don-dien-tu/theo-doi-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Sửa thông tin và xuất lại hóa đơn lỗi phát hành](../06-hoa-don-dien-tu/xu-ly-hoa-don-loi.md) :material-play-circle:{ .vid-ico title="Có video" } · [Xem chi tiết một hóa đơn điện tử](../06-hoa-don-dien-tu/xem-chi-tiet-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Điều chỉnh hoặc thay thế hóa đơn đã phát hành](../06-hoa-don-dien-tu/dieu-chinh-thay-the.md)
-
-### Bước 2. Đồng bộ bút toán sang phần mềm kế toán { #buoc-2 }
-
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán</span>
-
-**Mục đích:** Cung cấp nhật ký chung, sổ cái và bút toán phát sinh cho phần mềm kế toán tập trung; tiếp nhận tệp xác nhận đồng bộ
-
-**Cần có trước:** Có bút toán đã ghi sổ trong khoảng thời gian cần đồng bộ
-
-**Kết quả:** Bút toán được tiếp nhận mang trạng thái Đã đồng bộ; nội dung và số tiền bút toán không thay đổi
+**Kết quả:** KH đơn vị được lưu; phần chưa phân bổ hiện thành dòng 'KH chưa phân bổ' trong báo cáo
 
 !!! warning "Lưu ý"
 
-    - Nạp lại cùng tệp không đổi kết quả đã cập nhật
-    - Mã bút toán không tồn tại được liệt kê, không bỏ qua âm thầm
-    - Sổ cái hiện chỉ có phát sinh trong kỳ, chưa có số dư đầu kỳ
+    - Không giao KH tỉnh thấp hơn tổng KH cửa hàng đã chia; không giao KH chuỗi thấp hơn phần đã chia
+    - Chưa phân bổ âm (giao lố) tô đỏ
+    - Cấp tỉnh chỉ xem KH của tỉnh mình; cấp xã/cửa hàng không có dòng
 
-**Xem cách làm chi tiết:** [Đồng bộ dữ liệu sang phần mềm kế toán](../28-ke-toan/dong-bo-ke-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Giao chỉ tiêu doanh thu đơn vị](../36-bao-cao-kinh-doanh-ngay/kh-don-vi.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 3. Xử lý hàng đợi bút toán lỗi { #buoc-3 }
+### Bước 2. Quản lý chỉ tiêu doanh thu cửa hàng { #buoc-2 }
 
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên kế toán trưởng</span>
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Tổng công ty, Bưu điện tỉnh (có quyền quản lý chỉ tiêu)</span>
 
-**Mục đích:** Theo dõi chứng từ bị chặn ghi sổ, khắc phục nguyên nhân và yêu cầu sinh lại bút toán
+**Mục đích:** Tra cứu, thêm, sửa, xoá, nhập Excel kế hoạch doanh thu tháng của từng cửa hàng
 
-**Cần có trước:** Có chứng từ bị chặn ghi sổ trong hàng đợi
+**Cần có trước:** Có quyền quản lý chỉ tiêu doanh thu
 
-**Kết quả:** Chứng từ đã khắc phục được ghi sổ; dòng lỗi đánh dấu Đã xử lý
-
-!!! warning "Lưu ý"
-
-    - Sinh lại nhiều lần không tạo bút toán trùng
-    - Lỗi đối soát (có doanh thu thiếu giá vốn / ngược lại) không có nút Chạy lại — phải sửa ở chứng từ nghiệp vụ
-    - Loại lỗi gồm: Thiếu bản chất, Thiếu quy tắc định khoản, Bút toán không cân, Lệch tiền các lần thu, Có doanh thu thiếu giá vốn, Có giá vốn thiếu doanh thu
-
-**Xem cách làm chi tiết:** [Xử lý hàng đợi lỗi định khoản](../28-ke-toan/hang-doi-loi.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 4. Đối soát ghi nhận giá vốn, doanh thu và công nợ { #buoc-4 }
-
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên kế toán trưởng</span>
-
-**Mục đích:** Kiểm tra mỗi lần bán hàng đã phát sinh đủ cả giá vốn, doanh thu và dòng tiền/công nợ; phát hiện trường hợp thiếu vế
-
-**Cần có trước:** Có bút toán bán hàng hoặc giá vốn trong khoảng thời gian đối soát
-
-**Kết quả:** Trường hợp thiếu vế giá vốn hoặc doanh thu được phát hiện và ghi vào hàng đợi lỗi
+**Kết quả:** KH cửa hàng được lưu, dùng ở bản chốt kế tiếp
 
 !!! warning "Lưu ý"
 
-    - Khắc phục lệch thực hiện ở chứng từ nghiệp vụ, không ở use case này
-    - Lệch do giá vốn chưa tới lượt sinh → chạy lại đối soát sau chu kỳ kế tiếp
+    - Cửa hàng phải thuộc phạm vi người dùng
+    - Tổng KH cửa hàng không vượt KH giao tỉnh/toàn chuỗi
+    - Nhập Excel tối đa 20.000 dòng; dòng lỗi trả về kèm số dòng, mã CH và lý do
 
-**Xem cách làm chi tiết:** nhóm [Kế toán](../28-ke-toan/index.md)
+**Xem cách làm chi tiết:** [Khai chỉ tiêu doanh thu cửa hàng](../36-bao-cao-kinh-doanh-ngay/chi-tieu-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 5. Tra cứu nhật ký chứng từ { #buoc-5 }
+### Bước 3. Xem Báo cáo ngày và Dashboard { #buoc-3 }
 
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán / vận hành (xem đồng bộ CAS)</span>
+<span class="lane-chip lane-all">Mọi cấp</span> <span class="who">Mọi cấp người dùng</span>
 
-**Mục đích:** Tra cứu chứng từ đã vào nhật ký đồng bộ và trạng thái gửi sang CAS
+**Mục đích:** Xem bản chốt số liệu kinh doanh của một ngày qua thẻ Báo cáo ngày (tóm tắt, chỉ số, kết quả theo đơn vị) và thẻ Dashboard (biểu đồ, top/bottom)
 
-**Cần có trước:** Có quyền xem nhật ký đồng bộ CAS
+**Cần có trước:** Đã đăng nhập, có quyền xem báo cáo kinh doanh ngày
 
-**Kết quả:** Danh sách chứng từ hiển thị theo bộ lọc, không thay đổi dữ liệu
-
-!!! warning "Lưu ý"
-
-    - Khoảng ngày tối đa 93 ngày; đến ngày không được nhỏ hơn từ ngày
-    - Lọc tỉnh chỉ có tác dụng với người dùng cấp TCT; cấp dưới luôn bị ép theo đơn vị mình
-
-**Xem cách làm chi tiết:** [Tra cứu chứng từ đã đồng bộ sang CAS](../37-dong-bo-cas/tra-cuu-chung-tu.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 6. Xử lý chứng từ lỗi / hỏng { #buoc-6 }
-
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán / vận hành (quản lý đồng bộ CAS)</span>
-
-**Mục đích:** Xem các chứng từ cần xử lý (Lỗi dữ liệu, Gửi hỏng, Gửi lỗi) và gửi lại toàn bộ thông điệp hỏng
-
-**Cần có trước:** Có quyền xem; nút gửi cần quyền xử lý
-
-**Kết quả:** Chứng từ Gửi hỏng về Chờ gửi, đếm lại số lần thử từ đầu
+**Kết quả:** Báo cáo kinh doanh ngày hiển thị đúng theo phạm vi đơn vị người xem
 
 !!! warning "Lưu ý"
 
-    - Chứng từ Gửi lỗi đang được tự thử lại, không cần thao tác
-    - Có thể chọn từng dòng để Gửi lại / Huỷ như
+    - Ngày chưa có bản chốt: hiển thị thông báo, Tổng công ty được gợi ý bấm Tính lại
+    - Bản chốt chưa đạt kiểm tra: hiện băng đỏ nêu tên mục chưa đạt
+    - Không chọn được ngày hôm nay hoặc tương lai
 
-**Xem cách làm chi tiết:** [Xử lý chứng từ lỗi / hỏng](../37-dong-bo-cas/xu-ly-loi-hong.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Xem Báo cáo ngày và Dashboard](../36-bao-cao-kinh-doanh-ngay/xem-bao-cao-ngay.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 4. Xem xếp hạng cửa hàng { #buoc-4 }
+
+<span class="lane-chip lane-all">Mọi cấp</span> <span class="who">Mọi cấp người dùng</span>
+
+**Mục đích:** Xem hạng, nhóm A/B/C, điểm tổng hợp và cảnh báo của cửa hàng trên toàn chuỗi
+
+**Cần có trước:** Ngày báo cáo đã có bản chốt
+
+**Kết quả:** Bảng xếp hạng toàn chuỗi với điểm, nhóm và cảnh báo
+
+!!! warning "Lưu ý"
+
+    - Chỉ số trống: không xếp, được 0 điểm phần đó
+    - Cửa hàng không có KH: không bị gắn cảnh báo 'Dưới 80% target'
+
+**Xem cách làm chi tiết:** [Xem tồn kho, xếp hạng cửa hàng, ngành hàng và xu hướng tháng](../36-bao-cao-kinh-doanh-ngay/ton-kho-xep-hang-nganh.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 5. Xem báo cáo tuần { #buoc-5 }
+
+<span class="lane-chip lane-all">Mọi cấp</span> <span class="who">Mọi cấp người dùng</span>
+
+**Mục đích:** Xem doanh thu theo ngày trong tuần, chỉ số tuần, xếp hạng và doanh thu ngành tuần
+
+**Cần có trước:** Ngày báo cáo là Chủ nhật và đã có bản chốt
+
+**Kết quả:** Báo cáo tuần với so sánh tuần trước và cùng tuần năm trước
+
+!!! warning "Lưu ý"
+
+    - Ngày không phải Chủ nhật: hiển thị thông báo và nút chuyển sang Chủ nhật gần nhất
+    - Chế độ Phẳng cho phép sắp xếp theo từng cột, dòng tổng luôn đứng đầu
+
+**Xem cách làm chi tiết:** [Xem báo cáo tuần](../36-bao-cao-kinh-doanh-ngay/bao-cao-tuan.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 6. Xem báo cáo doanh thu { #buoc-6 }
+
+<span class="lane-chip lane-all">Mọi cấp</span> <span class="who">Nhân viên quản lý cấp trên, Nhân viên điểm bán</span>
+
+**Mục đích:** Xem doanh thu, lợi nhuận theo kỳ (tháng/tuần/khoảng ngày), theo cấp tổ chức, ngành hàng và top sản phẩm
+
+**Cần có trước:** Đã đăng nhập và có quyền xem báo cáo doanh thu
+
+**Kết quả:** Số liệu doanh thu hiển thị đúng theo kỳ và phạm vi đã chọn
+
+!!! warning "Lưu ý"
+
+    - Đổi kỳ xem thì hệ thống thu gọn phân cấp về cấp gốc và bỏ ngành hàng đang chọn
+    - Nút Tổng hợp lại chỉ có ở kỳ xem theo tháng
+    - Xuất Excel có hai lựa chọn: xuất cấp đang xem hoặc xuất tất cả cấp
+
+**Xem cách làm chi tiết:** [Xem báo cáo doanh thu theo kỳ, đơn vị và ngành hàng](../29-bao-cao/xem-bao-cao-doanh-thu.md) :material-play-circle:{ .vid-ico title="Có video" } · [Xuất dữ liệu báo cáo doanh thu ra Excel](../29-bao-cao/xuat-du-lieu-doanh-thu.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 7. Xem báo cáo lãi lỗ { #buoc-7 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý cấp trên</span>
+
+**Mục đích:** Xem kết quả kinh doanh theo tháng cho điểm bán hoặc toàn chuỗi
+
+**Cần có trước:** Đã đăng nhập và có quyền xem báo cáo lãi lỗ
+
+**Kết quả:** Bảng kết quả kinh doanh hiển thị đầy đủ chỉ tiêu tài chính
+
+!!! warning "Lưu ý"
+
+    - Không có chi phí hoạt động thì phần chi phí hiển thị bằng 0
+
+**Xem cách làm chi tiết:** [Xem báo cáo lãi lỗ của điểm bán hoặc toàn chuỗi](../29-bao-cao/xem-bao-cao-lai-lo.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 
 ## Tự kiểm tra

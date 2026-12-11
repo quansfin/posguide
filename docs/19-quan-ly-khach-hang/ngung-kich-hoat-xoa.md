@@ -48,10 +48,6 @@ Ngừng hoạt động thì hệ thống báo "Ngừng hoạt động khách hà
     Xoá **không thể hoàn tác**. Khách chỉ tạm thời không giao dịch nữa thì hãy dùng **Ngừng hoạt động** — thao tác này đảo lại được bằng **Kích hoạt lại**, còn xoá thì không.
 
 
-!!! warning "Lưu ý"
-
-    Khách còn công nợ thì hệ thống từ chối xoá và báo "Vui lòng cập nhật công nợ khách hàng trước khi xóa!". Phải thu hết nợ — xem [Theo dõi và thu hồi công nợ khách hàng](../19-quan-ly-khach-hang/theo-doi-cong-no.md) — rồi mới xoá được.
-
 
 !!! tip "Mẹo"
 

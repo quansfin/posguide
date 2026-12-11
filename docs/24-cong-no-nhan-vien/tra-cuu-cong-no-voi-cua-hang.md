@@ -5,7 +5,7 @@ description: "Công nợ nhân viên – Tra cứu công nợ nhân viên với 
 
 # Tra cứu công nợ nhân viên với cửa hàng
 
-<span class="doc-code">Hướng dẫn 24.5 · Công nợ nhân viên</span>
+<span class="doc-code">Hướng dẫn 24.1 · Công nợ nhân viên</span>
 
 | Thông tin | Nội dung |
 |---|---|
@@ -42,10 +42,6 @@ description: "Công nợ nhân viên – Tra cứu công nợ nhân viên với 
 ## Kết quả
 
 Bạn nắm được từng nhân viên đang nợ cửa hàng bao nhiêu và còn bao nhiêu khoản chưa xử lý xong.
-
-!!! warning "Lưu ý"
-
-    Số ở đây là tiền **nhân viên nợ cửa hàng**, hoàn toàn khác với thẻ **Công nợ theo đơn hàng** (tiền khách nợ). Đừng cộng hai con số này lại.
 
 
 !!! warning "Lưu ý"

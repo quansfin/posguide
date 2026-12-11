@@ -43,10 +43,6 @@ Bảng hiển thị các đơn của khách trong khoảng thời gian đã ch�
     Cột **Trạng thái thanh toán** chỉ phân biệt ba tình huống: **Đã thanh toán**, **Chưa thanh toán** và **Đã huỷ**. Đơn khách trả một phần vẫn hiển thị **Chưa thanh toán** — muốn biết còn thiếu bao nhiêu thì đọc cột **Còn nợ**.
 
 
-!!! tip "Mẹo"
-
-    Cần thu tiền các đơn còn nợ thì sang tab **Công nợ khách hàng** — xem [Theo dõi và thu hồi công nợ khách hàng](../19-quan-ly-khach-hang/theo-doi-cong-no.md). Tab **Đơn hàng** chỉ để xem, không lập được phiếu thu.
-
 
 
 ---

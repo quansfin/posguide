@@ -46,7 +46,6 @@ description: "Quản lý khách hàng – Thêm khách hàng mới"
 | **Nhóm khách hàng** | Không | Chọn được nhiều nhóm, gõ để tìm theo tên nhóm. Khối **Nhóm khách hàng**. |
 | **Ghi chú** | Không | Ghi chú nội bộ về khách; ô tự giãn theo nội dung. |
 | **Loại khách hàng** | Không | Chọn **Cá nhân** hoặc **Công ty**. Tab **Thông tin xuất hoá đơn**; lựa chọn này quyết định các trường hiện bên dưới. |
-| **Phân loại kế toán công nợ** | Không | Chọn **Khách lẻ vãng lai** (mặc định) hoặc **Khách sỉ / Đại lý**. Quyết định cách hạch toán phần khách còn nợ. |
 | **Mã số thuế** | Không | Mã số thuế dùng khi xuất hoá đơn. |
 | **Tên người mua** | Không | Tên hiển thị trên hoá đơn. |
 | **Tên công ty** | Không | Chỉ hiện khi **Loại khách hàng** là **Công ty**. |

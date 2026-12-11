@@ -5,7 +5,7 @@ description: "Quản lý khách hàng – Nhập khách hàng từ tệp Excel"
 
 # Nhập khách hàng từ tệp Excel
 
-<span class="doc-code">Hướng dẫn 19.10 · Quản lý khách hàng</span>
+<span class="doc-code">Hướng dẫn 19.9 · Quản lý khách hàng</span>
 
 | Thông tin | Nội dung |
 |---|---|

@@ -5,7 +5,7 @@ description: "Công nợ nhân viên – Gạch nợ khi nhân viên nộp tiề
 
 # Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng
 
-<span class="doc-code">Hướng dẫn 24.7 · Công nợ nhân viên</span>
+<span class="doc-code">Hướng dẫn 24.3 · Công nợ nhân viên</span>
 
 | Thông tin | Nội dung |
 |---|---|

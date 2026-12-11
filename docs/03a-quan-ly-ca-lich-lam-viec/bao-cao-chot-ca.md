@@ -25,7 +25,7 @@ description: "Quản lý ca và lịch làm việc – Tra cứu báo cáo chố
 
 2. Chọn khoảng thời gian, chọn cửa hàng ở ô **Chọn cửa hàng** và nếu cần thì lọc theo quầy ở ô **Lọc theo quầy thu ngân**. Bảng **Danh sách ca đã chốt** hiện mỗi ca một dòng: nhân viên, tên ca, quầy thu ngân, nguồn ca, giờ bắt đầu và kết thúc, số tiền mở ca, số tiền kết ca, **Chênh lệch đầu ca** và **Chênh lệch cuối ca**.
 
-3. Bấm **Xem chi tiết** ở cột **Thao tác** để xem báo cáo một ca: **Tổng đơn hàng**, **Lượt hoàn tiền**, **Doanh số bán**, **Giá trị hàng hoàn**, **Doanh số thuần**, **Thu bù quà tặng**, **Tiền hoàn trả**, **Tiền khách nợ**, doanh số theo từng hình thức thanh toán (**Tiền mặt**, **Chuyển khoản**, **Thẻ**, **Voucher**, **Điểm**, **Khác**) và biến động quỹ tiền mặt. Bấm **Đóng** để quay lại.
+3. Bấm **Xem chi tiết** ở cột **Thao tác** để xem báo cáo một ca: **Tổng đơn hàng**, **Lượt hoàn tiền**, **Doanh số bán**, **Giá trị hàng hoàn**, **Doanh số thuần**, **Thu bù quà tặng**, **Tiền hoàn trả**, doanh số theo từng hình thức thanh toán (**Tiền mặt**, **Chuyển khoản**, **Thẻ**, **Voucher**, **Điểm**, **Khác**) và biến động quỹ tiền mặt. Bấm **Đóng** để quay lại.
 
     ![Báo cáo chi tiết của một ca](img/hd_17_chi_tiet_bao_cao.png){ loading=lazy }
 

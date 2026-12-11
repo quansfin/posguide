@@ -1,4 +1,4 @@
-"""Sinh phần ĐÀO TẠO cho site: tổng quan, lộ trình học, 13 quy trình E2E có sơ đồ.
+"""Sinh phần ĐÀO TẠO cho site: tổng quan, lộ trình học, 12 quy trình E2E (đã bỏ bán chịu 11/12/2026) có sơ đồ.
 
 Được build_site.py gọi: build(ctx) với ctx = globals() của build_site.
 Dữ liệu quy trình: _tools/daotao_data.json (trích từ bộ Đào tạo 2 bằng make_snapshot.py).
@@ -372,30 +372,28 @@ flowchart TD
 
 ## 4. Bức tranh toàn cảnh: hàng – tiền – dữ liệu
 
-Toàn bộ nghiệp vụ được gói trong **13 quy trình xuyên suốt (E2E)**. Sơ đồ dưới cho thấy quy trình nào đi trước, quy trình nào nhận kết quả của quy trình nào.
+Toàn bộ nghiệp vụ được gói trong **12 quy trình xuyên suốt (E2E)**. Sơ đồ dưới cho thấy quy trình nào đi trước, quy trình nào nhận kết quả của quy trình nào.
 
 ```mermaid
 flowchart TB
   P1["01 · Thiết lập mạng lưới,<br/>nhân sự, quầy bán"]:::tct
   P2["02 · Sản phẩm, giá,<br/>khuyến mại xuống quầy"]:::tct
-  P7["07 · Đặt hàng NCC →<br/>nhập kho → thanh toán"]:::tinh
-  P8["08 · Kho: nhập, chuyển,<br/>kiểm kho, chốt tồn"]:::tinh
-  P9["09 · Trả hàng<br/>nhà cung cấp"]:::tinh
-  P10["10 · Hàng ký gửi"]:::tinh
-  P11["11 · Giao hàng –<br/>vận chuyển"]:::tinh
+  P7["06 · Đặt hàng NCC →<br/>nhập kho → thanh toán"]:::tinh
+  P8["07 · Kho: nhập, chuyển,<br/>kiểm kho, chốt tồn"]:::tinh
+  P9["08 · Trả hàng<br/>nhà cung cấp"]:::tinh
+  P10["09 · Hàng ký gửi"]:::tinh
+  P11["10 · Giao hàng –<br/>vận chuyển"]:::tinh
   P3["03 · Một ca bán hàng<br/>tại quầy"]:::pos
   P4["04 · Đổi trả hàng"]:::pos
-  P5["05 · Bán chịu, thu hồi<br/>công nợ khách hàng"]:::pos
-  P6["06 · Tiền bán hàng:<br/>điểm bán → tỉnh → TCT"]:::pos
-  P12["12 · Hoá đơn điện tử,<br/>kế toán, đồng bộ CAS"]:::tct
-  P13["13 · Chỉ tiêu và<br/>báo cáo điều hành"]:::tct
+  P6["05 · Tiền bán hàng:<br/>điểm bán → tỉnh → TCT"]:::pos
+  P12["11 · Hoá đơn điện tử,<br/>kế toán, đồng bộ CAS"]:::tct
+  P13["12 · Chỉ tiêu và<br/>báo cáo điều hành"]:::tct
   P1 --> P2 --> P3
   P1 --> P7 --> P8 --> P3
   P8 --> P9
   P10 --> P8
   P7 --> P11
   P3 --> P4
-  P3 --> P5
   P3 -- "tiền" --> P6
   P3 -- "hoá đơn, chứng từ" --> P12
   P6 --> P12
@@ -410,9 +408,9 @@ flowchart TB
 
 | Dòng chảy | Đi qua các quy trình |
 |---|---|
-| **Hàng hoá** | {pl(2, "Sản phẩm – giá – khuyến mại")} → {pl(7, "Đặt hàng nhà cung cấp")} → {pl(8, "Nhập, chuyển kho")} → {pl(3, "Bán tại quầy")} → {pl(4, "Đổi trả")} / {pl(9, "Trả hàng NCC")} |
-| **Tiền** | {pl(3, "Thu tiền tại quầy")} → {pl(6, "Nộp tiền điểm bán → tỉnh → Tổng công ty")} ; {pl(5, "Công nợ khách hàng")} ; {pl(7, "Thanh toán nhà cung cấp")} |
-| **Chứng từ, số liệu** | Hoá đơn, phiếu thu, phiếu kho → {pl(12, "Kế toán, đồng bộ CAS")} → {pl(13, "Báo cáo điều hành")} |
+| **Hàng hoá** | {pl(2, "Sản phẩm – giá – khuyến mại")} → {pl(6, "Đặt hàng nhà cung cấp")} → {pl(7, "Nhập, chuyển kho")} → {pl(3, "Bán tại quầy")} → {pl(4, "Đổi trả")} / {pl(8, "Trả hàng NCC")} |
+| **Tiền** | {pl(3, "Thu tiền tại quầy")} → {pl(5, "Nộp tiền điểm bán → tỉnh → Tổng công ty")} ; {pl(6, "Thanh toán nhà cung cấp")} |
+| **Chứng từ, số liệu** | Hoá đơn, phiếu thu, phiếu kho → {pl(11, "Kế toán, đồng bộ CAS")} → {pl(12, "Báo cáo điều hành")} |
 
 ## 5. Một lần bấm "Xác nhận thanh toán" ở quầy
 
@@ -425,8 +423,7 @@ flowchart LR
   B --> D["Sinh phiếu thu<br/>vào sổ quỹ quầy"]:::sys
   B --> E["Phát hành hoá đơn<br/>điện tử (nếu chọn)"]:::sys
   B --> F["Tích điểm khách hàng<br/>thân thiết"]:::sys
-  B --> G["Ghi công nợ khách<br/>nếu trả chưa đủ"]:::sys
-  C & D & E & F & G --> H["Cộng vào số liệu ca<br/>→ báo cáo"]:::all
+  C & D & E & F --> H["Cộng vào số liệu ca<br/>→ báo cáo"]:::all
   classDef pos fill:#FFF4D6,stroke:#E0A000,color:#002060
   classDef sys fill:#F1F1F1,stroke:#888,color:#333
   classDef all fill:#EAF6EC,stroke:#2E7D32,color:#1B4D1F

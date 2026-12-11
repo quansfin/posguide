@@ -20,7 +20,7 @@ description: "Phiếu thu – Quản lý danh mục phân loại phiếu thu"
 
     ![Nút Danh mục phiếu thu ở góc trên bên phải màn hình danh sách được khoanh](img/hd_80_nut_danh_muc.png){ loading=lazy }
 
-2. Màn hình **Danh mục phiếu thu** mở ra, liệt kê danh mục riêng của điểm bán trước, danh mục mặc định của hệ thống sau, mỗi trang bảy dòng. Gõ vào ô **Tìm kiếm danh mục theo tên** để lọc — ô này bỏ qua dấu tiếng Việt, gõ *thu no* vẫn ra *Thu hồi công nợ khách hàng*.
+2. Màn hình **Danh mục phiếu thu** mở ra, liệt kê danh mục riêng của điểm bán trước, danh mục mặc định của hệ thống sau, mỗi trang bảy dòng. Gõ vào ô **Tìm kiếm danh mục theo tên** để lọc — ô này bỏ qua dấu tiếng Việt.
 
 3. Bấm **Thêm mới** ở góc trên bên phải màn hình danh mục.
 

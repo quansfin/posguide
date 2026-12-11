@@ -82,7 +82,7 @@ Cửa sổ đóng lại. Con số trên dòng **Chương trình khuyến mại**
 
 !!! warning "Lưu ý"
 
-    Đơn đang áp chương trình **nâng hạng tính theo thời gian thực** thì **không lưu nháp được** — hệ thống báo **Chương trình khuyến mãi nâng hạng realtime không được lưu nháp**. Loại chương trình này cũng không dùng được với thanh toán sau hay thanh toán một phần. Đơn như vậy phải thu tiền trọn một lần.
+    Đơn đang áp chương trình **nâng hạng tính theo thời gian thực** thì **không lưu nháp được** — hệ thống báo **Chương trình khuyến mãi nâng hạng realtime không được lưu nháp**. Đơn như vậy phải thu tiền trọn một lần.
 
 
 !!! warning "Lưu ý"

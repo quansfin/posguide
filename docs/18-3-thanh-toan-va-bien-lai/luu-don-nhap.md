@@ -5,7 +5,7 @@ description: "Thanh toán và biên lai – Giữ đơn lại để xử lý sau
 
 # Giữ đơn lại để xử lý sau bằng Đặt hàng trước
 
-<span class="doc-code">Hướng dẫn 18.3.8 · Thanh toán và biên lai</span>
+<span class="doc-code">Hướng dẫn 18.3.7 · Thanh toán và biên lai</span>
 
 | Thông tin | Nội dung |
 |---|---|
@@ -19,7 +19,7 @@ description: "Thanh toán và biên lai – Giữ đơn lại để xử lý sau
 ## Các bước thực hiện
 
 
-1. Bấm **Đặt hàng trước** ở khối tiền cuối cột bên phải màn hình bán hàng. Nút này nằm bên trái, cạnh **Thanh toán sau**.
+1. Bấm **Đặt hàng trước** ở khối tiền cuối cột bên phải màn hình bán hàng.
 
     ![Nút Đặt hàng trước ở khối tiền cuối cột bên phải được khoanh](img/hd_21_nut_dat_hang_truoc.png){ loading=lazy }
 

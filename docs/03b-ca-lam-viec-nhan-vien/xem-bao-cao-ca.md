@@ -33,7 +33,7 @@ description: "Ca làm việc của nhân viên – Xem báo cáo ca vừa chốt
 
 ## Kết quả
 
-Bạn xem được các chỉ số tổng hợp của ca — **Tổng đơn hàng**, **Lượt hoàn tiền**, **Doanh số bán**, **Giá trị hàng hoàn**, **Doanh số thuần**, **Thu bù quà tặng**, **Tiền hoàn trả**, **Tiền khách nợ** — và doanh số theo từng hình thức thanh toán: **Tiền mặt**, **Chuyển khoản**, **Thẻ**, **Voucher**, **Điểm**, **Khác**.
+Bạn xem được các chỉ số tổng hợp của ca — **Tổng đơn hàng**, **Lượt hoàn tiền**, **Doanh số bán**, **Giá trị hàng hoàn**, **Doanh số thuần**, **Thu bù quà tặng**, **Tiền hoàn trả** — và doanh số theo từng hình thức thanh toán: **Tiền mặt**, **Chuyển khoản**, **Thẻ**, **Voucher**, **Điểm**, **Khác**.
 
 !!! tip "Mẹo"
 

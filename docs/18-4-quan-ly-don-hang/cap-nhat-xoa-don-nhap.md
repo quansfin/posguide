@@ -5,7 +5,7 @@ description: "Quản lý đơn hàng – Cập nhật hoặc xoá đơn đặt h
 
 # Cập nhật hoặc xoá đơn đặt hàng trước
 
-<span class="doc-code">Hướng dẫn 18.4.6 · Quản lý đơn hàng</span>
+<span class="doc-code">Hướng dẫn 18.4.5 · Quản lý đơn hàng</span>
 
 | Thông tin | Nội dung |
 |---|---|

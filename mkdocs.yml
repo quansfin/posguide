@@ -93,15 +93,14 @@ nav:
       - "2. Đưa sản phẩm, giá bán và khuyến mại xuống quầy": dao-tao/quy-trinh-02.md
       - "3. Một ca bán hàng tại quầy": dao-tao/quy-trinh-03.md
       - "4. Đổi trả hàng cho khách": dao-tao/quy-trinh-04.md
-      - "5. Bán chịu và thu hồi công nợ khách hàng": dao-tao/quy-trinh-05.md
-      - "6. Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty": dao-tao/quy-trinh-06.md
-      - "7. Đặt hàng nhà cung cấp → nhập kho → thanh toán": dao-tao/quy-trinh-07.md
-      - "8. Kho: nhập, chuyển, kiểm kho và chốt tồn": dao-tao/quy-trinh-08.md
-      - "9. Trả hàng nhà cung cấp": dao-tao/quy-trinh-09.md
-      - "10. Hàng ký gửi": dao-tao/quy-trinh-10.md
-      - "11. Giao hàng – vận chuyển": dao-tao/quy-trinh-11.md
-      - "12. Hoá đơn điện tử, kế toán và đồng bộ sang CAS": dao-tao/quy-trinh-12.md
-      - "13. Chỉ tiêu và báo cáo điều hành": dao-tao/quy-trinh-13.md
+      - "5. Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty": dao-tao/quy-trinh-05.md
+      - "6. Đặt hàng nhà cung cấp → nhập kho → thanh toán": dao-tao/quy-trinh-06.md
+      - "7. Kho: nhập, chuyển, kiểm kho và chốt tồn": dao-tao/quy-trinh-07.md
+      - "8. Trả hàng nhà cung cấp": dao-tao/quy-trinh-08.md
+      - "9. Hàng ký gửi": dao-tao/quy-trinh-09.md
+      - "10. Giao hàng – vận chuyển": dao-tao/quy-trinh-10.md
+      - "11. Hoá đơn điện tử, kế toán và đồng bộ sang CAS": dao-tao/quy-trinh-11.md
+      - "12. Chỉ tiêu và báo cáo điều hành": dao-tao/quy-trinh-12.md
     - "Slide trình chiếu": dao-tao/slide.md
     - "Quiz theo quy trình": dao-tao/quiz.md
     - Hỏi đáp: hoi-dap.md
@@ -145,15 +144,12 @@ nav:
         - "Thu bằng quét mã QR": 18-3-thanh-toan-va-bien-lai/thu-quet-qr.md
         - "Thu bằng điểm tích luỹ của khách": 18-3-thanh-toan-va-bien-lai/thu-bang-diem.md
         - "Thu bằng nhiều phương thức trong một đơn": 18-3-thanh-toan-va-bien-lai/thu-da-phuong-thuc.md
-        - "Thu một phần và ghi nợ phần còn lại": 18-3-thanh-toan-va-bien-lai/thu-mot-phan-ghi-no.md
         - "Giữ đơn lại để xử lý sau bằng Đặt hàng trước": 18-3-thanh-toan-va-bien-lai/luu-don-nhap.md
-        - "Tạo đơn theo hình thức thanh toán sau": 18-3-thanh-toan-va-bien-lai/thanh-toan-sau.md
       - "18.4. Quản lý đơn hàng":
         - 18-4-quan-ly-don-hang/index.md
         - "Tra cứu và lọc danh sách đơn hàng": 18-4-quan-ly-don-hang/tra-cuu-don-hang.md
         - "Đọc thẻ thống kê và xuất danh sách ra Excel": 18-4-quan-ly-don-hang/thong-ke-xuat-excel.md
         - "Xem chi tiết một đơn hàng": 18-4-quan-ly-don-hang/xem-chi-tiet-don.md
-        - "Ghi nhận thêm tiền khách trả cho đơn còn nợ": 18-4-quan-ly-don-hang/ghi-nhan-them-tien.md
         - "In lại biên lai của một đơn đã bán": 18-4-quan-ly-don-hang/in-bien-lai.md
         - "Cập nhật hoặc xoá đơn đặt hàng trước": 18-4-quan-ly-don-hang/cap-nhat-xoa-don-nhap.md
         - "Phát hành hoá đơn điện tử cho đơn hàng": 18-4-quan-ly-don-hang/phat-hanh-hoa-don.md
@@ -178,7 +174,6 @@ nav:
         - "Xem đơn hàng của khách hàng": 19-quan-ly-khach-hang/xem-don-hang.md
         - "Xem ví điểm và lịch sử tích điểm của khách hàng": 19-quan-ly-khach-hang/xem-vi-diem.md
         - "Xem sản phẩm khách hàng đã mua": 19-quan-ly-khach-hang/xem-san-pham-da-mua.md
-        - "Theo dõi và thu hồi công nợ khách hàng": 19-quan-ly-khach-hang/theo-doi-cong-no.md
         - "Nhập khách hàng từ tệp Excel": 19-quan-ly-khach-hang/nhap-khach-hang-tu-excel.md
         - "Xuất danh sách khách hàng ra tệp Excel": 19-quan-ly-khach-hang/xuat-danh-sach-ra-excel.md
       - "20. Khách hàng thân thiết":
@@ -377,10 +372,6 @@ nav:
         - "Xem báo cáo công nợ nộp tiền": 23-cong-no-diem-ban-tinh/bao-cao.md
       - "24. Công nợ nhân viên":
         - 24-cong-no-nhan-vien/index.md
-        - "Tra cứu công nợ theo đơn hàng của nhân viên": 24-cong-no-nhan-vien/tra-cuu-cong-no-theo-don-hang.md
-        - "Kết xuất danh sách công nợ ra tệp Excel": 24-cong-no-nhan-vien/xuat-danh-sach-ra-excel.md
-        - "Xem chi tiết công nợ theo đơn hàng của một nhân viên": 24-cong-no-nhan-vien/xem-chi-tiet-cong-no-theo-don-hang.md
-        - "Ghi nhận tiền khách trả cho các phiếu còn nợ": 24-cong-no-nhan-vien/ghi-nhan-tien-khach-tra.md
         - "Tra cứu công nợ nhân viên với cửa hàng": 24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md
         - "Xem chi tiết công nợ nhân viên với cửa hàng": 24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md
         - "Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng": 24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md
@@ -391,12 +382,6 @@ nav:
         - "Khai báo phiếu thanh toán công nợ nội bộ": 25-cong-no-tinh-va-tct/khai-bao-thanh-toan.md
         - "Xác nhận hoặc từ chối phiếu thanh toán": 25-cong-no-tinh-va-tct/xac-nhan-thanh-toan.md
         - "Xuất hoá đơn nội bộ": 25-cong-no-tinh-va-tct/hoa-don-noi-bo.md
-      - "34. Công nợ khách hàng":
-        - 34-cong-no-khach-hang/index.md
-        - "Tra cứu công nợ khách hàng của đơn vị": 34-cong-no-khach-hang/tra-cuu-cong-no-khach-hang.md
-        - "Xem công nợ chi tiết của một khách hàng": 34-cong-no-khach-hang/cong-no-chi-tiet-khach-hang.md
-        - "Xem lại chi tiết một phiếu công nợ": 34-cong-no-khach-hang/xem-chi-tiet-phieu-cong-no.md
-        - "Lập phiếu thanh toán thu hồi nợ khách hàng": 34-cong-no-khach-hang/thu-hoi-no-khach-hang.md
       - "26. Phiếu thu":
         - 26-phieu-thu/index.md
         - "Tra cứu, lọc, in và xuất danh sách phiếu thu": 26-phieu-thu/tra-cuu-phieu-thu.md

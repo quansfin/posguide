@@ -9,7 +9,6 @@ description: "Quản lý đơn hàng – Tra cứu và lọc danh sách đơn h�
 
 | Thông tin | Nội dung |
 |---|---|
-| **Khi nào dùng** | Khách quay lại hỏi về một đơn đã mua, bạn cần đối chiếu doanh thu trong ngày, hoặc tìm những đơn khách còn nợ để đi thu. |
 | **Trước khi bắt đầu** | Bạn cần quyền xem đơn hàng. Nếu ở cấp trên điểm bán, hãy chọn điểm bán cần xem trước. |
 | **Ai thực hiện** | [:material-storefront: Điểm bán](../vai-tro/diem-ban.md){ .role-chip } [:material-home-city: Bưu điện xã](../vai-tro/buu-dien-xa.md){ .role-chip } [:material-city: Bưu điện tỉnh](../vai-tro/buu-dien-tinh.md){ .role-chip } [:material-office-building: Tổng công ty](../vai-tro/tong-cong-ty.md){ .role-chip } |
 

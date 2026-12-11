@@ -9,7 +9,7 @@ description: "Phiếu thu – Lập một phiếu thu mới"
 
 | Thông tin | Nội dung |
 |---|---|
-| **Khi nào dùng** | Khi điểm bán vừa thu một khoản tiền không phát sinh từ bán hàng tại quầy — thu hồi công nợ khách hàng, thu tiền thanh lý tài sản, thu hoàn ứng của nhân viên, thu tiền ký quỹ của nhà cung cấp — và cần ghi nhận khoản tiền đó vào quỹ của điểm bán. |
+| **Khi nào dùng** | Khi điểm bán vừa thu một khoản tiền không phát sinh từ bán hàng tại quầy — thu tiền thanh lý tài sản, thu hoàn ứng của nhân viên, thu tiền ký quỹ của nhà cung cấp — và cần ghi nhận khoản tiền đó vào quỹ của điểm bán. |
 | **Trước khi bắt đầu** | Bạn cần quyền tạo phiếu thu chi tại điểm bán. Điểm bán phải đã có danh mục phiếu thu và ít nhất một quỹ tiền hoạt động. Chuẩn bị sẵn số tiền đã thu, đối tượng thu tiền và ảnh chứng từ nếu có. |
 | **Ai thực hiện** | [:material-storefront: Điểm bán](../vai-tro/diem-ban.md){ .role-chip } |
 

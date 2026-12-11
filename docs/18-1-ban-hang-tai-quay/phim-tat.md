@@ -35,7 +35,6 @@ description: "Bán hàng tại quầy – Dùng phím tắt để bán nhanh"
     | **F4** | Đưa con trỏ vào ô tìm kiếm, tìm theo mã sản phẩm |
     | **F6** | Đưa con trỏ vào ô tìm kiếm, tìm theo mã vạch |
     | **F7** | Đặt hàng trước |
-    | **F8** | Tạo đơn theo hình thức thanh toán sau |
     | **F9** | Kết nối cân điện tử |
     | **F10** | Mở danh sách chương trình khuyến mại |
     | **F11** | Đưa con trỏ vào ô tìm khách hàng |

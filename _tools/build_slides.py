@@ -20,11 +20,11 @@ AUDS = [  # mã, thư mục, tên, đối tượng học
     ('TINH', 'tinh', 'Bưu điện tỉnh/xã', 'Quản lý kinh doanh, mua hàng, kho, đối soát, kế toán, thủ quỹ, lãnh đạo Bưu điện tỉnh và Bưu điện xã'),
     ('TCT', 'tct', 'Tổng công ty', 'Lãnh đạo, các ban nghiệp vụ, kế toán, quản trị hệ thống Tổng công ty'),
 ]
-ORDER = {'POS': [1, 3, 4, 5, 6, 2, 8, 7, 9, 10, 11, 12, 13],
-         'TINH': [1, 2, 7, 9, 8, 10, 11, 3, 4, 5, 6, 12, 13],
-         'TCT': [1, 2, 7, 9, 8, 10, 11, 3, 4, 5, 6, 12, 13]}
+ORDER = {'POS': [1, 3, 4, 5, 2, 7, 6, 8, 9, 10, 11, 12],  # 11/12/2026: bỏ quy trình bán chịu, còn 12
+         'TINH': [1, 2, 6, 8, 7, 9, 10, 3, 4, 5, 11, 12],
+         'TCT': [1, 2, 6, 8, 7, 9, 10, 3, 4, 5, 11, 12]}
 ROLE_JOBS = {
-    'POS': ['Mở ca, bán hàng, thu tiền, in biên lai, xuất hoá đơn', 'Đổi trả hàng, bán chịu cho khách',
+    'POS': ['Mở ca, bán hàng, thu tiền, in biên lai, xuất hoá đơn', 'Đổi trả hàng cho khách',
             'Chốt ca, nộp tiền, chốt ngày', 'Nhận hàng, kiểm kho, đề xuất đặt hàng, trả hàng nhà cung cấp'],
     'TINH': ['Mở điểm bán, khai báo nhân viên trong phạm vi tỉnh', 'Bảng giá, khuyến mại, sản phẩm tự doanh của tỉnh',
              'Duyệt và gộp đề xuất, đặt hàng, nhập – chuyển hàng, kho tỉnh',
@@ -43,7 +43,7 @@ RULES = [('Dữ liệu gốc tập trung', 'Sản phẩm dùng chung do Tổng c
          ('Mỗi điểm bán một kho', 'Chuyển hàng giữa các kho phải có phiếu chuyển và xác nhận nhận hàng'),
          ('Đã chốt là khoá', 'Ca đã chốt không sửa; kỳ kho đã chốt không ghi thêm phiếu')]
 PAY_AUTO = ['Kiểm tra tồn kho lần cuối', 'Trừ tồn kho của điểm bán', 'Sinh phiếu thu vào sổ quỹ quầy',
-            'Phát hành hoá đơn điện tử (nếu chọn)', 'Tích điểm khách hàng thân thiết', 'Ghi công nợ khách nếu trả chưa đủ']
+            'Phát hành hoá đơn điện tử (nếu chọn)', 'Tích điểm khách hàng thân thiết']
 IMG_RE = re.compile(r'!\[([^\]]*)\]\(\.\./screenshots/([^)\s]+)\)')
 
 
@@ -206,7 +206,7 @@ def build(ctx, api):
 
     # ---------------- trang quiz
     qz = ['---', 'title: Quiz theo quy trình', 'hide:', '  - toc', '---', '', '# Quiz theo quy trình và theo đối tượng', '',
-          f'Ngân hàng **{nq} câu hỏi** gắn với 13 quy trình nghiệp vụ. Chọn **bài kiểm tra cuối** của đối tượng mình (20 câu) '
+          f'Ngân hàng **{nq} câu hỏi** gắn với 12 quy trình nghiệp vụ. Chọn **bài kiểm tra cuối** của đối tượng mình (20 câu) '
           'hoặc quiz của **một quy trình** (10 câu). Đạt khi đúng từ **80%**. Làm xong có thể **tải kết quả** để gửi giảng viên.', '',
           '<div id="qe-app"><p><em>Đang tải quiz…</em></p></div>', '',
           '<script src="../../javascripts/quiz-e2e-data.js"></script>',

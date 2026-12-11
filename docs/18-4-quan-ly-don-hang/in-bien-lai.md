@@ -5,7 +5,7 @@ description: "Quản lý đơn hàng – In lại biên lai của một đơn đ
 
 # In lại biên lai của một đơn đã bán
 
-<span class="doc-code">Hướng dẫn 18.4.5 · Quản lý đơn hàng</span>
+<span class="doc-code">Hướng dẫn 18.4.4 · Quản lý đơn hàng</span>
 
 | Thông tin | Nội dung |
 |---|---|

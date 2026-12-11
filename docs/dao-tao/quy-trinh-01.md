@@ -4,7 +4,7 @@ title: "Quy trình 1. Thiết lập mạng lưới, nhân sự và quầy bán"
 
 # Thiết lập mạng lưới, nhân sự và quầy bán
 
-<span class="doc-code">Quy trình E2E 01 / 13</span>
+<span class="doc-code">Quy trình E2E 01 / 12</span>
 
 | Thông tin | Nội dung |
 |---|---|

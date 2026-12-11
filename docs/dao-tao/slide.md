@@ -16,7 +16,7 @@ Mỗi bộ slide gồm phần tổng quan dạng mô hình (4 cấp, dòng hàng
 
     Quản lý điểm bán, thu ngân, giao dịch viên, nhân viên kho tại điểm bán
 
-    <span class="meta">50 slide · 10 quy trình · 42 bước thao tác</span>
+    <span class="meta">51 slide · 10 quy trình · 43 bước thao tác</span>
 
     <a class="md-button md-button--primary" href="../../slides/diem-ban/" target="_blank">Trình chiếu</a> <a class="md-button" href="../quiz/#dt-diem-ban">Bài kiểm tra cuối</a>
 

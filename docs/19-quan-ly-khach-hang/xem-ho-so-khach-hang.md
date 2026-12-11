@@ -54,7 +54,7 @@ Bạn nắm được hồ sơ khách và ba con số quan trọng nhất: tổng
 
 !!! tip "Mẹo"
 
-    Bốn tab còn lại đi sâu vào từng mặt: [Xem đơn hàng của khách hàng](../19-quan-ly-khach-hang/xem-don-hang.md), [Xem ví điểm và lịch sử tích điểm của khách hàng](../19-quan-ly-khach-hang/xem-vi-diem.md), [Xem sản phẩm khách hàng đã mua](../19-quan-ly-khach-hang/xem-san-pham-da-mua.md) và [Theo dõi và thu hồi công nợ khách hàng](../19-quan-ly-khach-hang/theo-doi-cong-no.md).
+    Các tab còn lại đi sâu vào từng mặt: [Xem đơn hàng của khách hàng](../19-quan-ly-khach-hang/xem-don-hang.md), [Xem ví điểm và lịch sử tích điểm của khách hàng](../19-quan-ly-khach-hang/xem-vi-diem.md) và [Xem sản phẩm khách hàng đã mua](../19-quan-ly-khach-hang/xem-san-pham-da-mua.md).
 
 
 

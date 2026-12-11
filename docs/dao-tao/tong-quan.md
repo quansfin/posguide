@@ -47,30 +47,28 @@ flowchart TD
 
 ## 4. Bức tranh toàn cảnh: hàng – tiền – dữ liệu
 
-Toàn bộ nghiệp vụ được gói trong **13 quy trình xuyên suốt (E2E)**. Sơ đồ dưới cho thấy quy trình nào đi trước, quy trình nào nhận kết quả của quy trình nào.
+Toàn bộ nghiệp vụ được gói trong **12 quy trình xuyên suốt (E2E)**. Sơ đồ dưới cho thấy quy trình nào đi trước, quy trình nào nhận kết quả của quy trình nào.
 
 ```mermaid
 flowchart TB
   P1["01 · Thiết lập mạng lưới,<br/>nhân sự, quầy bán"]:::tct
   P2["02 · Sản phẩm, giá,<br/>khuyến mại xuống quầy"]:::tct
-  P7["07 · Đặt hàng NCC →<br/>nhập kho → thanh toán"]:::tinh
-  P8["08 · Kho: nhập, chuyển,<br/>kiểm kho, chốt tồn"]:::tinh
-  P9["09 · Trả hàng<br/>nhà cung cấp"]:::tinh
-  P10["10 · Hàng ký gửi"]:::tinh
-  P11["11 · Giao hàng –<br/>vận chuyển"]:::tinh
+  P7["06 · Đặt hàng NCC →<br/>nhập kho → thanh toán"]:::tinh
+  P8["07 · Kho: nhập, chuyển,<br/>kiểm kho, chốt tồn"]:::tinh
+  P9["08 · Trả hàng<br/>nhà cung cấp"]:::tinh
+  P10["09 · Hàng ký gửi"]:::tinh
+  P11["10 · Giao hàng –<br/>vận chuyển"]:::tinh
   P3["03 · Một ca bán hàng<br/>tại quầy"]:::pos
   P4["04 · Đổi trả hàng"]:::pos
-  P5["05 · Bán chịu, thu hồi<br/>công nợ khách hàng"]:::pos
-  P6["06 · Tiền bán hàng:<br/>điểm bán → tỉnh → TCT"]:::pos
-  P12["12 · Hoá đơn điện tử,<br/>kế toán, đồng bộ CAS"]:::tct
-  P13["13 · Chỉ tiêu và<br/>báo cáo điều hành"]:::tct
+  P6["05 · Tiền bán hàng:<br/>điểm bán → tỉnh → TCT"]:::pos
+  P12["11 · Hoá đơn điện tử,<br/>kế toán, đồng bộ CAS"]:::tct
+  P13["12 · Chỉ tiêu và<br/>báo cáo điều hành"]:::tct
   P1 --> P2 --> P3
   P1 --> P7 --> P8 --> P3
   P8 --> P9
   P10 --> P8
   P7 --> P11
   P3 --> P4
-  P3 --> P5
   P3 -- "tiền" --> P6
   P3 -- "hoá đơn, chứng từ" --> P12
   P6 --> P12
@@ -85,9 +83,9 @@ flowchart TB
 
 | Dòng chảy | Đi qua các quy trình |
 |---|---|
-| **Hàng hoá** | [Sản phẩm – giá – khuyến mại](quy-trinh-02.md) → [Đặt hàng nhà cung cấp](quy-trinh-07.md) → [Nhập, chuyển kho](quy-trinh-08.md) → [Bán tại quầy](quy-trinh-03.md) → [Đổi trả](quy-trinh-04.md) / [Trả hàng NCC](quy-trinh-09.md) |
-| **Tiền** | [Thu tiền tại quầy](quy-trinh-03.md) → [Nộp tiền điểm bán → tỉnh → Tổng công ty](quy-trinh-06.md) ; [Công nợ khách hàng](quy-trinh-05.md) ; [Thanh toán nhà cung cấp](quy-trinh-07.md) |
-| **Chứng từ, số liệu** | Hoá đơn, phiếu thu, phiếu kho → [Kế toán, đồng bộ CAS](quy-trinh-12.md) → [Báo cáo điều hành](quy-trinh-13.md) |
+| **Hàng hoá** | [Sản phẩm – giá – khuyến mại](quy-trinh-02.md) → [Đặt hàng nhà cung cấp](quy-trinh-06.md) → [Nhập, chuyển kho](quy-trinh-07.md) → [Bán tại quầy](quy-trinh-03.md) → [Đổi trả](quy-trinh-04.md) / [Trả hàng NCC](quy-trinh-08.md) |
+| **Tiền** | [Thu tiền tại quầy](quy-trinh-03.md) → [Nộp tiền điểm bán → tỉnh → Tổng công ty](quy-trinh-05.md) ; [Thanh toán nhà cung cấp](quy-trinh-06.md) |
+| **Chứng từ, số liệu** | Hoá đơn, phiếu thu, phiếu kho → [Kế toán, đồng bộ CAS](quy-trinh-11.md) → [Báo cáo điều hành](quy-trinh-12.md) |
 
 ## 5. Một lần bấm "Xác nhận thanh toán" ở quầy
 
@@ -100,8 +98,7 @@ flowchart LR
   B --> D["Sinh phiếu thu<br/>vào sổ quỹ quầy"]:::sys
   B --> E["Phát hành hoá đơn<br/>điện tử (nếu chọn)"]:::sys
   B --> F["Tích điểm khách hàng<br/>thân thiết"]:::sys
-  B --> G["Ghi công nợ khách<br/>nếu trả chưa đủ"]:::sys
-  C & D & E & F & G --> H["Cộng vào số liệu ca<br/>→ báo cáo"]:::all
+  C & D & E & F --> H["Cộng vào số liệu ca<br/>→ báo cáo"]:::all
   classDef pos fill:#FFF4D6,stroke:#E0A000,color:#002060
   classDef sys fill:#F1F1F1,stroke:#888,color:#333
   classDef all fill:#EAF6EC,stroke:#2E7D32,color:#1B4D1F
@@ -130,7 +127,7 @@ Các chức năng của hệ thống xếp theo 8 mảng; bấm vào tên nhóm 
 | :material-account-heart: **Khách hàng, giá và khuyến mại** | [Quản lý khách hàng](../19-quan-ly-khach-hang/index.md) · [Khách hàng thân thiết](../20-khach-hang-than-thiet/index.md) · [Khuyến mại](../11-khuyen-mai/index.md) · [Bảng giá bán sản phẩm](../10-bang-gia-ban-san-pham/index.md) |
 | :material-warehouse: **Sản phẩm và kho hàng** | [Quản lý sản phẩm](../08-quan-ly-san-pham/index.md) · [Sản phẩm sản xuất](../09-san-pham-san-xuat/index.md) · [Cảnh báo tồn kho](../04-1-canh-bao-ton-kho/index.md) · [Tồn kho đầu kỳ](../04-2-ton-kho-dau-ky/index.md) · [Nhập, xuất và chuyển kho](../04-3-nhap-xuat-chuyen-kho/index.md) · [Kiểm kho](../04-4-kiem-kho/index.md) · [Quản lý tồn kho](../04-5-quan-ly-ton-kho/index.md) · [Quản lý vận chuyển](../15-quan-ly-van-chuyen/index.md) |
 | :material-truck-delivery: **Mua hàng và nhà cung cấp** | [Hồ sơ nhà cung cấp](../12-1-ho-so-nha-cung-cap/index.md) · [Sản phẩm và bảng giá nhà cung cấp](../12-2-san-pham-va-bang-gia-ncc/index.md) · [Công nợ nhà cung cấp](../12-3-cong-no-nha-cung-cap/index.md) · [Hợp đồng và khuyến mại nhà cung cấp](../12-4-hop-dong-va-khuyen-mai-ncc/index.md) · [Phiếu đề xuất và phê duyệt](../13-1-phieu-de-xuat-va-phe-duyet/index.md) · [Gộp, tách và điều phối đề xuất](../13-2-gop-tach-va-dieu-phoi/index.md) · [Đặt hàng và nhập hàng](../13-3-dat-hang-va-nhap-hang/index.md) · [Lập và duyệt phiếu xuất trả](../14-1-lap-va-duyet-phieu-xuat-tra/index.md) · [Gom, tách và xử lý hàng trả](../14-2-gom-tach-va-xu-ly-hang-tra/index.md) · [Hóa đơn hàng trả lại](../14-3-hoa-don-hang-tra-lai/index.md) · [Hàng ký gửi](../16-hang-ky-gui/index.md) |
-| :material-calculator-variant: **Tiền, công nợ, hóa đơn và kế toán** | [Công nợ điểm bán – tỉnh](../23-cong-no-diem-ban-tinh/index.md) · [Công nợ nhân viên](../24-cong-no-nhan-vien/index.md) · [Công nợ tỉnh – Tổng công ty](../25-cong-no-tinh-va-tct/index.md) · [Công nợ khách hàng](../34-cong-no-khach-hang/index.md) · [Phiếu thu](../26-phieu-thu/index.md) · [Hóa đơn điện tử](../06-hoa-don-dien-tu/index.md) · [Đối soát hóa đơn](../27-doi-soat-hoa-don/index.md) · [Kế toán](../28-ke-toan/index.md) · [Đồng bộ chứng từ sang CAS](../37-dong-bo-cas/index.md) |
+| :material-calculator-variant: **Tiền, công nợ, hóa đơn và kế toán** | [Công nợ điểm bán – tỉnh](../23-cong-no-diem-ban-tinh/index.md) · [Công nợ nhân viên](../24-cong-no-nhan-vien/index.md) · [Công nợ tỉnh – Tổng công ty](../25-cong-no-tinh-va-tct/index.md) · [Phiếu thu](../26-phieu-thu/index.md) · [Hóa đơn điện tử](../06-hoa-don-dien-tu/index.md) · [Đối soát hóa đơn](../27-doi-soat-hoa-don/index.md) · [Kế toán](../28-ke-toan/index.md) · [Đồng bộ chứng từ sang CAS](../37-dong-bo-cas/index.md) |
 | :material-chart-box: **Báo cáo** | [Báo cáo kinh doanh ngày](../36-bao-cao-kinh-doanh-ngay/index.md) · [Báo cáo](../29-bao-cao/index.md) · [Báo cáo chương trình khuyến mại](../30-bao-cao-ctkm/index.md) |
 | :material-sitemap: **Tổ chức, nhân sự và phân quyền** | [Mô hình tổ chức](../32-mo-hinh-to-chuc/index.md) · [Tách, gộp đơn vị](../35-tach-gop-don-vi/index.md) · [Quản lý điểm bán](../01-quan-ly-diem-ban/index.md) · [Quản lý nhân viên](../02-quan-ly-nhan-vien/index.md) · [Quản lý ca và lịch làm việc](../03a-quan-ly-ca-lich-lam-viec/index.md) · [Quản lý phân quyền](../31-quan-ly-phan-quyen/index.md) · [Lịch sử thao tác người dùng](../33-lich-su-thao-tac-nguoi-dung/index.md) |
 | :material-cog: **Cấu hình hệ thống** | [Cấu hình chung](../07-1-cau-hinh-chung/index.md) · [Cấu hình kho](../07-2-cau-hinh-kho/index.md) · [Cấu hình đơn hàng và thanh toán](../07-3-don-hang-va-thanh-toan/index.md) · [Cấu hình vận hành](../07-4-van-hanh/index.md) |

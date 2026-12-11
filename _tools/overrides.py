@@ -9,11 +9,44 @@ các đoạn nhắc tới hoá đơn tổng trong phần Tra cứu thao tác.
 # (thư mục nhóm nguồn, tên tệp task) bị bỏ hẳn khỏi site
 SKIP = {
     ('hdsd06_hoa_don_dien_tu', '070_hoa_don_tong_cuoi_ngay.md'),
+    # 11/12/2026: bỏ bán chịu (thanh toán sau / ghi nợ khách / công nợ khách hàng) khỏi toàn bộ tài liệu
+    ('hdsd18_3_thanh_toan_va_bien_lai', '070_thu_mot_phan_ghi_no.md'),
+    ('hdsd18_3_thanh_toan_va_bien_lai', '090_thanh_toan_sau.md'),
+    ('hdsd18_4_quan_ly_don_hang', '040_ghi_nhan_them_tien.md'),
+    ('hdsd19_quan_ly_khach_hang', '090_theo_doi_cong_no.md'),
+    ('hdsd24_cong_no_nhan_vien', '010_tra_cuu_cong_no_theo_don_hang.md'),
+    ('hdsd24_cong_no_nhan_vien', '020_xuat_danh_sach_ra_excel.md'),
+    ('hdsd24_cong_no_nhan_vien', '030_xem_chi_tiet_cong_no_theo_don_hang.md'),
+    ('hdsd24_cong_no_nhan_vien', '040_ghi_nhan_tien_khach_tra.md'),
 }
+# nhóm bị bỏ hẳn (mã nhóm)
+SKIP_GROUPS = {'34'}
+# câu/dòng nhắc tới bán chịu bị gỡ khỏi mọi trang còn lại (scrub_bc)
+NO_BC = r"bán chịu|bán nợ|thanh toán sau|ghi nợ toàn bộ|công nợ khách|khách (?:hàng )?(?:còn )?nợ|nợ khách|" \
+        r"công nợ theo đơn hàng|thu hồi (?:công )?nợ|thu một phần[^.|]{0,30}ghi nợ|tiền khách trả|khách trả nợ|trả góp"
+# sửa cụm chữ trước khi gỡ câu (giữ phần còn đúng)
+INLINE_BC = [
+    (r",\s*\*\*Tiền khách nợ\*\*", ""),
+    (r"hai nút \*\*Thanh toán sau\*\* và \*\*Thanh toán\*\* đã sáng lên", "nút **Thanh toán** đã sáng lên"),
+    (r"\s*Loại chương trình này cũng không dùng được với thanh toán sau hay thanh toán một phần\.", ""),
+    (r"— thu hồi công nợ khách hàng, thu tiền thanh lý", "— thu tiền thanh lý"),
+    (r"ô này bỏ qua dấu tiếng Việt, gõ \*thu no\* vẫn ra \*Thu hồi công nợ khách hàng\*\.", "ô này bỏ qua dấu tiếng Việt."),
+]
 
 
 # (thư mục nhóm, tên tệp) -> danh sách (chuỗi cũ, chuỗi mới); chuỗi cũ phải có trong nguồn
 REPLACE = {
+    # 11/12/2026: bỏ bán chịu – gỡ liên kết sang trang theo dõi công nợ khách hàng đã bỏ
+    ('hdsd19_quan_ly_khach_hang', '040_xem_ho_so_khach_hang.md'): [
+        ('Bốn tab còn lại đi sâu vào từng mặt: [[hdsd.khach_hang.xem_don_hang]], [[hdsd.khach_hang.xem_vi_diem]], '
+         '[[hdsd.khach_hang.xem_san_pham_da_mua]] và [[hdsd.khach_hang.theo_doi_cong_no]].',
+         'Các tab còn lại đi sâu vào từng mặt: [[hdsd.khach_hang.xem_don_hang]], [[hdsd.khach_hang.xem_vi_diem]] và '
+         '[[hdsd.khach_hang.xem_san_pham_da_mua]].'),
+    ],
+    ('hdsd19_quan_ly_khach_hang', '050_ngung_kich_hoat_xoa.md'): [
+        ('> ⚠️ **Lưu ý:** Khách còn công nợ thì hệ thống từ chối xoá và báo "Vui lòng cập nhật công nợ khách hàng trước khi xóa!". '
+         'Phải thu hết nợ — xem [[hdsd.khach_hang.theo_doi_cong_no]] — rồi mới xoá được.\n', ''),
+    ],
     ('hdsd06_hoa_don_dien_tu', '020_chinh_sach_phat_hanh.md'): [
         ('tu_khoa: [chính sách phát hành, hóa đơn tổng, mốc chốt, phạm vi gom, xuất theo từng giao dịch, khách không lấy hóa đơn]',
          'tu_khoa: [chính sách phát hành, xuất theo từng giao dịch, khách không lấy hóa đơn, mã số thuế tỉnh]'),
@@ -98,10 +131,43 @@ EXTRA_FAQ = {
 DROP_QA = r'[Cc]hỉ người dùng cấp điểm bán[^.]{0,40}mới (?:thấy nút Thanh toán|thanh toán)|có thanh toán được công nợ cho nhân viên|không thấy nút Thanh toán trên chi tiết công nợ'
 
 
+def scrub_bc(text):
+    """Gỡ nội dung bán chịu: dòng bảng / gạch đầu dòng / dòng khung chú ý → bỏ cả dòng; đoạn văn, bước đánh số → bỏ câu."""
+    import re
+    R = re.compile(NO_BC, re.I)
+    for a, b in INLINE_BC:
+        text = re.sub(a, b, text)
+    out, fm = [], 0
+    for ln in text.split('\n'):
+        if ln.strip() == '---' and fm < 2:
+            fm += 1
+        if not R.search(ln):
+            out.append(ln); continue
+        if fm == 1 and not ln.startswith('tu_khoa:'):
+            print('scrub_bc: giữ dòng front matter:', ln[:100]); out.append(ln); continue
+        st = ln.lstrip(' >')
+        if ln.lstrip().startswith('>'):   # khung lưu ý / mẹo: bỏ cả khung để không sót câu cụt
+            continue
+        if st.startswith(('|', '- ', '* ', 'tu_khoa:')):
+            if st.startswith('tu_khoa:'):
+                ln = re.sub(r'(?:,\s*)?[^,\[\]]*(?:' + NO_BC + r')[^,\[\]]*', '', ln, flags=re.I).replace('[, ', '[')
+                out.append(ln)
+            continue
+        m = re.match(r'^(\s*(?:>\s*)*(?:\d+\.\s+|#+\s+)?)(.*)$', ln)
+        pre, body = m.group(1), m.group(2)
+        sents = re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-Ỹ*\[])', body)
+        keep = [x for x in sents if not R.search(x)]
+        if keep and not re.match(r'^\s*\d+\.', pre):
+            out.append(pre + ' '.join(keep))
+        elif keep and pre.strip():
+            out.append(pre + ' '.join(keep))
+    return '\n'.join(out)
+
+
 def apply(folder, fname, text):
     """Trả về văn bản đã ghi đè; báo lỗi nếu chuỗi cũ không còn trong nguồn (nguồn đã đổi)."""
     for old, new in REPLACE.get((folder, fname), []):
         if old not in text:
             raise SystemExit(f'overrides: không thấy chuỗi cần thay trong {folder}/{fname}: {old[:70]}…')
         text = text.replace(old, new)
-    return text
+    return scrub_bc(text)

@@ -5,7 +5,7 @@ description: "Công nợ nhân viên – Xem chi tiết công nợ nhân viên v
 
 # Xem chi tiết công nợ nhân viên với cửa hàng
 
-<span class="doc-code">Hướng dẫn 24.6 · Công nợ nhân viên</span>
+<span class="doc-code">Hướng dẫn 24.2 · Công nợ nhân viên</span>
 
 | Thông tin | Nội dung |
 |---|---|

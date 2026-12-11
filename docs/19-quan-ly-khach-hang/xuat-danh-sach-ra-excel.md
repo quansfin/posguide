@@ -5,7 +5,7 @@ description: "Quản lý khách hàng – Xuất danh sách khách hàng ra tệ
 
 # Xuất danh sách khách hàng ra tệp Excel
 
-<span class="doc-code">Hướng dẫn 19.11 · Quản lý khách hàng</span>
+<span class="doc-code">Hướng dẫn 19.10 · Quản lý khách hàng</span>
 
 | Thông tin | Nội dung |
 |---|---|

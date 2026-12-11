@@ -19,7 +19,7 @@ hide:
 
 </div>
 
-<p class="stats"><b>53</b> nhóm chức năng · <b>354</b> hướng dẫn thao tác · <b>358</b> video</p>
+<p class="stats"><b>52</b> nhóm chức năng · <b>342</b> hướng dẫn thao tác · <b>354</b> video</p>
 
 ## Đào tạo
 
@@ -43,7 +43,7 @@ Dành cho học viên mới: đọc theo thứ tự 1 → 2 → 3.
 
     [:octicons-arrow-right-24: Xem lộ trình](dao-tao/lo-trinh.md)
 
--   :material-numeric-3-circle:{ .lg } **13 quy trình nghiệp vụ E2E**
+-   :material-numeric-3-circle:{ .lg } **12 quy trình nghiệp vụ E2E**
 
     ---
 
@@ -65,7 +65,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    270 hướng dẫn dành cho Tổng công ty.
+    262 hướng dẫn dành cho Tổng công ty.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/tong-cong-ty.md)
 
@@ -73,7 +73,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    264 hướng dẫn dành cho bưu điện tỉnh.
+    256 hướng dẫn dành cho bưu điện tỉnh.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/buu-dien-tinh.md)
 
@@ -81,7 +81,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    173 hướng dẫn dành cho bưu điện xã.
+    165 hướng dẫn dành cho bưu điện xã.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/buu-dien-xa.md)
 
@@ -89,7 +89,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    172 hướng dẫn dành cho điểm bán.
+    160 hướng dẫn dành cho điểm bán.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/diem-ban.md)
 
@@ -145,7 +145,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     Mở màn hình thanh toán và chọn hình thức thu tiền; Thu tiền mặt và trả lại tiền thừa; Thu bằng chuyển khoản
 
-    <span class="meta">9 hướng dẫn · 9 có video</span>
+    <span class="meta">7 hướng dẫn · 7 có video</span>
 
     [:octicons-arrow-right-24: Xem hướng dẫn](18-3-thanh-toan-va-bien-lai/index.md)
 
@@ -155,7 +155,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     Tra cứu và lọc danh sách đơn hàng; Đọc thẻ thống kê và xuất danh sách ra Excel; Xem chi tiết một đơn hàng
 
-    <span class="meta">7 hướng dẫn · 7 có video</span>
+    <span class="meta">6 hướng dẫn · 6 có video</span>
 
     [:octicons-arrow-right-24: Xem hướng dẫn](18-4-quan-ly-don-hang/index.md)
 
@@ -181,7 +181,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     Tra cứu và tìm kiếm khách hàng; Thêm khách hàng mới; Cập nhật hồ sơ khách hàng
 
-    <span class="meta">11 hướng dẫn · 11 có video</span>
+    <span class="meta">10 hướng dẫn · 10 có video</span>
 
     [:octicons-arrow-right-24: Xem hướng dẫn](19-quan-ly-khach-hang/index.md)
 
@@ -437,9 +437,9 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    Tra cứu công nợ theo đơn hàng của nhân viên; Kết xuất danh sách công nợ ra tệp Excel; Xem chi tiết công nợ theo đơn hàng của một nhân viên
+    Tra cứu công nợ nhân viên với cửa hàng; Xem chi tiết công nợ nhân viên với cửa hàng; Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng
 
-    <span class="meta">7 hướng dẫn · 6 có video</span>
+    <span class="meta">3 hướng dẫn · 3 có video</span>
 
     [:octicons-arrow-right-24: Xem hướng dẫn](24-cong-no-nhan-vien/index.md)
 
@@ -452,16 +452,6 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
     <span class="meta">5 hướng dẫn · 4 có video</span>
 
     [:octicons-arrow-right-24: Xem hướng dẫn](25-cong-no-tinh-va-tct/index.md)
-
--   :material-calculator-variant:{ .lg } <span class="code">34</span> **Công nợ khách hàng**
-
-    ---
-
-    Tra cứu công nợ khách hàng của đơn vị; Xem công nợ chi tiết của một khách hàng; Xem lại chi tiết một phiếu công nợ
-
-    <span class="meta">4 hướng dẫn · 4 có video</span>
-
-    [:octicons-arrow-right-24: Xem hướng dẫn](34-cong-no-khach-hang/index.md)
 
 -   :material-calculator-variant:{ .lg } <span class="code">26</span> **Phiếu thu**
 

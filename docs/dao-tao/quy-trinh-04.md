@@ -4,7 +4,7 @@ title: "Quy trình 4. Đổi trả hàng cho khách"
 
 # Đổi trả hàng cho khách
 
-<span class="doc-code">Quy trình E2E 04 / 13</span>
+<span class="doc-code">Quy trình E2E 04 / 12</span>
 
 | Thông tin | Nội dung |
 |---|---|

@@ -1,16 +1,16 @@
 ---
-title: "Quy trình 11. Giao hàng – vận chuyển"
+title: "Quy trình 11. Hoá đơn điện tử, kế toán và đồng bộ sang CAS"
 ---
 
-# Giao hàng – vận chuyển
+# Hoá đơn điện tử, kế toán và đồng bộ sang CAS
 
-<span class="doc-code">Quy trình E2E 11 / 13</span>
+<span class="doc-code">Quy trình E2E 11 / 12</span>
 
 | Thông tin | Nội dung |
 |---|---|
-| **Mục tiêu** | Tạo đơn vận chuyển, cập nhật trạng thái giao, thanh toán cho đơn vị vận chuyển và xử lý bồi thường khi có sự cố. |
+| **Mục tiêu** | Hoá đơn điện tử được phát hành theo từng đơn hàng; kế toán theo dõi hoá đơn phát hành lỗi và phát hành lại; chứng từ bán hàng tự sinh bút toán và gửi sang hệ thống kế toán CAS; kế toán theo dõi và xử lý chứng từ lỗi. |
 | **Các cấp tham gia** | <span class="role-chip">Tổng công ty</span> <span class="role-chip">Bưu điện tỉnh/xã</span> |
-| **Số bước** | 4 bước |
+| **Số bước** | 6 bước |
 
 ## Sơ đồ quy trình
 
@@ -19,12 +19,14 @@ Mỗi ô là một bước, đánh số theo thứ tự thực hiện; ô đư�
 ```mermaid
 flowchart TB
   subgraph L_CT["Cấp trên: Bưu điện tỉnh/xã, Tổng công ty"]
-    S1["<b>1</b> · Tạo đơn vận chuyển"]:::ct
-    S2["<b>2</b> · Cập nhật trạng thái<br/>giao hàng"]:::ct
-    S3["<b>3</b> · Thanh toán công nợ đơn<br/>vị vận chuyển"]:::ct
-    S4["<b>4</b> · Quản lý bồi thường và<br/>thu hồi"]:::ct
+    S1["<b>1</b> · Theo dõi, phát hành<br/>lại và gửi lại hóa đơn<br/>qua email"]:::ct
+    S2["<b>2</b> · Đồng bộ bút toán sang<br/>phần mềm kế toán"]:::ct
+    S3["<b>3</b> · Xử lý hàng đợi bút<br/>toán lỗi"]:::ct
+    S4["<b>4</b> · Đối soát ghi nhận giá<br/>vốn, doanh thu và công<br/>nợ"]:::ct
+    S5["<b>5</b> · Tra cứu nhật ký chứng<br/>từ"]:::ct
+    S6["<b>6</b> · Xử lý chứng từ lỗi /<br/>hỏng"]:::ct
   end
-  S1 --> S2 --> S3 --> S4
+  S1 --> S2 --> S3 --> S4 --> S5 --> S6
   classDef pos fill:#FFF4D6,stroke:#E0A000,color:#002060
   classDef tinh fill:#E3F0FF,stroke:#005299,color:#002060
   classDef ct fill:#E3F0FF,stroke:#005299,color:#002060
@@ -39,81 +41,119 @@ flowchart TB
 
 | Bước | Ai làm | Việc cần làm | Kết quả |
 |:-:|---|---|---|
-| [1](#buoc-1) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Tạo đơn vận chuyển | Đơn vận chuyển được tạo; công nợ và tổng cước đơn vị được cộng dồn |
-| [2](#buoc-2) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Cập nhật trạng thái giao hàng | Trạng thái giao hàng được cập nhật |
-| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Thanh toán công nợ đơn vị vận chuyển | Công nợ giảm; phiếu thanh toán lưu vào lịch sử |
-| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Quản lý bồi thường và thu hồi | Phiếu bồi thường/thu hồi được tạo; công nợ và các chỉ số đơn vị cập nhật |
+| [1](#buoc-1) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Theo dõi, phát hành lại và gửi lại hóa đơn qua email | Hóa đơn được phát hành lại thành công hoặc giữ trạng thái lỗi kèm lý do; email gửi lại thành công |
+| [2](#buoc-2) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đồng bộ bút toán sang phần mềm kế toán | Bút toán được tiếp nhận mang trạng thái Đã đồng bộ; nội dung và số tiền bút toán không thay đổi |
+| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý hàng đợi bút toán lỗi | Chứng từ đã khắc phục được ghi sổ; dòng lỗi đánh dấu Đã xử lý |
+| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đối soát ghi nhận giá vốn, doanh thu và công nợ | Trường hợp thiếu vế giá vốn hoặc doanh thu được phát hiện và ghi vào hàng đợi lỗi |
+| [5](#buoc-5) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Tra cứu nhật ký chứng từ | Danh sách chứng từ hiển thị theo bộ lọc, không thay đổi dữ liệu |
+| [6](#buoc-6) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý chứng từ lỗi / hỏng | Chứng từ Gửi hỏng về Chờ gửi, đếm lại số lần thử từ đầu |
 
 ## Chi tiết từng bước
 
-### Bước 1. Tạo đơn vận chuyển { #buoc-1 }
+### Bước 1. Theo dõi, phát hành lại và gửi lại hóa đơn qua email { #buoc-1 }
 
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý vận chuyển</span>
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán</span>
 
-**Mục đích:** Lập đơn vận chuyển từ phiếu chuyển kho, chỉ định đơn vị/nhân viên giao, nhập cước
+**Mục đích:** Tra soát vòng đời hóa đơn, xử lý hóa đơn lỗi, sửa thông tin và phát hành lại, gửi lại email
 
-**Cần có trước:** Phiếu chuyển kho chưa có đơn vận chuyển, đang ở trạng thái chờ xác nhận hoặc đang vận chuyển
+**Cần có trước:** Đã đăng nhập, có quyền theo dõi hóa đơn của đơn vị thuộc phạm vi quản lý
 
-**Kết quả:** Đơn vận chuyển được tạo; công nợ và tổng cước đơn vị được cộng dồn
-
-!!! warning "Lưu ý"
-
-    - Không có nút thêm đơn vận chuyển ở danh sách đơn — chỉ tạo từ phiếu chuyển kho
-    - Có nút 'Thêm nhanh' nhân viên ngay trên form tạo đơn (khi đã chọn đơn vị)
-
-**Xem cách làm chi tiết:** [Tạo đơn vận chuyển cho phiếu chuyển kho](../15-quan-ly-van-chuyen/tao-don-van-chuyen.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 2. Cập nhật trạng thái giao hàng { #buoc-2 }
-
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý vận chuyển</span>
-
-**Mục đích:** Thay đổi trạng thái giao hàng của đơn vận chuyển
-
-**Cần có trước:** Đơn vận chuyển đã tồn tại
-
-**Kết quả:** Trạng thái giao hàng được cập nhật
+**Kết quả:** Hóa đơn được phát hành lại thành công hoặc giữ trạng thái lỗi kèm lý do; email gửi lại thành công
 
 !!! warning "Lưu ý"
 
-    - Không ràng buộc thứ tự — có thể chọn bất kỳ trạng thái nào, kể cả quay lại trạng thái trước
+    - Hóa đơn bị từ chối: sửa thông tin người mua rồi phát hành lại trên chính hóa đơn đó
+    - Chưa có email người nhận: nhắc mở chi tiết bổ sung trước khi gửi lại
+    - Hệ thống tự phát hành lại theo lịch với số lần giới hạn
 
-**Xem cách làm chi tiết:** [Theo dõi đơn vận chuyển và cập nhật trạng thái giao hàng](../15-quan-ly-van-chuyen/theo-doi-don.md)
+**Xem cách làm chi tiết:** [Theo dõi và tra cứu hóa đơn điện tử](../06-hoa-don-dien-tu/theo-doi-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Sửa thông tin và xuất lại hóa đơn lỗi phát hành](../06-hoa-don-dien-tu/xu-ly-hoa-don-loi.md) :material-play-circle:{ .vid-ico title="Có video" } · [Xem chi tiết một hóa đơn điện tử](../06-hoa-don-dien-tu/xem-chi-tiet-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Điều chỉnh hoặc thay thế hóa đơn đã phát hành](../06-hoa-don-dien-tu/dieu-chinh-thay-the.md)
 
-### Bước 3. Thanh toán công nợ đơn vị vận chuyển { #buoc-3 }
+### Bước 2. Đồng bộ bút toán sang phần mềm kế toán { #buoc-2 }
 
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý vận chuyển</span>
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán</span>
 
-**Mục đích:** Thanh toán cước vận chuyển còn nợ cho đơn vị bằng cách phân bổ tiền cho các đơn
+**Mục đích:** Cung cấp nhật ký chung, sổ cái và bút toán phát sinh cho phần mềm kế toán tập trung; tiếp nhận tệp xác nhận đồng bộ
 
-**Cần có trước:** Đơn vị có đơn còn nợ; người dùng có quyền thanh toán
+**Cần có trước:** Có bút toán đã ghi sổ trong khoảng thời gian cần đồng bộ
 
-**Kết quả:** Công nợ giảm; phiếu thanh toán lưu vào lịch sử
-
-!!! warning "Lưu ý"
-
-    - Phân bổ không được vượt số nợ còn lại của từng đơn hoặc tổng tiền thanh toán
-    - Thanh toán nhanh 1 đơn: bấm 'Thanh toán' trên dòng danh sách đơn vận chuyển
-    - Nợ hiện tại = Tổng tiền giao hàng − Đã thanh toán giao hàng (không trừ bồi thường, có thể khác Tổng nợ)
-
-**Xem cách làm chi tiết:** [Thanh toán cước một đơn vận chuyển](../15-quan-ly-van-chuyen/thanh-toan-don.md) :material-play-circle:{ .vid-ico title="Có video" } · [Xem công nợ và thanh toán nợ đơn vị vận chuyển](../15-quan-ly-van-chuyen/cong-no-thanh-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 4. Quản lý bồi thường và thu hồi { #buoc-4 }
-
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên quản lý vận chuyển</span>
-
-**Mục đích:** Lập phiếu bồi thường khi hàng hư hỏng/thất lạc, hủy phiếu, và thu hồi khoản bồi thường từ đơn vị vận chuyển
-
-**Cần có trước:** Đơn vị vận chuyển tồn tại; người dùng có quyền
-
-**Kết quả:** Phiếu bồi thường/thu hồi được tạo; công nợ và các chỉ số đơn vị cập nhật
+**Kết quả:** Bút toán được tiếp nhận mang trạng thái Đã đồng bộ; nội dung và số tiền bút toán không thay đổi
 
 !!! warning "Lưu ý"
 
-    - Số tiền bồi thường phải > 0
-    - Không hủy được phiếu đã hủy
-    - Tổng phân bổ thu hồi phải đúng bằng số tiền thu hồi; không chọn phiếu thì phân bổ phiếu cũ trước
+    - Nạp lại cùng tệp không đổi kết quả đã cập nhật
+    - Mã bút toán không tồn tại được liệt kê, không bỏ qua âm thầm
+    - Sổ cái hiện chỉ có phát sinh trong kỳ, chưa có số dư đầu kỳ
 
-**Xem cách làm chi tiết:** [Ghi nhận bồi thường khi nhận hàng chuyển kho bị thiếu](../15-quan-ly-van-chuyen/ghi-nhan-boi-thuong.md) :material-play-circle:{ .vid-ico title="Có video" } · [Thu hồi hoặc hủy phiếu bồi thường](../15-quan-ly-van-chuyen/thu-hoi-boi-thuong.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Đồng bộ dữ liệu sang phần mềm kế toán](../28-ke-toan/dong-bo-ke-toan.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 3. Xử lý hàng đợi bút toán lỗi { #buoc-3 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên kế toán trưởng</span>
+
+**Mục đích:** Theo dõi chứng từ bị chặn ghi sổ, khắc phục nguyên nhân và yêu cầu sinh lại bút toán
+
+**Cần có trước:** Có chứng từ bị chặn ghi sổ trong hàng đợi
+
+**Kết quả:** Chứng từ đã khắc phục được ghi sổ; dòng lỗi đánh dấu Đã xử lý
+
+!!! warning "Lưu ý"
+
+    - Sinh lại nhiều lần không tạo bút toán trùng
+    - Lỗi đối soát (có doanh thu thiếu giá vốn / ngược lại) không có nút Chạy lại — phải sửa ở chứng từ nghiệp vụ
+    - Loại lỗi gồm: Thiếu bản chất, Thiếu quy tắc định khoản, Bút toán không cân, Lệch tiền các lần thu, Có doanh thu thiếu giá vốn, Có giá vốn thiếu doanh thu
+
+**Xem cách làm chi tiết:** [Xử lý hàng đợi lỗi định khoản](../28-ke-toan/hang-doi-loi.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 4. Đối soát ghi nhận giá vốn, doanh thu và công nợ { #buoc-4 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên kế toán trưởng</span>
+
+**Mục đích:** Kiểm tra mỗi lần bán hàng đã phát sinh đủ cả giá vốn, doanh thu và dòng tiền/công nợ; phát hiện trường hợp thiếu vế
+
+**Cần có trước:** Có bút toán bán hàng hoặc giá vốn trong khoảng thời gian đối soát
+
+**Kết quả:** Trường hợp thiếu vế giá vốn hoặc doanh thu được phát hiện và ghi vào hàng đợi lỗi
+
+!!! warning "Lưu ý"
+
+    - Khắc phục lệch thực hiện ở chứng từ nghiệp vụ, không ở use case này
+    - Lệch do giá vốn chưa tới lượt sinh → chạy lại đối soát sau chu kỳ kế tiếp
+
+**Xem cách làm chi tiết:** nhóm [Kế toán](../28-ke-toan/index.md)
+
+### Bước 5. Tra cứu nhật ký chứng từ { #buoc-5 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán / vận hành (xem đồng bộ CAS)</span>
+
+**Mục đích:** Tra cứu chứng từ đã vào nhật ký đồng bộ và trạng thái gửi sang CAS
+
+**Cần có trước:** Có quyền xem nhật ký đồng bộ CAS
+
+**Kết quả:** Danh sách chứng từ hiển thị theo bộ lọc, không thay đổi dữ liệu
+
+!!! warning "Lưu ý"
+
+    - Khoảng ngày tối đa 93 ngày; đến ngày không được nhỏ hơn từ ngày
+    - Lọc tỉnh chỉ có tác dụng với người dùng cấp TCT; cấp dưới luôn bị ép theo đơn vị mình
+
+**Xem cách làm chi tiết:** [Tra cứu chứng từ đã đồng bộ sang CAS](../37-dong-bo-cas/tra-cuu-chung-tu.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 6. Xử lý chứng từ lỗi / hỏng { #buoc-6 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán / vận hành (quản lý đồng bộ CAS)</span>
+
+**Mục đích:** Xem các chứng từ cần xử lý (Lỗi dữ liệu, Gửi hỏng, Gửi lỗi) và gửi lại toàn bộ thông điệp hỏng
+
+**Cần có trước:** Có quyền xem; nút gửi cần quyền xử lý
+
+**Kết quả:** Chứng từ Gửi hỏng về Chờ gửi, đếm lại số lần thử từ đầu
+
+!!! warning "Lưu ý"
+
+    - Chứng từ Gửi lỗi đang được tự thử lại, không cần thao tác
+    - Có thể chọn từng dòng để Gửi lại / Huỷ như
+
+**Xem cách làm chi tiết:** [Xử lý chứng từ lỗi / hỏng](../37-dong-bo-cas/xu-ly-loi-hong.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 
 ## Tự kiểm tra

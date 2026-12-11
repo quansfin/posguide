@@ -28,7 +28,7 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     ---
 
-    13 quy trình xuyên suốt, mỗi quy trình có sơ đồ theo cấp và bảng bước.
+    12 quy trình xuyên suốt, mỗi quy trình có sơ đồ theo cấp và bảng bước.
 
     [:octicons-arrow-right-24: Xem danh sách](#cac-quy-trinh-nghiep-vu-e2e)
 
@@ -94,17 +94,7 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     [:octicons-arrow-right-24: Xem quy trình](quy-trinh-04.md)
 
--   :material-account-cash:{ .lg } <span class="code">05</span> **Bán chịu và thu hồi công nợ khách hàng**
-
-    ---
-
-    Đơn được thanh toán sau (ghi nợ), điểm bán theo dõi khách còn nợ và lập phiếu thu hồi nợ khi khách trả.
-
-    <span class="meta">5 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
-
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-05.md)
-
--   :material-bank-transfer:{ .lg } <span class="code">06</span> **Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty**
+-   :material-bank-transfer:{ .lg } <span class="code">05</span> **Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty**
 
     ---
 
@@ -112,9 +102,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">12 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-06.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-05.md)
 
--   :material-truck-delivery:{ .lg } <span class="code">07</span> **Đặt hàng nhà cung cấp → nhập kho → thanh toán**
+-   :material-truck-delivery:{ .lg } <span class="code">06</span> **Đặt hàng nhà cung cấp → nhập kho → thanh toán**
 
     ---
 
@@ -122,9 +112,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">13 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-07.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-06.md)
 
--   :material-warehouse:{ .lg } <span class="code">08</span> **Kho: nhập, chuyển, kiểm kho và chốt tồn**
+-   :material-warehouse:{ .lg } <span class="code">07</span> **Kho: nhập, chuyển, kiểm kho và chốt tồn**
 
     ---
 
@@ -132,9 +122,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">9 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-08.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-07.md)
 
--   :material-truck-fast-outline:{ .lg } <span class="code">09</span> **Trả hàng nhà cung cấp**
+-   :material-truck-fast-outline:{ .lg } <span class="code">08</span> **Trả hàng nhà cung cấp**
 
     ---
 
@@ -142,9 +132,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">7 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-09.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-08.md)
 
--   :material-handshake:{ .lg } <span class="code">10</span> **Hàng ký gửi**
+-   :material-handshake:{ .lg } <span class="code">09</span> **Hàng ký gửi**
 
     ---
 
@@ -152,9 +142,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">8 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-10.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-09.md)
 
--   :material-truck:{ .lg } <span class="code">11</span> **Giao hàng – vận chuyển**
+-   :material-truck:{ .lg } <span class="code">10</span> **Giao hàng – vận chuyển**
 
     ---
 
@@ -162,9 +152,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">4 bước · Tổng công ty, Bưu điện tỉnh/xã</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-11.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-10.md)
 
--   :material-calculator-variant:{ .lg } <span class="code">12</span> **Hoá đơn điện tử, kế toán và đồng bộ sang CAS**
+-   :material-calculator-variant:{ .lg } <span class="code">11</span> **Hoá đơn điện tử, kế toán và đồng bộ sang CAS**
 
     ---
 
@@ -172,9 +162,9 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">6 bước · Tổng công ty, Bưu điện tỉnh/xã</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-12.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-11.md)
 
--   :material-chart-line:{ .lg } <span class="code">13</span> **Chỉ tiêu và báo cáo điều hành**
+-   :material-chart-line:{ .lg } <span class="code">12</span> **Chỉ tiêu và báo cáo điều hành**
 
     ---
 
@@ -182,6 +172,6 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     <span class="meta">7 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
-    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-13.md)
+    [:octicons-arrow-right-24: Xem quy trình](quy-trinh-12.md)
 
 </div>

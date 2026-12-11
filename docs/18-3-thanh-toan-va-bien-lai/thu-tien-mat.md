@@ -49,10 +49,6 @@ description: "Thanh toán và biên lai – Thu tiền mặt và trả lại ti�
 
 Hệ thống báo **Thanh toán thành công**, ghi nhận đơn, trừ tồn kho rồi mở màn hình điều hướng sau bán. Trên màn hình đó bạn bấm **Tạo đơn hàng mới** để phục vụ khách tiếp theo, hoặc bấm nút in để in biên lai, hoặc **Danh sách đơn hàng** để về màn hình quản lý.
 
-!!! warning "Lưu ý"
-
-    Nhập số tiền khách đưa **nhỏ hơn** số tiền cần thanh toán trong khi vẫn để hình thức **Thanh toán hết** thì hệ thống chặn. Muốn thu thiếu và ghi nợ phần còn lại thì phải đổi hình thức sang **Trả góp**.
-
 
 !!! warning "Lưu ý"
 

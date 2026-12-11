@@ -540,10 +540,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Khách còn công nợ thì không xóa được. Cần thu hồi hoặc xử lý hết công nợ trước. Ngoài ra, có thể dùng chức năng Ngừng hoạt động thay cho xóa.
 
-??? question "Phân loại kế toán công nợ dùng để làm gì?"
-
-    Trường Phân loại kế toán công nợ quyết định tài khoản ghi Nợ khi khách còn nợ: 'Khách lẻ vãng lai' treo trách nhiệm giao dịch viên, 'Khách sỉ / Đại lý' ghi công nợ phải thu.
-
 ??? question "Nhập khách hàng từ Excel có thể dùng file .csv không?"
 
     Có, hệ thống chấp nhận tệp .xls, .xlsx và .csv, dung lượng dưới 30MB.
@@ -690,25 +686,9 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Hệ thống tự gạch nợ và kế toán hậu kiểm sau. Trường hợp chưa được tự gạch thì kế toán Bưu điện xã gạch nợ bằng tay trên màn hình Chi tiết công nợ nhân viên.
 
-??? question "Công nợ theo đơn hàng và công nợ với cửa hàng khác nhau thế nào?"
-
-    Công nợ theo đơn hàng là tiền khách hàng còn nợ trên các đơn do nhân viên lập (ghi nợ khi bán). Công nợ với cửa hàng là tiền nhân viên nợ cửa hàng do thiếu hụt khi kiểm kho hoặc hàng hỏng khi xuất kho. Hai loại này theo dõi trên hai tab riêng.
-
 ??? question "Hệ thống phân bổ tiền thanh toán như thế nào?"
 
     Khi nhập tổng tiền, hệ thống tự phân bổ vào các khoản nợ theo thứ tự phát sinh từ cũ đến mới. Có thể sửa tay số tiền trả của từng khoản, hệ thống sẽ tự cập nhật lại ô tổng tiền.
-
-??? question "Đơn nháp hoặc đơn hủy có xuất hiện trong công nợ theo đơn hàng không?"
-
-    Không. Chỉ đơn hàng đã hoàn thành hoặc kết thúc thanh toán mới được tính. Đơn khách đã trả đủ tiền cũng không hiển thị (trừ khi xem chi tiết với trạng thái Đã thanh toán).
-
-??? question "Có xuất được danh sách công nợ ra file không?"
-
-    Có, bấm nút Xuất Excel trên tab Công nợ theo đơn hàng. Tệp lấy đúng bộ lọc đang áp dụng và giữ nguyên cấu trúc cột như giao diện. Chỉ người được cấp quyền mới thấy nút này.
-
-??? question "Nhân viên làm ở nhiều điểm bán thì xem công nợ thế nào?"
-
-    Trên tab Công nợ với cửa hàng, nhân viên làm nhiều điểm bán hiện thành nhiều dòng (mỗi dòng một điểm bán). Chi tiết công nợ theo đơn hàng có ô chọn cửa hàng để chuyển đổi.
 
 ## Công nợ nội bộ giữa Bưu điện tỉnh và Tổng công ty
 
@@ -967,40 +947,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 ??? question "Người cấp tỉnh có thấy bản ghi của tỉnh khác không?"
 
     Không. Người xem chỉ thấy bản ghi của đơn vị nằm trong cây đơn vị của mình. Chỉ người dùng cấp tổng công ty mới thấy toàn chuỗi.
-
-## Công nợ khách hàng
-
-??? question "Ai được phép thu hồi nợ khách hàng?"
-
-    Chỉ nhân viên thu ngân tại điểm bán mới được lập phiếu thanh toán thu hồi nợ. Cán bộ quản lý công nợ cấp tỉnh, xã, tổng công ty chỉ có quyền xem số liệu.
-
-??? question "Muốn thu hồi nợ nhưng hệ thống báo 'Yêu cầu mở ca làm việc mới', phải làm sao?"
-
-    Điểm bán phải đang có ca làm việc mở thì mới lập được phiếu thanh toán nợ. Cần mở ca làm việc tại điểm bán trước khi thao tác.
-
-??? question "Nếu không chọn phiếu nào khi thu tiền thì hệ thống xử lý thế nào?"
-
-    Hệ thống tự trừ nợ lần lượt từ khoản phát sinh xa nhất (cũ nhất) cho đến khi hết số tiền.
-
-??? question "Khách vãng lai có hiển thị trong danh sách công nợ không?"
-
-    Có, giao dịch khách vãng lai vẫn được cộng vào số liệu tổng hợp nhưng hiển thị 'Khách vãng lai' và không mở được màn hình chi tiết công nợ.
-
-??? question "Tổng tiền đơn hàng tính như thế nào khi khách đã hoàn trả một phần hàng?"
-
-    Tổng tiền đơn là giá trị sau khi trừ hàng khách đã hoàn (phiếu hoàn đã hoàn tất). Hệ thống trả kèm tổng đơn gốc và giá trị hàng hoàn để đối chiếu.
-
-??? question "Cấp Tổng công ty có bị giới hạn theo điểm bán khi xem công nợ không?"
-
-    Không. Người dùng cấp Tổng công ty xem được công nợ của khách trên toàn chuỗi, không giới hạn theo điểm bán.
-
-??? question "Có xuất được danh sách công nợ ra Excel không?"
-
-    Có, trên thẻ Công nợ của một khách hàng có nút Xuất Excel để xuất danh sách đơn theo đúng bộ lọc đang xem. Tác vụ xuất tệp chạy nền.
-
-??? question "Thanh toán bằng chuyển khoản cần thao tác gì thêm?"
-
-    Khi chọn phương thức Chuyển khoản, hệ thống hiển thị thêm ô chọn tài khoản ngân hàng của điểm bán, bắt buộc phải chọn trước khi lưu.
 
 ## Tách / gộp đơn vị tổ chức
 

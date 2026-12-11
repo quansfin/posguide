@@ -5,7 +5,7 @@ description: "Quản lý đơn hàng – Phát hành hoá đơn điện tử cho
 
 # Phát hành hoá đơn điện tử cho đơn hàng
 
-<span class="doc-code">Hướng dẫn 18.4.7 · Quản lý đơn hàng</span>
+<span class="doc-code">Hướng dẫn 18.4.6 · Quản lý đơn hàng</span>
 
 | Thông tin | Nội dung |
 |---|---|

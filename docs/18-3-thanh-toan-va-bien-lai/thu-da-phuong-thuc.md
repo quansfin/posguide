@@ -27,7 +27,6 @@ description: "Thanh toán và biên lai – Thu bằng nhiều phương thức t
 
     | Trường | Bắt buộc | Cách nhập |
     |---|---|---|
-    | **Tiền mặt** | Không | Phần tiền khách trả bằng tiền mặt |
     | **Thẻ/POS ngân hàng** | Không | Phần tiền khách quẹt thẻ qua máy POS |
     | **Số điểm sử dụng** | Không | Số điểm khách dùng, kèm dòng nhắc điểm khả dụng. Chỉ hiện khi đơn có khách hàng và chương trình đổi điểm đang chạy |
     | **Thanh toán bằng điểm** | Không | Số tiền quy đổi từ điểm, hệ thống tính theo số điểm bạn nhập |

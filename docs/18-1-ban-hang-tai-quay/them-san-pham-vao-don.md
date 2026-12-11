@@ -50,7 +50,7 @@ description: "Bán hàng tại quầy – Tìm và thêm sản phẩm vào đơn
 
 ## Kết quả
 
-Hàng của khách nằm đủ trong bảng hàng đã chọn, khối tiền bên phải hiện **Tổng tiền**, **VAT** và **Cần thanh toán** đúng theo giỏ hàng, hai nút **Thanh toán sau** và **Thanh toán** đã sáng lên.
+Hàng của khách nằm đủ trong bảng hàng đã chọn, khối tiền bên phải hiện **Tổng tiền**, **VAT** và **Cần thanh toán** đúng theo giỏ hàng, nút **Thanh toán** đã sáng lên.
 
 !!! warning "Lưu ý"
 

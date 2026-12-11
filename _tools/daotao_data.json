@@ -469,16 +469,16 @@
      "nn": "18",
      "j": 2,
      "uc": "UC-02",
-     "ten": "Lưu nháp và thanh toán sau",
-     "muc_dich": "Tạm lưu đơn để xử lý sau (đơn nháp) hoặc hoàn tất đơn ghi nợ toàn bộ",
+     "ten": "Lưu nháp đơn hàng (Đặt hàng trước)",
+     "muc_dich": "Tạm lưu đơn để xử lý sau (đơn nháp)",
      "ai_lam": "Nhân viên bán hàng",
      "aud": [
       "POS"
      ],
      "dieu_kien": "Đơn đang mở có ít nhất một sản phẩm; điểm bán bật chức năng tương ứng",
-     "ket_qua": "Đơn ở trạng thái nháp hoặc đơn hoàn tất với công nợ ghi nhận",
+     "ket_qua": "Đơn ở trạng thái nháp, mở lại để thanh toán khi khách sẵn sàng",
      "luu_y": [
-      "Đơn online không cho lưu nháp/thanh toán sau",
+      "Đơn online không cho lưu nháp",
       "Đơn có khuyến mãi nâng hạng realtime không cho lưu nháp"
      ],
      "phan_he": "Bán hàng (Đơn hàng)"
@@ -605,7 +605,7 @@
     },
     {
      "nn": "06",
-     "j": 5,
+     "j": 4,
      "uc": "UC-05",
      "ten": "Điều chỉnh hóa đơn khi khách trả hàng",
      "muc_dich": "Xác định cách xử lý hóa đơn theo trạng thái hóa đơn gốc khi phiếu trả hoàn tất, lập chứng từ điều chỉnh",
@@ -641,110 +641,6 @@
       "Trên di động thông tin tách thành 3 thẻ: thông tin, thanh toán, sản phẩm trả"
      ],
      "phan_he": "Hoàn trả và Đổi hàng cho khách"
-    }
-   ]
-  },
-  {
-   "code": "P05",
-   "ten": "Bán chịu và thu hồi công nợ khách hàng",
-   "muc_tieu": "Đơn được thanh toán sau (ghi nợ), điểm bán theo dõi khách còn nợ và lập phiếu thu hồi nợ khi khách trả.",
-   "buoc": [
-    {
-     "nn": "18",
-     "j": 2,
-     "uc": "UC-02",
-     "ten": "Lưu nháp và thanh toán sau",
-     "muc_dich": "Tạm lưu đơn để xử lý sau (đơn nháp) hoặc hoàn tất đơn ghi nợ toàn bộ",
-     "ai_lam": "Nhân viên bán hàng",
-     "aud": [
-      "POS"
-     ],
-     "dieu_kien": "Đơn đang mở có ít nhất một sản phẩm; điểm bán bật chức năng tương ứng",
-     "ket_qua": "Đơn ở trạng thái nháp hoặc đơn hoàn tất với công nợ ghi nhận",
-     "luu_y": [
-      "Đơn online không cho lưu nháp/thanh toán sau",
-      "Đơn có khuyến mãi nâng hạng realtime không cho lưu nháp"
-     ],
-     "phan_he": "Bán hàng (Đơn hàng)"
-    },
-    {
-     "nn": "19",
-     "j": 6,
-     "uc": "UC-05",
-     "ten": "Theo dõi công nợ khách hàng",
-     "muc_dich": "Xem danh sách đơn nợ của khách và lập phiếu gạch nợ để thu hồi nợ",
-     "ai_lam": "Nhân viên điểm bán",
-     "aud": [
-      "POS"
-     ],
-     "dieu_kien": "Có quyền xem/thao tác công nợ tại điểm bán",
-     "ket_qua": "Công nợ khách hàng được cập nhật, lịch sử công nợ được ghi nhận",
-     "luu_y": [
-      "Khách không còn nợ → nút Thanh toán bị khóa",
-      "Phiếu gạch nợ gắn với ca làm việc đang mở của nhân viên"
-     ],
-     "phan_he": "Quản lý khách hàng"
-    },
-    {
-     "nn": "34",
-     "j": 1,
-     "uc": "UC-01",
-     "ten": "Xem tổng hợp và danh sách khách hàng còn nợ",
-     "muc_dich": "Tra cứu quy mô công nợ khách hàng của đơn vị trong một kỳ: xem chỉ tiêu tổng hợp và danh sách từng khách còn nợ",
-     "ai_lam": "Nhân viên quản lý công nợ, Nhân viên thu ngân",
-     "aud": [
-      "TCT",
-      "TINH",
-      "POS"
-     ],
-     "dieu_kien": "Đã đăng nhập và có quyền xem thông tin công nợ khách hàng",
-     "ket_qua": "Người dùng thấy đúng số liệu công nợ trong phạm vi và kỳ đã chọn; không phát sinh thay đổi dữ liệu",
-     "luu_y": [
-      "Khách vãng lai hiển thị 'Khách vãng lai', không mở được chi tiết",
-      "Người dùng cấp điểm bán yêu cầu xem điểm bán khác bị từ chối",
-      "Không có đơn nào thoả bộ lọc: chỉ tiêu về không, bảng rỗng"
-     ],
-     "phan_he": "Công nợ khách hàng"
-    },
-    {
-     "nn": "34",
-     "j": 2,
-     "uc": "UC-02",
-     "ten": "Xem danh sách đơn hàng còn nợ của một khách hàng",
-     "muc_dich": "Xem chi tiết công nợ của một khách: chỉ tiêu tổng hợp riêng và danh sách từng đơn hàng còn nợ",
-     "ai_lam": "Nhân viên quản lý công nợ, Nhân viên thu ngân",
-     "aud": [
-      "TCT",
-      "TINH",
-      "POS"
-     ],
-     "dieu_kien": "Đã chọn một khách hàng có hồ sơ từ danh sách công nợ",
-     "ket_qua": "Người dùng thấy đầy đủ các đơn còn nợ của khách trong kỳ; không phát sinh thay đổi dữ liệu",
-     "luu_y": [
-      "Đơn đã thu đủ: số tiền đã thanh toán hiển thị màu xanh, còn nợ bằng không",
-      "Tổng tiền đơn là giá trị sau khi trừ hàng hoàn",
-      "Cấp Tổng công ty xem công nợ trên toàn chuỗi, không giới hạn điểm bán"
-     ],
-     "phan_he": "Công nợ khách hàng"
-    },
-    {
-     "nn": "34",
-     "j": 3,
-     "uc": "UC-03",
-     "ten": "Lập phiếu thanh toán thu hồi nợ khách hàng",
-     "muc_dich": "Nhận tiền khách trả nợ, chọn phiếu cần thu, phân bổ số tiền, trừ nợ và sinh phiếu thu hồi nợ",
-     "ai_lam": "Nhân viên thu ngân",
-     "aud": [
-      "POS"
-     ],
-     "dieu_kien": "Đang ở thẻ Công nợ của khách có đơn còn nợ; điểm bán đang có ca làm việc mở",
-     "ket_qua": "Phiếu thanh toán nợ được ghi, nợ giảm đúng số tiền đã thu, phiếu thu hồi nợ được sinh, số liệu công nợ cập nhật",
-     "luu_y": [
-      "Chưa mở ca làm việc: hệ thống chặn ngay, yêu cầu mở ca",
-      "Số tiền = 0: báo 'Số tiền phải lớn hơn 0', không gửi",
-      "Tổng phân bổ vượt tổng nợ: báo 'Số tiền trả lớn hơn số tiền nợ', không ghi nhận"
-     ],
-     "phan_he": "Công nợ khách hàng"
     }
    ]
   },
@@ -803,8 +699,7 @@
      "dieu_kien": "Giao dịch viên còn tiền mặt đang giữ",
      "ket_qua": "Tiền mặt đang giữ giảm, quỹ tiền mặt tăng tương ứng, phiếu nộp lưu lịch sử",
      "luu_y": [
-      "Số tiền nộp không được vượt số đang giữ hoặc nhỏ hơn/bằng 0",
-      "Công nợ khách hàng hiển thị riêng, không cộng gộp với tiền mặt đang giữ"
+      "Số tiền nộp không được vượt số đang giữ hoặc nhỏ hơn/bằng 0"
      ],
      "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
     },
@@ -1835,7 +1730,7 @@
    "buoc": [
     {
      "nn": "06",
-     "j": 8,
+     "j": 7,
      "uc": "UC-08",
      "ten": "Theo dõi, phát hành lại và gửi lại hóa đơn qua email",
      "muc_dich": "Tra soát vòng đời hóa đơn, xử lý hóa đơn lỗi, sửa thông tin và phát hành lại, gửi lại email",
@@ -2119,8 +2014,8 @@
    "10:30–11:45",
    "Phần 2 – Mua hàng và trả hàng nhà cung cấp",
    [
-    7,
-    9
+    6,
+    8
    ],
    [
     "TH Mua hang kho"
@@ -2131,9 +2026,9 @@
    "13:30–15:15",
    "Phần 3 – Kho, hàng ký gửi, vận chuyển",
    [
-    8,
-    10,
-    11
+    7,
+    9,
+    10
    ],
    [
     "TH Mua hang kho"
@@ -2145,8 +2040,7 @@
    "Phần 4 – Bán hàng tại quầy",
    [
     3,
-    4,
-    5
+    4
    ],
    [
     "TH Ban hang"
@@ -2157,8 +2051,8 @@
    "10:15–12:00",
    "Phần 5 – Tiền, công nợ và kế toán",
    [
-    6,
-    12
+    5,
+    11
    ],
    [
     "TH Tien cong no"
@@ -2169,7 +2063,7 @@
    "13:30–14:30",
    "Phần 6 – Chỉ tiêu và báo cáo",
    [
-    13
+    12
    ],
    [
     "TH Bao cao"

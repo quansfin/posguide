@@ -98,6 +98,8 @@ for d in sorted(os.listdir(SRC)):
     if not os.path.isdir(p) or not m:
         continue
     code = m.group(1)
+    if code in overrides.SKIP_GROUPS:
+        continue
     assert code in TITLES, code
     g = {'code': code, 'folder': d, 'slug': slugify(code + '-' + m.group(2)),
          'title': TITLES[code], 'tasks': [], 'videos': []}
@@ -118,6 +120,8 @@ for d in sorted(os.listdir(SRC)):
     g['tasks'].sort(key=lambda t: (t['order'], t['step']))
     groups[code] = g
 
+for _c in CATEGORIES:
+    _c[3][:] = [x for x in _c[3] if x not in overrides.SKIP_GROUPS]
 assert sorted(sum((c[3] for c in CATEGORIES), [])) == sorted(groups), 'thiếu/thừa nhóm trong CATEGORIES'
 
 # ---------------------------------------------------------------- video
@@ -429,7 +433,7 @@ home += ['## Đào tạo', '', 'Dành cho học viên mới: đọc theo thứ t
          '-   :material-numeric-2-circle:{ .lg } **Lộ trình học theo vai trò**', '', '    ---', '',
          '    Tổng công ty, Bưu điện tỉnh/xã, điểm bán cần học những quy trình nào.', '',
          '    [:octicons-arrow-right-24: Xem lộ trình](dao-tao/lo-trinh.md)', '',
-         '-   :material-numeric-3-circle:{ .lg } **13 quy trình nghiệp vụ E2E**', '', '    ---', '',
+         '-   :material-numeric-3-circle:{ .lg } **12 quy trình nghiệp vụ E2E**', '', '    ---', '',
          '    Mỗi quy trình có sơ đồ theo cấp thực hiện, bảng bước và liên kết sang hướng dẫn chi tiết.', '',
          '    [:octicons-arrow-right-24: Xem các quy trình](dao-tao/index.md#cac-quy-trinh-nghiep-vu-e2e)', '',
          '</div>', '', '## Tra cứu thao tác', '',
@@ -488,7 +492,7 @@ write('vai-tro/index.md', '\n'.join(vt_index))
 # ---------------------------------------------------------------- hỏi đáp + kiểm tra (từ digest)
 TECH = re.compile(r'SRS|UC-\d|BR-\d|\bAPI\b|phiên bản v\d|\bv5\b', re.I)
 # VNP phát hành hoá đơn theo từng đơn hàng, không có hoá đơn tổng (góp ý 10/12/2026)
-NO_TONG = re.compile(r'(?:hoá|hóa|hoa) đơn tổng|gom (?:hoá|hóa) đơn|' + overrides.DROP_QA, re.I)
+NO_TONG = re.compile(r'(?:hoá|hóa|hoa) đơn tổng|gom (?:hoá|hóa) đơn|' + overrides.DROP_QA + '|' + overrides.NO_BC, re.I)
 # Tài liệu người dùng cuối: không mã quy tắc (FR-/CT-/RB-/AS-…), không lịch sử thay đổi
 _CODE = r'(?:N?FR|CT|RB|AS|BR|UC)-\d[\w.]*'
 _CODES = _CODE + r'(?:\s*(?:,|/|và)\s*' + _CODE + r')*'
@@ -508,6 +512,8 @@ if DIGEST and os.path.isdir(DIGEST):
            'Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu hỏi để xem câu trả lời.', '']
     quiz = []
     for f in sorted(glob.glob(os.path.join(DIGEST, '*.json'))):
+        if os.path.basename(f)[:2] in overrides.SKIP_GROUPS:
+            continue
         d = json.load(open(f, encoding='utf-8'))
         ph = d.get('phan_he', '').strip()
         items = [x for x in d.get('faq', []) if not TECH.search(json.dumps(x, ensure_ascii=False))

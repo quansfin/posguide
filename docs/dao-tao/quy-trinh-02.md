@@ -4,7 +4,7 @@ title: "Quy trình 2. Đưa sản phẩm, giá bán và khuyến mại xuống q
 
 # Đưa sản phẩm, giá bán và khuyến mại xuống quầy
 
-<span class="doc-code">Quy trình E2E 02 / 13</span>
+<span class="doc-code">Quy trình E2E 02 / 12</span>
 
 | Thông tin | Nội dung |
 |---|---|

@@ -32,8 +32,6 @@ description: "Thanh toán và biên lai – Mở màn hình thanh toán và ch�
     | Trường | Bắt buộc | Cách nhập |
     |---|---|---|
     | **Thanh toán hết** | Có | Lựa chọn mặc định. Thu đủ số tiền cần thanh toán ngay tại quầy |
-    | **Trả góp** | Có | Thu một phần, phần còn lại ghi thành công nợ. Chọn xong thì hiện thêm ô **Nhập số tiền trả góp** và dòng **Nợ sau thanh toán** |
-    | **Thanh toán sau** | Có | Hoàn tất đơn mà không thu đồng nào, toàn bộ ghi thành công nợ của khách |
 
     *Bảng: Các hình thức thanh toán*{ .tbl-cap }
 
@@ -59,10 +57,6 @@ Màn hình **Thanh toán** mở ra với đúng hình thức và phương thức
     Hệ thống kiểm tồn kho **lần nữa** ở bước này. Không đủ hàng thì báo **Số lượng tồn kho không đủ** kèm bảng liệt kê mặt hàng thiếu, và chặn hoàn tất. Sửa số lượng hoặc bỏ mặt hàng đó rồi thanh toán lại.
 
 
-!!! warning "Lưu ý"
-
-    Đơn đang áp chương trình khuyến mại tính theo thời gian thực thì **không** dùng được hình thức **Trả góp** hay **Thanh toán sau** — hệ thống báo **Thanh toán sau hoặc một phần không thể áp dụng cho chương trình khuyến mại cập nhật realtime**. Đơn như vậy phải thu trọn một lần.
-
 
 !!! tip "Mẹo"
 
@@ -72,4 +66,4 @@ Màn hình **Thanh toán** mở ra với đúng hình thức và phương thức
 
 ---
 
-<p class="kw">Từ khóa tìm kiếm: thanh toán, mở màn hình thanh toán, hình thức thanh toán, thanh toán hết, trả góp</p>
+<p class="kw">Từ khóa tìm kiếm: thanh toán, mở màn hình thanh toán, hình thức thanh toán, thanh toán hết</p>

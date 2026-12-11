@@ -1,16 +1,16 @@
 ---
-title: "Quy trình 8. Kho: nhập, chuyển, kiểm kho và chốt tồn"
+title: "Quy trình 8. Trả hàng nhà cung cấp"
 ---
 
-# Kho: nhập, chuyển, kiểm kho và chốt tồn
+# Trả hàng nhà cung cấp
 
-<span class="doc-code">Quy trình E2E 08 / 13</span>
+<span class="doc-code">Quy trình E2E 08 / 12</span>
 
 | Thông tin | Nội dung |
 |---|---|
-| **Mục tiêu** | Quản lý hàng trong kho hằng ngày: nhập kho, chuyển kho giữa các điểm, kiểm kho và xử lý chênh lệch, theo dõi cảnh báo hết hàng/sắp hết hạn, chốt tồn cuối tháng. |
+| **Mục tiêu** | Điểm bán lập phiếu trả hàng, cấp trên duyệt và xác nhận đợt trả, kế toán xuất hoá đơn hàng trả và đối soát. |
 | **Các cấp tham gia** | <span class="role-chip">Tổng công ty</span> <span class="role-chip">Bưu điện tỉnh/xã</span> <span class="role-chip">Điểm bán</span> |
-| **Số bước** | 9 bước |
+| **Số bước** | 7 bước |
 
 ## Sơ đồ quy trình
 
@@ -19,19 +19,17 @@ Mỗi ô là một bước, đánh số theo thứ tự thực hiện; ô đư�
 ```mermaid
 flowchart TB
   subgraph L_POS["Điểm bán"]
-    S1["<b>1</b> · Nhập kho"]:::pos
-    S2["<b>2</b> · Chuyển kho"]:::pos
-    S3["<b>3</b> · Xác nhận nhận hàng<br/>chuyển kho"]:::pos
-    S4["<b>4</b> · Kiểm kho theo phiên"]:::pos
-    S6["<b>6</b> · Theo dõi cảnh báo tồn<br/>kho"]:::pos
-    S7["<b>7</b> · Chuyển lô sắp hết hạn<br/>sang hàng xả kho"]:::pos
+    S1["<b>1</b> · Tạo phiếu xuất trả"]:::pos
+    S2["<b>2</b> · Cập nhật yêu cầu trả<br/>hàng"]:::pos
   end
   subgraph L_CT["Cấp trên: Bưu điện tỉnh/xã, Tổng công ty"]
-    S5["<b>5</b> · Xử lý chênh lệch kiểm<br/>kê"]:::ct
-    S8["<b>8</b> · Chốt tồn kho theo<br/>tháng"]:::ct
-    S9["<b>9</b> · Chốt và xem báo cáo<br/>trị giá tồn kho"]:::ct
+    S3["<b>3</b> · Duyệt phiếu xuất trả"]:::ct
+    S4["<b>4</b> · Xác nhận đợt trả nhà<br/>cung cấp"]:::ct
+    S5["<b>5</b> · Xuất hoá đơn cho hàng<br/>trả lại NCC"]:::ct
+    S6["<b>6</b> · Đối soát hoá đơn trả<br/>hàng và gửi kế toán"]:::ct
+    S7["<b>7</b> · Kế toán duyệt bảng kê<br/>hoá đơn trả hàng"]:::ct
   end
-  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9
+  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7
   classDef pos fill:#FFF4D6,stroke:#E0A000,color:#002060
   classDef tinh fill:#E3F0FF,stroke:#005299,color:#002060
   classDef ct fill:#E3F0FF,stroke:#005299,color:#002060
@@ -46,176 +44,138 @@ flowchart TB
 
 | Bước | Ai làm | Việc cần làm | Kết quả |
 |:-:|---|---|---|
-| [1](#buoc-1) | Điểm bán | Nhập kho | Tồn kho tăng; giá vốn được cập nhật; phiếu nhập ghi sổ |
-| [2](#buoc-2) | Điểm bán | Chuyển kho | Hàng được điều chuyển; tồn hai kho cập nhật đúng; phiếu ở trạng thái Đã nhận |
-| [3](#buoc-3) | Điểm bán | Xác nhận nhận hàng chuyển kho | Tồn hai kho cập nhật; phiếu chuyển ở trạng thái Đã nhận |
-| [4](#buoc-4) | Điểm bán | Kiểm kho theo phiên | Tồn kho khớp số kiểm đếm thực tế; phiếu tổng lưu kèm lý do và người thực hiện |
-| [5](#buoc-5) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xử lý chênh lệch kiểm kê | Tài khoản chờ xử lý tất toán; giá trị chênh lệch ghi nhận vào tài khoản xử lý cuối cùng; phiếu đánh dấu đã kết chuyển |
-| [6](#buoc-6) | Điểm bán | Theo dõi cảnh báo tồn kho | Danh sách cảnh báo hiển thị; hành động xử lý được thực hiện |
-| [7](#buoc-7) | Điểm bán | Chuyển lô sắp hết hạn sang hàng xả kho | Thông báo 'Đã chuyển N lô sang Hàng xả kho (cập nhật M lô đã có)'; lô được đánh dấu đã chuyển xả trên danh sách cảnh báo |
-| [8](#buoc-8) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Chốt tồn kho theo tháng | Kỳ kho tháng đã chọn bị khoá; mọi phiếu thuộc tháng đó bị chặn |
-| [9](#buoc-9) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Chốt và xem báo cáo trị giá tồn kho | Snapshot trị giá tồn kho được lưu; có thể xuất file |
+| [1](#buoc-1) | Điểm bán | Tạo phiếu xuất trả | Phiếu ở trạng thái Chờ duyệt hoặc Nháp; tồn kho chưa thay đổi |
+| [2](#buoc-2) | Điểm bán | Cập nhật yêu cầu trả hàng | Phiếu cập nhật danh sách hàng và tổng tiền; Nháp hoặc Chờ duyệt tuỳ chọn |
+| [3](#buoc-3) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Duyệt phiếu xuất trả | Phiếu chuyển Xã đã duyệt / Đã duyệt hoặc Từ chối; tỉnh duyệt thì hàng đã rời kho điểm bán |
+| [4](#buoc-4) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xác nhận đợt trả nhà cung cấp | Đợt chuyển Chờ đối soát hoá đơn hoặc NCC từ chối — chờ xử lý |
+| [5](#buoc-5) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Xuất hoá đơn cho hàng trả lại NCC | Đợt trả có HĐ đã chốt; công nợ NCC giảm; bút toán được sinh |
+| [6](#buoc-6) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Đối soát hoá đơn trả hàng và gửi kế toán | Hoá đơn Đã gửi kế toán, nằm trong bảng kê chờ kế toán duyệt |
+| [7](#buoc-7) | Cấp trên: Bưu điện tỉnh/xã, Tổng công ty | Kế toán duyệt bảng kê hoá đơn trả hàng | Duyệt: HĐ Kế toán đã duyệt, bút toán được ghi; phiếu quy trình mới không trừ nợ NCC lần hai |
 
 ## Chi tiết từng bước
 
-### Bước 1. Nhập kho { #buoc-1 }
+### Bước 1. Tạo phiếu xuất trả { #buoc-1 }
 
-<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên kho điểm bán</span>
+<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên điểm bán</span>
 
-**Mục đích:** Lập phiếu nhập kho và hoàn tất để tăng tồn, cập nhật giá vốn
+**Mục đích:** Điểm bán lập phiếu xuất trả, chọn hàng cần trả theo phiếu nhập, mã SP, mã lô hoặc serial
 
-**Cần có trước:** Có quyền nhập kho; sản phẩm không bị khoá kho
+**Cần có trước:** Đã đăng nhập cấp điểm bán; hàng cần trả có trong kho
 
-**Kết quả:** Tồn kho tăng; giá vốn được cập nhật; phiếu nhập ghi sổ
-
-!!! warning "Lưu ý"
-
-    - Sản phẩm giá tiêu chuẩn: giá nhập ép theo giá đã khai báo; chưa khai báo thì chặn
-    - Sản phẩm đích danh: bắt buộc đủ serial
-    - Sản phẩm bị khoá kho: chặn nhập
-
-**Xem cách làm chi tiết:** [Lập phiếu nhập kho](../04-3-nhap-xuat-chuyen-kho/lap-phieu-nhap-kho.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 2. Chuyển kho { #buoc-2 }
-
-<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên kho, cán bộ quản lý</span>
-
-**Mục đích:** Điều chuyển hàng giữa hai kho theo chế độ hàng đi đường hoặc không đi đường
-
-**Cần có trước:** Có quyền chuyển kho; hàng còn tồn khả dụng
-
-**Kết quả:** Hàng được điều chuyển; tồn hai kho cập nhật đúng; phiếu ở trạng thái Đã nhận
+**Kết quả:** Phiếu ở trạng thái Chờ duyệt hoặc Nháp; tồn kho chưa thay đổi
 
 !!! warning "Lưu ý"
 
-    - Chuyển kho luôn chặn khi vượt tồn khả dụng, kể cả khi cho bán âm
-    - Chuyển kho tỉnh–tỉnh sinh công nợ nội bộ
-    - Có thể nhập nhiều phiếu chuyển kho cùng lúc bằng Excel
+    - SL trả vượt SL khả dụng → chặn lưu
+    - Hàng serial: số serial khác SL → chặn
+    - Hàng quá hạn trả theo hợp đồng NCC → chặn
 
-**Xem cách làm chi tiết:** [Lập phiếu chuyển kho](../04-3-nhap-xuat-chuyen-kho/lap-phieu-chuyen-kho.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Lập phiếu xuất trả nhà cung cấp](../14-1-lap-va-duyet-phieu-xuat-tra/tao-phieu-xuat-tra.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 3. Xác nhận nhận hàng chuyển kho { #buoc-3 }
+### Bước 2. Cập nhật yêu cầu trả hàng { #buoc-2 }
 
-<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên kho tại điểm nhận</span>
+<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên điểm bán</span>
 
-**Mục đích:** Điểm nhận đối chiếu và xác nhận số lượng thực nhận, cập nhật tồn hai điểm
+**Mục đích:** Sửa lại phiếu Nháp hoặc Chờ duyệt: đổi hàng, lô, serial, SL, ghi chú; lưu nháp hoặc nộp phiếu
 
-**Cần có trước:** Phiếu chuyển kho ở trạng thái chờ xác nhận hoặc đang đi đường
+**Cần có trước:** Phiếu do chính điểm bán lập, đang ở trạng thái Nháp hoặc Chờ duyệt
 
-**Kết quả:** Tồn hai kho cập nhật; phiếu chuyển ở trạng thái Đã nhận
-
-!!! warning "Lưu ý"
-
-    - Số serial thực nhận phải bằng số lượng nhận
-    - Mã lô nhận trùng lô có sẵn: chọn gộp hoặc sửa mã lô; chặn gộp nếu khác ngày SX/HSD
-
-**Xem cách làm chi tiết:** [Xác nhận nhận hàng chuyển kho](../04-3-nhap-xuat-chuyen-kho/xac-nhan-nhan-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 4. Kiểm kho theo phiên { #buoc-4 }
-
-<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Nhân viên kiểm kho, cán bộ quản lý kho</span>
-
-**Mục đích:** Kiểm kê tồn thực tế tại kho: nhiều nhân viên đếm song song, chốt phiên gộp và cập nhật tồn
-
-**Cần có trước:** Có quyền kiểm kho; kho chưa có phiên đang mở
-
-**Kết quả:** Tồn kho khớp số kiểm đếm thực tế; phiếu tổng lưu kèm lý do và người thực hiện
+**Kết quả:** Phiếu cập nhật danh sách hàng và tổng tiền; Nháp hoặc Chờ duyệt tuỳ chọn
 
 !!! warning "Lưu ý"
 
-    - Mỗi kho chỉ có một phiên đang mở; mỗi nhân viên chỉ có một phiếu chưa chốt
-    - Lô hoặc serial kiểm trùng giữa hai phiếu: hệ thống chặn chốt phiên
-    - Dòng chênh lệch chưa có ghi chú: hệ thống chặn chốt
+    - Chặn sửa phiếu ngoài trạng thái Nháp/Chờ duyệt
+    - Chặn sửa phiếu của điểm bán khác
+    - Nộp phiếu khi chưa có SP → chặn
 
-**Xem cách làm chi tiết:** [Mở phiên kiểm kho và lập phiếu kiểm](../04-4-kiem-kho/mo-phien-kiem-kho.md) :material-play-circle:{ .vid-ico title="Có video" } · [Nhập số đếm theo sản phẩm, lô và serial](../04-4-kiem-kho/nhap-so-dem.md) :material-play-circle:{ .vid-ico title="Có video" } · [Nhập số đếm hàng loạt từ tệp Excel](../04-4-kiem-kho/nhap-so-dem-excel.md) :material-play-circle:{ .vid-ico title="Có video" } · [Điều hành phiên và chốt phiên kiểm kho](../04-4-kiem-kho/dieu-hanh-va-chot-phien.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Sửa và nộp phiếu xuất trả](../14-1-lap-va-duyet-phieu-xuat-tra/sua-va-nop-phieu.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 5. Xử lý chênh lệch kiểm kê { #buoc-5 }
+### Bước 3. Duyệt phiếu xuất trả { #buoc-3 }
 
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên quản lý cấp trên</span>
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Cán bộ bưu điện xã / Cán bộ bưu điện tỉnh / Cán bộ tổng công ty</span>
 
-**Mục đích:** Gán lý do xử lý cho từng dòng chênh lệch kiểm kê và kết chuyển sang tài khoản cuối cùng
+**Mục đích:** Cấp trên duyệt hoặc từ chối phiếu, có thể giảm SL hoặc bỏ serial
 
-**Cần có trước:** Phiếu kiểm kê đã duyệt, chênh lệch đã treo vào tài khoản chờ xử lý; danh mục lý do xử lý đã thiết lập
+**Cần có trước:** Phiếu ở đúng trạng thái chờ duyệt tương ứng cấp; người dùng đúng phạm vi
 
-**Kết quả:** Tài khoản chờ xử lý tất toán; giá trị chênh lệch ghi nhận vào tài khoản xử lý cuối cùng; phiếu đánh dấu đã kết chuyển
-
-!!! warning "Lưu ý"
-
-    - Dòng chưa gán lý do → hệ thống chặn kết chuyển
-    - Phiếu đã kết chuyển không cho thực hiện lần hai
-    - Dòng hàng ký gửi bỏ qua vì hàng thuộc nhà cung cấp
-
-**Xem cách làm chi tiết:** [Điều hành phiên và chốt phiên kiểm kho](../04-4-kiem-kho/dieu-hanh-va-chot-phien.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 6. Theo dõi cảnh báo tồn kho { #buoc-6 }
-
-<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Cán bộ quản lý, nhân viên kho</span>
-
-**Mục đích:** Theo dõi các nhóm cảnh báo tồn kho và thực hiện hành động khắc phục
-
-**Cần có trước:** Đã có cấu hình định mức tồn hoặc ngưỡng cảnh báo hạn sử dụng
-
-**Kết quả:** Danh sách cảnh báo hiển thị; hành động xử lý được thực hiện
+**Kết quả:** Phiếu chuyển Xã đã duyệt / Đã duyệt hoặc Từ chối; tỉnh duyệt thì hàng đã rời kho điểm bán
 
 !!! warning "Lưu ý"
 
-    - Nhóm Đã hết hạn: cho lập phiếu xuất huỷ
-    - Nhóm Sắp hết hạn: cho chuyển lô sang hàng xả kho
+    - Từ chối phải nhập lý do
+    - Chặn duyệt chéo phạm vi
+    - Phiếu điểm bán POS PLUS do Tổng công ty duyệt
 
-**Xem cách làm chi tiết:** [Theo dõi cảnh báo tồn kho](../04-1-canh-bao-ton-kho/theo-doi-canh-bao.md) :material-play-circle:{ .vid-ico title="Có video" } · [Cài đặt ngưỡng cảnh báo hạn sử dụng](../04-1-canh-bao-ton-kho/canh-bao-han-su-dung.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Duyệt phiếu xuất trả](../14-1-lap-va-duyet-phieu-xuat-tra/duyet-phieu.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 7. Chuyển lô sắp hết hạn sang hàng xả kho { #buoc-7 }
+### Bước 4. Xác nhận đợt trả nhà cung cấp { #buoc-4 }
 
-<span class="lane-chip lane-pos">Điểm bán</span> <span class="who">Cán bộ quản lý, nhân viên kho</span>
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Cán bộ bưu điện tỉnh / Cán bộ tổng công ty</span>
 
-**Mục đích:** Chuyển các lô sắp hết hạn sang danh sách hàng xả kho để đẩy nhanh tiêu thụ
+**Mục đích:** Ghi nhận NCC đã nhận hàng (nhập SL NCC nhận) hoặc NCC từ chối, xử lý phần bị từ chối
 
-**Cần có trước:** Có sản phẩm ở nhóm cảnh báo Sắp hết hạn; có quyền thao tác trong phạm vi điểm bán tương ứng
+**Cần có trước:** Phiếu đã phát sinh đợt trả ở trạng thái Chờ NCC xác nhận
 
-**Kết quả:** Thông báo 'Đã chuyển N lô sang Hàng xả kho (cập nhật M lô đã có)'; lô được đánh dấu đã chuyển xả trên danh sách cảnh báo
-
-!!! warning "Lưu ý"
-
-    - Lô đã chuyển trước đó bị vô hiệu hoá trên danh sách chọn
-    - Chuyển được một phần lô: trạng thái 'Đã chuyển một phần'
-    - Không còn lô để chuyển: 'Không có lô hàng nào để chuyển'
-
-**Xem cách làm chi tiết:** [Chuyển lô sắp hết hạn sang hàng xả kho](../04-5-quan-ly-ton-kho/chuyen-lo-sang-hang-xa-kho.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### Bước 8. Chốt tồn kho theo tháng { #buoc-8 }
-
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Cán bộ quản lý</span>
-
-**Mục đích:** Khoá kỳ kho theo tháng để chặn ghi lùi và tính báo cáo tồn
-
-**Cần có trước:** Có quyền chốt tồn kho; tháng cần chốt trong giới hạn cho phép
-
-**Kết quả:** Kỳ kho tháng đã chọn bị khoá; mọi phiếu thuộc tháng đó bị chặn
+**Kết quả:** Đợt chuyển Chờ đối soát hoá đơn hoặc NCC từ chối — chờ xử lý
 
 !!! warning "Lưu ý"
 
-    - Không chốt được tháng hiện tại hoặc tháng tương lai
-    - Sau khi chốt, không thể mở lại
+    - NCC không nhận: bấm 'NCC từ chối', nhập lý do
+    - Phần bị từ chối: chọn Huỷ hàng hoặc Giữ lại trong kho; công nợ được đảo lại
 
-**Xem cách làm chi tiết:** [Chốt tồn kho theo tháng](../04-5-quan-ly-ton-kho/chot-ton-kho.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Theo dõi đợt trả và xử lý khi nhà cung cấp từ chối](../14-2-gom-tach-va-xu-ly-hang-tra/theo-doi-dot-tra.md) :material-play-circle:{ .vid-ico title="Có video" }
 
-### Bước 9. Chốt và xem báo cáo trị giá tồn kho { #buoc-9 }
+### Bước 5. Xuất hoá đơn cho hàng trả lại NCC { #buoc-5 }
 
-<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Nhân viên kế toán, Nhân viên quản lý cấp trên</span>
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán bưu điện tỉnh / Kế toán tổng công ty</span>
 
-**Mục đích:** Chốt trị giá tồn kho theo tháng và xem tổng hợp cùng chi tiết theo sản phẩm
+**Mục đích:** Kế toán ghi nhận chứng từ thuế: tiếp nhận HĐ điều chỉnh giảm của NCC hoặc tự phát hành HĐ xuất trả; đối soát chéo; chốt chứng từ ghi giảm công nợ
 
-**Cần có trước:** Đã đăng nhập và có quyền chốt hoặc xem báo cáo tồn kho
+**Cần có trước:** Đợt trả đã phát sinh; người dùng là kế toán cấp tỉnh/TCT
 
-**Kết quả:** Snapshot trị giá tồn kho được lưu; có thể xuất file
+**Kết quả:** Đợt trả có HĐ đã chốt; công nợ NCC giảm; bút toán được sinh
 
 !!! warning "Lưu ý"
 
-    - Điểm bán đang chốt sẽ bị chặn chốt trùng
-    - Chốt thất bại ghi trạng thái Lỗi, cho chốt lại
-    - Chưa nạp số dư sổ cái thì cột số dư hiển thị 0
+    - HĐ trùng (MST + ký hiệu + số) → chặn tiếp nhận
+    - Chỉ nhận HĐ điều chỉnh giảm; tăng hoặc không đổi → chặn
+    - Lệch → khoá nút chốt; sửa phiếu trả hoặc NCC phát hành lại HĐ
 
-**Xem cách làm chi tiết:** [Chốt trị giá tồn kho theo tháng](../29-bao-cao/chot-tri-gia-ton-kho.md) :material-play-circle:{ .vid-ico title="Có video" } · [Tra cứu trị giá tồn kho và đối soát với sổ cái](../29-bao-cao/tra-cuu-tri-gia-ton-kho.md) :material-play-circle:{ .vid-ico title="Có video" }
+**Xem cách làm chi tiết:** [Tiếp nhận hoá đơn điều chỉnh giảm của nhà cung cấp](../14-3-hoa-don-hang-tra-lai/tiep-nhan-hoa-don-ncc.md) :material-play-circle:{ .vid-ico title="Có video" } · [Đối soát hoá đơn trả hàng, duyệt và gửi kế toán](../14-3-hoa-don-hang-tra-lai/doi-soat-va-chot-chung-tu.md) :material-play-circle:{ .vid-ico title="Có video" } · [Xử lý khi đối soát lệch hoặc chưa xác định được tính chất điều chỉnh](../14-3-hoa-don-hang-tra-lai/xu-ly-khi-lech-hoac-chua-ro.md) :material-play-circle:{ .vid-ico title="Có video" } · [Phát hành hoá đơn xuất trả hàng](../14-3-hoa-don-hang-tra-lai/phat-hanh-hoa-don-xuat-tra.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 6. Đối soát hoá đơn trả hàng và gửi kế toán { #buoc-6 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Cán bộ đối soát (Bưu điện tỉnh / TCT)</span>
+
+**Mục đích:** Kiểm HĐ điều chỉnh giảm khớp với phiếu xuất trả, duyệt rồi gửi kế toán thành bảng kê
+
+**Cần có trước:** Đợt trả đã có hoá đơn; người dùng có quyền đối soát
+
+**Kết quả:** Hoá đơn Đã gửi kế toán, nằm trong bảng kê chờ kế toán duyệt
+
+!!! warning "Lưu ý"
+
+    - HĐ lệch: không duyệt được
+    - HĐ của nhiều đơn vị lưu trữ: gửi từng nhóm
+    - Duyệt nhầm: Huỷ duyệt
+
+**Xem cách làm chi tiết:** [Đối soát hoá đơn trả hàng, duyệt và gửi kế toán](../14-3-hoa-don-hang-tra-lai/doi-soat-va-chot-chung-tu.md) :material-play-circle:{ .vid-ico title="Có video" }
+
+### Bước 7. Kế toán duyệt bảng kê hoá đơn trả hàng { #buoc-7 }
+
+<span class="lane-chip lane-ct">Cấp trên: Bưu điện tỉnh/xã, Tổng công ty</span> <span class="who">Kế toán</span>
+
+**Mục đích:** Kế toán duyệt hoặc trả lại bảng kê; duyệt thì ghi bút toán hạch toán
+
+**Cần có trước:** Có bảng kê Chờ kế toán; người dùng có quyền duyệt trả hàng NCC
+
+**Kết quả:** Duyệt: HĐ Kế toán đã duyệt, bút toán được ghi; phiếu quy trình mới không trừ nợ NCC lần hai
+
+!!! warning "Lưu ý"
+
+    - Trả lại: HĐ về Kiểm tra lại
+
+**Xem cách làm chi tiết:** [Kế toán duyệt bảng kê hoá đơn trả hàng](../14-3-hoa-don-hang-tra-lai/ke-toan-duyet.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 
 ## Tự kiểm tra

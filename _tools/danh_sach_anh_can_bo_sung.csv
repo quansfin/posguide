@@ -896,14 +896,9 @@ docs/18-3-thanh-toan-va-bien-lai/img/,hd_16_phuong_thuc_da_pt.png,Phương thứ
 docs/18-3-thanh-toan-va-bien-lai/img/,hd_17_o_chia_tien.png,Các ô nhập số tiền theo từng phương thức trong khối Thanh toán đa phương thức được khoanh,thu-da-phuong-thuc,x
 docs/18-3-thanh-toan-va-bien-lai/img/,hd_18_dong_tong_da_pt.png,Dòng tổng ở cuối khối đa phương thức được khoanh,thu-da-phuong-thuc,x
 docs/18-3-thanh-toan-va-bien-lai/img/,hd_09_nut_xac_nhan_thanh_toan.png,Nút Xác nhận thanh toán ở chân màn hình được khoanh,thu-da-phuong-thuc,x
-docs/18-3-thanh-toan-va-bien-lai/img/,hd_19_hinh_thuc_tra_gop.png,Hình thức Trả góp ở cột trái màn hình Thanh toán được khoanh,thu-mot-phan-ghi-no,x
-docs/18-3-thanh-toan-va-bien-lai/img/,hd_20_o_so_tien_tra_gop.png,Ô Nhập số tiền trả góp và dòng Nợ sau thanh toán được khoanh,thu-mot-phan-ghi-no,x
-docs/18-3-thanh-toan-va-bien-lai/img/,hd_09_nut_xac_nhan_thanh_toan.png,Nút Xác nhận thanh toán ở chân màn hình được khoanh,thu-mot-phan-ghi-no,x
 docs/18-3-thanh-toan-va-bien-lai/img/,hd_21_nut_dat_hang_truoc.png,Nút Đặt hàng trước ở khối tiền cuối cột bên phải được khoanh,luu-don-nhap,x
 docs/18-3-thanh-toan-va-bien-lai/img/,hd_22_the_don_nhap.png,Thẻ thống kê Đặt hàng trước trên màn hình Quản lý đơn hàng được khoanh,luu-don-nhap,x
 docs/18-3-thanh-toan-va-bien-lai/img/,hd_23_nut_cap_nhat_don_nhap.png,Nút Cập nhật ở góc trên bên phải màn hình chi tiết đơn đặt hàng trước được khoanh,luu-don-nhap,x
-docs/18-3-thanh-toan-va-bien-lai/img/,hd_24_nut_thanh_toan_sau.png,Nút Thanh toán sau ở khối tiền cuối cột bên phải được khoanh,thanh-toan-sau,x
-docs/18-3-thanh-toan-va-bien-lai/img/,hd_25_don_con_no_tren_danh_sach.png,Danh sách đơn hàng với cột Số tiền còn nợ của đơn vừa ghi nợ,thanh-toan-sau,x
 docs/18-4-quan-ly-don-hang/img/,hd_02_danh_sach_mac_dinh.png,Màn hình Quản lý đơn hàng với danh sách đơn trong ngày,tra-cuu-don-hang,x
 docs/18-4-quan-ly-don-hang/img/,hd_03_o_khoang_thoi_gian.png,Ô chọn khoảng thời gian trên hàng bộ lọc được khoanh,tra-cuu-don-hang,x
 docs/18-4-quan-ly-don-hang/img/,hd_04_o_trang_thai_don.png,Ô chọn trạng thái đơn trên hàng bộ lọc được khoanh,tra-cuu-don-hang,x
@@ -915,8 +910,6 @@ docs/18-4-quan-ly-don-hang/img/,hd_09_menu_thao_tac.png,Menu Thao tác trên m�
 docs/18-4-quan-ly-don-hang/img/,hd_10_thong_tin_chung.png,Khối Thông tin chung của màn hình chi tiết đơn hàng,xem-chi-tiet-don,x
 docs/18-4-quan-ly-don-hang/img/,hd_11_lich_su_thanh_toan.png,Khối Lịch sử thanh toán và Nhật ký giao dịch của đơn hàng,xem-chi-tiet-don,x
 docs/18-4-quan-ly-don-hang/img/,hd_12_san_pham_don_goc.png,Khối Sản phẩm đơn gốc với bảng hàng hoá của đơn,xem-chi-tiet-don,x
-docs/18-4-quan-ly-don-hang/img/,hd_13_nut_cap_nhat_thanh_toan.png,Nút + Cập nhật thanh toán ở khối Lịch sử thanh toán được khoanh,ghi-nhan-them-tien,x
-docs/18-4-quan-ly-don-hang/img/,hd_10_thong_tin_chung.png,Khối Thông tin chung với dòng Đã thanh toán và Còn nợ,ghi-nhan-them-tien,x
 docs/18-4-quan-ly-don-hang/img/,hd_14_nut_in_nhiet.png,Nút In nhiệt ở góc trên bên phải màn hình chi tiết đơn được khoanh,in-bien-lai,x
 docs/18-4-quan-ly-don-hang/img/,hd_15_danh_sach_kieu_in.png,Danh sách kiểu in mở ra từ mũi tên bên cạnh nút In nhiệt,in-bien-lai,x
 docs/18-4-quan-ly-don-hang/img/,hd_16_chi_tiet_don_nhap.png,"Màn hình chi tiết đơn đặt hàng trước với ba nút Cập nhật, In nhiệt và Xóa",cap-nhat-xoa-don-nhap,x
@@ -986,12 +979,6 @@ docs/19-quan-ly-khach-hang/img/,hd_25_tab_vi_diem.png,Tab Ví điểm trên màn
 docs/19-quan-ly-khach-hang/img/,hd_26_vi_diem_bo_loc.png,Hai ô lọc Hình thức và Phân loại phía trên bảng lịch sử tích điểm,xem-vi-diem,x
 docs/19-quan-ly-khach-hang/img/,hd_27_tab_san_pham_da_mua.png,Tab Sản phẩm đã mua trên màn hình chi tiết khách hàng,xem-san-pham-da-mua,x
 docs/19-quan-ly-khach-hang/img/,hd_28_bang_san_pham_da_mua.png,Bảng sản phẩm khách hàng đã mua,xem-san-pham-da-mua,x
-docs/19-quan-ly-khach-hang/img/,hd_29_tab_cong_no.png,Tab Công nợ khách hàng trên màn hình chi tiết,theo-doi-cong-no,x
-docs/19-quan-ly-khach-hang/img/,hd_30_cong_no_the_tong_hop.png,Bốn thẻ tổng hợp công nợ và danh sách đơn còn nợ,theo-doi-cong-no,x
-docs/19-quan-ly-khach-hang/img/,hd_31_nut_thanh_toan.png,Nút Thanh toán trên tab Công nợ khách hàng,theo-doi-cong-no,x
-docs/19-quan-ly-khach-hang/img/,hd_32_man_hinh_thanh_toan_no.png,Màn hình Thanh toán nợ khách hàng,theo-doi-cong-no,x
-docs/19-quan-ly-khach-hang/img/,hd_33_thanh_toan_cac_o_can_nhap.png,Các ô cần nhập và bảng chọn phiếu được thanh toán,theo-doi-cong-no,x
-docs/19-quan-ly-khach-hang/img/,hd_34_nut_luu_phieu_thanh_toan.png,Nút Lưu ở góc trên bên phải màn hình thanh toán nợ,theo-doi-cong-no,x
 docs/19-quan-ly-khach-hang/img/,hd_35_nut_nhap_excel.png,Nút Nhập Excel ở góc trên bên phải màn hình danh sách,nhap-khach-hang-tu-excel,x
 docs/19-quan-ly-khach-hang/img/,hd_36_man_hinh_nhap_excel.png,Màn hình Nhập khách hàng từ file excel,nhap-khach-hang-tu-excel,x
 docs/19-quan-ly-khach-hang/img/,hd_37_nhap_excel_cac_thao_tac.png,"Nút Tải về file mẫu, vùng chọn tệp và ô Dừng lại khi có lỗi",nhap-khach-hang-tu-excel,x
@@ -1055,30 +1042,6 @@ docs/23-cong-no-diem-ban-tinh/img/,hd_100_chung_tu.png,"Thẻ Chứng từ thu, 
 docs/23-cong-no-diem-ban-tinh/img/,hd_101_in_chung_tu.png,Nút In chứng từ,chung-tu-thu-nop,x
 docs/23-cong-no-diem-ban-tinh/img/,hd_110_bao_cao.png,Thẻ Báo cáo công nợ nộp tiền,bao-cao,x
 docs/23-cong-no-diem-ban-tinh/img/,hd_111_chenh_lech_don_vi.png,Thẻ Chênh lệch theo đơn vị,bao-cao,x
-docs/24-cong-no-nhan-vien/img/,hd_00_menu.png,"Menu Đối soát, công nợ với mục Công nợ nhân viên",tra-cuu-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_01_man_hinh_chinh.png,"Màn hình Công nợ nhân viên, thẻ Công nợ theo đơn hàng",tra-cuu-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_02_chon_diem_ban.png,Ô chọn điểm bán được khoanh,tra-cuu-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_03_chon_khoang_ngay.png,Ô chọn khoảng ngày được khoanh,tra-cuu-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_04_o_tim_kiem.png,Ô tìm kiếm tên và số điện thoại nhân viên được khoanh,tra-cuu-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_05_tong_cong_no.png,Dòng Tổng công nợ được khoanh,tra-cuu-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_06_nut_chi_tiet_don_hang.png,Nút Chi tiết ở cột Hành động được khoanh,tra-cuu-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_01_man_hinh_chinh.png,"Màn hình Công nợ nhân viên, thẻ Công nợ theo đơn hàng",xuat-danh-sach-ra-excel,x
-docs/24-cong-no-nhan-vien/img/,hd_07_nut_xuat_excel.png,Nút Xuất Excel được khoanh,xuat-danh-sach-ra-excel,x
-docs/24-cong-no-nhan-vien/img/,hd_08_ngan_xuat_excel.png,Màn hình Xuất Excel,xuat-danh-sach-ra-excel,x
-docs/24-cong-no-nhan-vien/img/,hd_06_nut_chi_tiet_don_hang.png,Nút Chi tiết ở cột Hành động được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_09_chi_tiet_don_hang.png,Thẻ Công nợ nhân viên trong hồ sơ nhân viên,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_10_chon_cua_hang.png,Ô chọn cửa hàng được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_11_chon_khoang_ngay_nv.png,Ô chọn khoảng ngày được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_12_tim_kiem_khach.png,Ô tìm kiếm theo tên khách hàng hoặc mã đơn được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_13_chon_trang_thai.png,Ô chọn trạng thái được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_14_mo_rong_dong.png,Dòng phiếu đã bung ra lịch sử thu tiền,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_15_ma_phieu.png,Mã phiếu dạng liên kết được khoanh,xem-chi-tiet-cong-no-theo-don-hang,x
-docs/24-cong-no-nhan-vien/img/,hd_16_nut_thanh_toan_khach.png,Nút Thanh toán trên dòng phiếu được khoanh,ghi-nhan-tien-khach-tra,x
-docs/24-cong-no-nhan-vien/img/,hd_17_man_hinh_thanh_toan_khach.png,Màn hình Thanh toán nợ khách hàng,ghi-nhan-tien-khach-tra,x
-docs/24-cong-no-nhan-vien/img/,hd_18_thu_tu_phieu_no.png,Ô chọn thứ tự phiếu nợ được khoanh,ghi-nhan-tien-khach-tra,x
-docs/24-cong-no-nhan-vien/img/,hd_19_so_tien_thanh_toan_khach.png,Ô nhập số tiền ở cột Thanh toán được khoanh,ghi-nhan-tien-khach-tra,x
-docs/24-cong-no-nhan-vien/img/,hd_20_phuong_thuc_va_quy.png,Ô Phương thức thanh toán và ô Quỹ thu được khoanh,ghi-nhan-tien-khach-tra,x
-docs/24-cong-no-nhan-vien/img/,hd_21_nut_luu_khach.png,Nút Lưu được khoanh,ghi-nhan-tien-khach-tra,x
 docs/24-cong-no-nhan-vien/img/,hd_36_nut_the_cua_hang.png,Thẻ Công nợ với cửa hàng được khoanh,tra-cuu-cong-no-voi-cua-hang,x
 docs/24-cong-no-nhan-vien/img/,hd_23_tim_kiem_cua_hang.png,Ô tìm kiếm tên và số điện thoại nhân viên được khoanh,tra-cuu-cong-no-voi-cua-hang,x
 docs/24-cong-no-nhan-vien/img/,hd_24_trang_thai_tra_no.png,Ô chọn trạng thái trả nợ được khoanh,tra-cuu-cong-no-voi-cua-hang,x
@@ -1336,29 +1299,6 @@ docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_14_json_hai_ben.png,Toàn văn dữ 
 docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_15_json_khong_co_truoc.png,Cột Trước thay đổi ghi không có dữ liệu ở một bản ghi thêm mới,doi-chieu-toan-van,x
 docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_16_nhat_ky_trang_chu.png,Khối Nhật ký thao tác gần đây ở Trang chủ,theo-doi-o-trang-chu,x
 docs/33-lich-su-thao-tac-nguoi-dung/img/,hd_17_nut_xem_tat_ca.png,Nút Xem tất cả ở góc trên bên phải khối Nhật ký thao tác gần đây được khoanh,theo-doi-o-trang-chu,x
-docs/34-cong-no-khach-hang/img/,hd_00_menu.png,"Menu Đối soát, công nợ với mục Công nợ khách hàng",tra-cuu-cong-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_02_nam_the_tong.png,Năm thẻ chỉ tiêu tổng hợp phía trên bảng được khoanh,tra-cuu-cong-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_03_o_tim_kiem.png,Ô tìm kiếm theo tên hoặc số điện thoại khách hàng được khoanh,tra-cuu-cong-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_04_chon_diem_ban.png,Ô chọn điểm bán hoặc kho được khoanh,tra-cuu-cong-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_05_chon_ky.png,Ô chọn kỳ xem được khoanh,tra-cuu-cong-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_07_khach_vang_lai.png,Dòng Khách vãng lai trong bảng danh sách được khoanh,tra-cuu-cong-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_06_nut_chi_tiet.png,Nút Chi tiết ở cột Thao tác được khoanh,tra-cuu-cong-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_08_the_cong_no.png,Thẻ Công nợ khách hàng trong hồ sơ khách hàng,cong-no-chi-tiet-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_09_bon_the_tong.png,Bốn thẻ chỉ tiêu của riêng khách hàng được khoanh,cong-no-chi-tiet-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_10_chon_ky_khach.png,Ô chọn kỳ trên thẻ Công nợ khách hàng được khoanh,cong-no-chi-tiet-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_11_ma_don_hang.png,Mã đơn hàng trong cột Mã phiếu / mã đơn được khoanh,cong-no-chi-tiet-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_12_ma_phieu_cong_no.png,Mã phiếu ghi nợ trong bảng được khoanh,xem-chi-tiet-phieu-cong-no,x
-docs/34-cong-no-khach-hang/img/,hd_13_chi_tiet_phieu.png,Màn hình chi tiết phiếu ghi nợ,xem-chi-tiet-phieu-cong-no,x
-docs/34-cong-no-khach-hang/img/,hd_14_nut_thanh_toan.png,Nút Thanh toán trên thẻ Công nợ khách hàng được khoanh,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_15_man_hinh_lap_phieu.png,Màn hình lập phiếu thanh toán nợ khách hàng,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_16_so_tien_thanh_toan.png,Ô Số tiền thanh toán được khoanh,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_17_phan_bo_tu_dong.png,"Bảng danh sách phiếu được thanh toán sau khi hệ thống chia tiền, được khoanh",thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_18_chon_phieu.png,Ô chọn ở đầu dòng trong bảng danh sách phiếu được khoanh,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_19_phuong_thuc_thanh_toan.png,Ô Phương thức thanh toán được khoanh,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_20_quy_thu.png,Ô Quỹ thu được khoanh,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_21_ghi_chu_va_anh.png,Ô Ghi chú và nút Thêm ảnh được khoanh,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_22_nut_luu.png,Nút Lưu ở góc trên bên phải được khoanh,thu-hoi-no-khach-hang,x
-docs/34-cong-no-khach-hang/img/,hd_23_tai_khoan_ngan_hang.png,"Ô Tài khoản hiện ra khi chọn phương thức Chuyển khoản, được khoanh",thu-hoi-no-khach-hang,x
 docs/35-tach-gop-don-vi/img/,hd_01_danh_sach.png,Danh sách quyết định tách / gộp với đủ các trạng thái,tra-cuu-quyet-dinh,x
 docs/35-tach-gop-don-vi/img/,hd_02_bo_loc.png,"Ô tìm kiếm, ô Loại quyết định và khoảng ngày hiệu lực được khoanh",tra-cuu-quyet-dinh,x
 docs/35-tach-gop-don-vi/img/,hd_11_chi_tiet.png,Màn hình chi tiết một quyết định đang chờ duyệt,tra-cuu-quyet-dinh,x

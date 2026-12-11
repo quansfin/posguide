@@ -49,16 +49,13 @@ Danh sách các thao tác người dùng **Điểm bán** thực hiện, xếp t
 - [Thu bằng quét mã QR](../18-3-thanh-toan-va-bien-lai/thu-quet-qr.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Thu bằng điểm tích luỹ của khách](../18-3-thanh-toan-va-bien-lai/thu-bang-diem.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Thu bằng nhiều phương thức trong một đơn](../18-3-thanh-toan-va-bien-lai/thu-da-phuong-thuc.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Thu một phần và ghi nợ phần còn lại](../18-3-thanh-toan-va-bien-lai/thu-mot-phan-ghi-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Giữ đơn lại để xử lý sau bằng Đặt hàng trước](../18-3-thanh-toan-va-bien-lai/luu-don-nhap.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Tạo đơn theo hình thức thanh toán sau](../18-3-thanh-toan-va-bien-lai/thanh-toan-sau.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### 18.4. Quản lý đơn hàng
 
 - [Tra cứu và lọc danh sách đơn hàng](../18-4-quan-ly-don-hang/tra-cuu-don-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Đọc thẻ thống kê và xuất danh sách ra Excel](../18-4-quan-ly-don-hang/thong-ke-xuat-excel.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết một đơn hàng](../18-4-quan-ly-don-hang/xem-chi-tiet-don.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Ghi nhận thêm tiền khách trả cho đơn còn nợ](../18-4-quan-ly-don-hang/ghi-nhan-them-tien.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [In lại biên lai của một đơn đã bán](../18-4-quan-ly-don-hang/in-bien-lai.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Cập nhật hoặc xoá đơn đặt hàng trước](../18-4-quan-ly-don-hang/cap-nhat-xoa-don-nhap.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Phát hành hoá đơn điện tử cho đơn hàng](../18-4-quan-ly-don-hang/phat-hanh-hoa-don.md) :material-play-circle:{ .vid-ico title="Có video" }
@@ -85,7 +82,6 @@ Danh sách các thao tác người dùng **Điểm bán** thực hiện, xếp t
 - [Xem đơn hàng của khách hàng](../19-quan-ly-khach-hang/xem-don-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem ví điểm và lịch sử tích điểm của khách hàng](../19-quan-ly-khach-hang/xem-vi-diem.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem sản phẩm khách hàng đã mua](../19-quan-ly-khach-hang/xem-san-pham-da-mua.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Theo dõi và thu hồi công nợ khách hàng](../19-quan-ly-khach-hang/theo-doi-cong-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Nhập khách hàng từ tệp Excel](../19-quan-ly-khach-hang/nhap-khach-hang-tu-excel.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xuất danh sách khách hàng ra tệp Excel](../19-quan-ly-khach-hang/xuat-danh-sach-ra-excel.md) :material-play-circle:{ .vid-ico title="Có video" }
 
@@ -225,19 +221,8 @@ Danh sách các thao tác người dùng **Điểm bán** thực hiện, xếp t
 
 ### 24. Công nợ nhân viên
 
-- [Tra cứu công nợ theo đơn hàng của nhân viên](../24-cong-no-nhan-vien/tra-cuu-cong-no-theo-don-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Kết xuất danh sách công nợ ra tệp Excel](../24-cong-no-nhan-vien/xuat-danh-sach-ra-excel.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Xem chi tiết công nợ theo đơn hàng của một nhân viên](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-theo-don-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Ghi nhận tiền khách trả cho các phiếu còn nợ](../24-cong-no-nhan-vien/ghi-nhan-tien-khach-tra.md)
 - [Tra cứu công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-
-### 34. Công nợ khách hàng
-
-- [Tra cứu công nợ khách hàng của đơn vị](../34-cong-no-khach-hang/tra-cuu-cong-no-khach-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Xem công nợ chi tiết của một khách hàng](../34-cong-no-khach-hang/cong-no-chi-tiet-khach-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Xem lại chi tiết một phiếu công nợ](../34-cong-no-khach-hang/xem-chi-tiet-phieu-cong-no.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Lập phiếu thanh toán thu hồi nợ khách hàng](../34-cong-no-khach-hang/thu-hoi-no-khach-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### 26. Phiếu thu
 
