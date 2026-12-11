@@ -10,7 +10,7 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ??? question "Tại sao không thấy nút Thiết lập và Gắn nhân viên trên dòng Hub?"
 
-    Hub là điểm trung chuyển, không bán lẻ. , dòng Hub trong danh sách ẩn nút Thiết lập và Gắn nhân viên.
+    Hub là điểm trung chuyển, không bán lẻ. Dòng Hub trong danh sách ẩn nút Thiết lập và Gắn nhân viên.
 
 ??? question "Muốn tạm ngừng điểm bán nhưng hệ thống báo lỗi thì sao?"
 

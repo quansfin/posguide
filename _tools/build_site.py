@@ -504,7 +504,8 @@ HIST = re.compile(r'phiên bản \d|\bv\d+\.\d|(?:đã|bị) (?:loại )?bỏ\b[
 def clean_codes(s):
     if not isinstance(s, str):
         return s
-    s = re.sub(r'^\s*(?:Theo\s+)?' + _CODES + r'\s*[:,]\s*', '', s)
+    s = re.sub(r'(^\s*|[.!?;]\s+)(?:[Tt]heo\s+)?' + _CODES + r'\s*[:,]\s*(?P<n>\w?)',
+               lambda m: m.group(1).lstrip() + m.group("n").upper(), s)
     s = re.sub(r'\s*\(\s*' + _CODES + r'\s*\)', '', s)
     s = re.sub(r'\b(?:theo|xem)\s+' + _CODES, '', s, flags=re.I)
     s = re.sub(r'\s{2,}', ' ', s).strip()
