@@ -5,7 +5,7 @@ description: "Công nợ điểm bán – tỉnh – Chốt ngày và tra soát 
 
 # Chốt ngày và tra soát giao dịch tạm nộp
 
-<span class="doc-code">Hướng dẫn 23.3 · Công nợ điểm bán – tỉnh</span>
+<span class="doc-code">Hướng dẫn 23.7 · Công nợ điểm bán – tỉnh</span>
 
 | Thông tin | Nội dung |
 |---|---|

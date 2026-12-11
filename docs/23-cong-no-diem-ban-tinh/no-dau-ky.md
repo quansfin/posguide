@@ -5,7 +5,7 @@ description: "Công nợ điểm bán – tỉnh – Khai và duyệt nợ đầ
 
 # Khai và duyệt nợ đầu kỳ của điểm bán
 
-<span class="doc-code">Hướng dẫn 23.7 · Công nợ điểm bán – tỉnh</span>
+<span class="doc-code">Hướng dẫn 23.11 · Công nợ điểm bán – tỉnh</span>
 
 | Thông tin | Nội dung |
 |---|---|

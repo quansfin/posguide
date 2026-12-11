@@ -232,10 +232,18 @@ Danh sách các thao tác người dùng **Tổng công ty** thực hiện, xế
 
 ## Tiền, công nợ, hóa đơn và kế toán
 
+### 23. Công nợ điểm bán – tỉnh
+
+- [Theo dõi công nợ tiền mặt của nhân viên](../23-cong-no-diem-ban-tinh/theo-doi.md)
+- [Cấu hình chính sách thu nộp](../23-cong-no-diem-ban-tinh/chinh-sach.md)
+- [Báo cáo thu nộp theo nhân viên và cảnh báo nợ](../23-cong-no-diem-ban-tinh/bao-cao-thu-nop.md)
+- [Đối chiếu tiền mặt bán hàng với công nợ nhân viên](../23-cong-no-diem-ban-tinh/doi-chieu-tien-mat.md)
+
 ### 24. Công nợ nhân viên
 
 - [Tra cứu công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
+- [Ghi nhận nhân viên nộp tiền trả nợ cửa hàng](../24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### 25. Công nợ tỉnh – Tổng công ty
 

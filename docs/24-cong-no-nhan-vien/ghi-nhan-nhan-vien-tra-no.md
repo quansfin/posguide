@@ -1,17 +1,17 @@
 ---
-title: "Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng"
-description: "Công nợ nhân viên – Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng"
+title: "Ghi nhận nhân viên nộp tiền trả nợ cửa hàng"
+description: "Công nợ nhân viên – Ghi nhận nhân viên nộp tiền trả nợ cửa hàng"
 ---
 
-# Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng
+# Ghi nhận nhân viên nộp tiền trả nợ cửa hàng
 
 <span class="doc-code">Hướng dẫn 24.3 · Công nợ nhân viên</span>
 
 | Thông tin | Nội dung |
 |---|---|
-| **Khi nào dùng** | Khi nhân viên đã nộp tiền trả khoản nợ với cửa hàng (trả đủ hoặc một phần) mà khoản nợ chưa được hệ thống tự gạch. Nhân viên trả nợ theo một trong hai cách: **chuyển khoản vào tài khoản của điểm bán**, hoặc **nộp tiền mặt cho nhân viên thu gom** — hai bên ký chứng từ và chứng từ được đưa lên POS. |
-| **Trước khi bắt đầu** | Việc gạch nợ bằng tay do **kế toán Bưu điện xã** thực hiện. Bạn đang ở màn hình **Chi tiết công nợ nhân viên** (xem [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md)) và nhân viên còn ít nhất một khoản nợ chưa trả hết. Có sẵn chứng từ nộp tiền: giao dịch chuyển khoản vào tài khoản điểm bán, hoặc chứng từ nộp tiền mặt có chữ ký của nhân viên thu gom đã đưa lên POS. |
-| **Ai thực hiện** | [:material-home-city: Bưu điện xã](../vai-tro/buu-dien-xa.md){ .role-chip } |
+| **Khi nào dùng** | Khi nhân viên nộp tiền trả cho khoản nợ với cửa hàng, dù trả đủ hay trả một phần. |
+| **Trước khi bắt đầu** | Chỉ người dùng vai trò **cấp điểm bán**, tại đúng điểm bán của mình, mới thấy nút **Thanh toán**; cấp trên điểm bán chỉ xem. Bạn đang ở màn hình **Chi tiết công nợ nhân viên** (xem [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md)) và nhân viên còn ít nhất một khoản nợ chưa trả hết. Đếm sẵn số tiền nhân viên nộp và biết họ nộp bằng hình thức nào. |
+| **Ai thực hiện** | [:material-office-building: Tổng công ty](../vai-tro/tong-cong-ty.md){ .role-chip } [:material-city: Bưu điện tỉnh](../vai-tro/buu-dien-tinh.md){ .role-chip } [:material-home-city: Bưu điện xã](../vai-tro/buu-dien-xa.md){ .role-chip } [:material-storefront: Điểm bán](../vai-tro/diem-ban.md){ .role-chip } |
 
 <div class="admonition video"><p class="admonition-title">Video hướng dẫn</p><div class="video-box"><div class="video-wrap"><iframe src="https://drive.google.com/file/d/101ouNBnHXAXZKHG1oBacpAou5sD4_JeR/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video hướng dẫn"></iframe></div><p class="video-link"><a href="https://drive.google.com/file/d/101ouNBnHXAXZKHG1oBacpAou5sD4_JeR/view" target="_blank" rel="noopener">Mở video trên Google Drive (xem toàn màn hình / tải về)</a></p></div></div>
 
@@ -32,8 +32,8 @@ description: "Công nợ nhân viên – Gạch nợ khi nhân viên nộp tiề
     | Trường | Bắt buộc | Cách nhập |
     |---|---|---|
     | **Tổng số tiền thanh toán** | Có | Điền sẵn bằng tổng số còn nợ. Nhập lại nếu nhân viên chỉ trả một phần; hệ thống tự chia số này vào các khoản theo thứ tự cũ trước, mới sau. Không nhập vượt tổng còn nợ. |
-    | **Phương thức thanh toán** | Có | Chọn **Chuyển khoản** nếu nhân viên chuyển vào tài khoản điểm bán, **Tiền mặt** nếu nhân viên nộp cho nhân viên thu gom. Mặc định là **Tiền mặt**. |
-    | **Ghi chú** | Không | Ghi số, ngày của chứng từ nộp tiền (giao dịch chuyển khoản hoặc chứng từ thu gom) để hậu kiểm. |
+    | **Phương thức thanh toán** | Có | Chọn **Tiền mặt** hoặc **Chuyển khoản**. Mặc định là **Tiền mặt**. |
+    | **Ghi chú** | Không | Ghi lý do hoặc cách thức nhân viên nộp tiền. |
     | **Số tiền trả** | Có điều kiện | Cột cuối của bảng khoản nợ, điền sẵn số còn lại của từng khoản. Sửa được từng dòng, không vượt quá số ở cột **Còn lại**. Ít nhất một dòng phải lớn hơn 0 mới ghi nhận được. |
 
     *Bảng: Các trường của màn hình Thanh toán công nợ nhân viên*{ .tbl-cap }
@@ -60,11 +60,6 @@ Hệ thống báo **Thanh toán công nợ thành công**, đóng màn hình và
 
 !!! warning "Lưu ý"
 
-    Khoản nhân viên nộp có thể được **hệ thống tự gạch nợ**, sau đó kế toán hậu kiểm. Trước khi gạch tay, xem cột **Còn lại** để chắc khoản nợ chưa được tự gạch, tránh gạch hai lần.
-
-
-!!! warning "Lưu ý"
-
     Đây là thao tác **ghi nhận tiền đã thu thật**, không phải xoá nợ. Bấm **Thanh toán** rồi thì khoản nợ đã được giảm trong sổ; sửa lại phải nhờ bộ phận quản trị.
 
 
@@ -86,4 +81,4 @@ Hệ thống báo **Thanh toán công nợ thành công**, đóng màn hình và
 
 ---
 
-<p class="kw">Từ khóa tìm kiếm: nhân viên trả nợ, gạch nợ nhân viên, nộp tiền trả nợ, tài khoản điểm bán, nhân viên thu gom, hậu kiểm</p>
+<p class="kw">Từ khóa tìm kiếm: nhân viên trả nợ, thanh toán công nợ nhân viên, nộp tiền trả nợ, phân bổ tự động</p>

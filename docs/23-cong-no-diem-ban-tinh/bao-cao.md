@@ -5,7 +5,7 @@ description: "Công nợ điểm bán – tỉnh – Xem báo cáo công nợ n�
 
 # Xem báo cáo công nợ nộp tiền
 
-<span class="doc-code">Hướng dẫn 23.11 · Công nợ điểm bán – tỉnh</span>
+<span class="doc-code">Hướng dẫn 23.15 · Công nợ điểm bán – tỉnh</span>
 
 | Thông tin | Nội dung |
 |---|---|

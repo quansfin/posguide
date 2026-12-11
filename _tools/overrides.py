@@ -36,6 +36,12 @@ INLINE_BC = [
 
 # (thư mục nhóm, tên tệp) -> danh sách (chuỗi cũ, chuỗi mới); chuỗi cũ phải có trong nguồn
 REPLACE = {
+    # 11/12/2026: trang chuyến bàn giao tiền qua đơn vị vận chuyển đã bỏ (thu nộp theo nhân viên); nợ cũ vẫn xem được
+    ('hdsd23_cong_no_diem_ban_tinh', '090_no_don_vi_van_chuyen.md'): [
+        ('**Trước khi bắt đầu:** Đã có chuyến bàn giao được kiểm đếm với túi lệch (xem [[hdsd.cong_no_tinh.tinh_nhan_tien]]).',
+         '**Trước khi bắt đầu:** Đã có chuyến bàn giao tiền qua đơn vị vận chuyển được kiểm đếm với túi lệch. '
+         'Phiếu nộp tiền mới của nhân viên không dùng hình thức giao đơn vị vận chuyển — xem [[hdsd.cong_no_tinh.tn_lap_phieu_nop]].'),
+    ],
     # liên kết gãy trong nguồn: trang "hạch toán công nợ" không tồn tại; chọn dấu điều chỉnh nằm ở bước 7 trang đối soát chi tiết
     ('hdsd27_doi_soat_hoa_don', '030_xem_nhanh_hoa_don.md'): [
         ('khi hạch toán sẽ phải chọn dấu điều chỉnh bằng tay, xem [[hdsd.doi_soat_hd.hach_toan_cong_no]].',
@@ -87,53 +93,83 @@ REPLACE = {
         ('hoặc cuối ngày bạn phát hành gộp cho các đơn đã tích chọn xuất hoá đơn.',
          'hoặc cuối ngày bạn phát hành hàng loạt cho các đơn đã tích chọn xuất hoá đơn (mỗi đơn một hoá đơn).'),
     ],
-    # Góp ý 10/12/2026: luồng nhân viên trả nợ cửa hàng
-    ('hdsd24_cong_no_nhan_vien', '070_ghi_nhan_nhan_vien_tra_no.md'): [
-        ('tieu_de: Ghi nhận nhân viên nộp tiền trả nợ cửa hàng', 'tieu_de: Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng'),
-        ('vai_tro: [TONG_CONG_TY, BUU_DIEN_TINH, BUU_DIEN_XA, DIEM_BAN]', 'vai_tro: [BUU_DIEN_XA]'),
-        ('tu_khoa: [nhân viên trả nợ, thanh toán công nợ nhân viên, nộp tiền trả nợ, phân bổ tự động]',
-         'tu_khoa: [nhân viên trả nợ, gạch nợ nhân viên, nộp tiền trả nợ, tài khoản điểm bán, nhân viên thu gom, hậu kiểm]'),
-        ('**Khi nào dùng:** Khi nhân viên nộp tiền trả cho khoản nợ với cửa hàng, dù trả đủ hay trả một phần.',
-         '**Khi nào dùng:** Khi nhân viên đã nộp tiền trả khoản nợ với cửa hàng (trả đủ hoặc một phần) mà khoản nợ chưa được hệ thống tự gạch. '
-         'Nhân viên trả nợ theo một trong hai cách: **chuyển khoản vào tài khoản của điểm bán**, hoặc **nộp tiền mặt cho nhân viên thu gom** — '
-         'hai bên ký chứng từ và chứng từ được đưa lên POS.'),
-        ('**Trước khi bắt đầu:** Chỉ người dùng vai trò **cấp điểm bán**, tại đúng điểm bán của mình, mới thấy nút **Thanh toán**; cấp trên điểm bán chỉ xem. Bạn',
-         '**Trước khi bắt đầu:** Việc gạch nợ bằng tay do **kế toán Bưu điện xã** thực hiện. Bạn'),
-        ('Đếm sẵn số tiền nhân viên nộp và biết họ nộp bằng hình thức nào.',
-         'Có sẵn chứng từ nộp tiền: giao dịch chuyển khoản vào tài khoản điểm bán, hoặc chứng từ nộp tiền mặt có chữ ký của nhân viên thu gom đã đưa lên POS.'),
-        ('| **Phương thức thanh toán** | Có | Chọn **Tiền mặt** hoặc **Chuyển khoản**. Mặc định là **Tiền mặt**. |',
-         '| **Phương thức thanh toán** | Có | Chọn **Chuyển khoản** nếu nhân viên chuyển vào tài khoản điểm bán, **Tiền mặt** nếu nhân viên nộp cho nhân viên thu gom. Mặc định là **Tiền mặt**. |'),
-        ('| **Ghi chú** | Không | Ghi lý do hoặc cách thức nhân viên nộp tiền. |',
-         '| **Ghi chú** | Không | Ghi số, ngày của chứng từ nộp tiền (giao dịch chuyển khoản hoặc chứng từ thu gom) để hậu kiểm. |'),
-        ('> ⚠️ **Lưu ý:** Đây là thao tác **ghi nhận tiền đã thu thật**',
-         '> ⚠️ **Lưu ý:** Khoản nhân viên nộp có thể được **hệ thống tự gạch nợ**, sau đó kế toán hậu kiểm. '
-         'Trước khi gạch tay, xem cột **Còn lại** để chắc khoản nợ chưa được tự gạch, tránh gạch hai lần.\n\n'
-         '> ⚠️ **Lưu ý:** Đây là thao tác **ghi nhận tiền đã thu thật**'),
-    ],
 }
 
 
 # Đoạn giới thiệu chèn đầu trang nhóm (mã nhóm -> markdown)
 GROUP_INTRO = {
-    '24': '!!! info "Nhân viên trả nợ cửa hàng như thế nào?"\n\n'
-          '    1. **Chuyển khoản**: nhân viên chuyển tiền vào **tài khoản của điểm bán**.\n'
-          '    2. **Tiền mặt**: nhân viên nộp cho **nhân viên thu gom**; hai bên ký chứng từ, chứng từ được đưa lên POS.\n'
-          '    3. **Gạch nợ**: hệ thống tự gạch nợ (kế toán hậu kiểm sau), hoặc **kế toán Bưu điện xã** gạch nợ bằng tay — '
-          'xem [Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng](ghi-nhan-nhan-vien-tra-no.md).\n',
+    '24': '!!! info "Nhóm này là nợ hao hụt, hàng hỏng"\n\n'
+          '    Các trang dưới đây theo dõi khoản **nhân viên nợ cửa hàng do thiếu hụt khi kiểm kho hoặc hàng hỏng**. '
+          '**Tiền mặt bán hàng** nhân viên đang giữ được theo dõi riêng ở '
+          '[Theo dõi công nợ tiền mặt của nhân viên](../23-cong-no-diem-ban-tinh/theo-doi.md).\n',
+    '23': '!!! info "Tiền mặt bán hàng là công nợ của nhân viên"\n\n'
+          '    1. Tiền mặt bán trong ca là **công nợ của nhân viên trực ca**.\n'
+          '    2. Kết ca bàn giao cho ca sau: công nợ chuyển sang người nhận **theo số người nhận đếm được**.\n'
+          '    3. Nhân viên **lập phiếu nộp tiền** (nộp Thủ quỹ Bưu điện xã, chuyển khoản, hoặc nộp cho nhân viên thu tiền) – '
+          'Bưu điện xã/tỉnh **xác nhận** thì công nợ mới giảm.\n'
+          '    4. Tổng công ty, tỉnh, xã đặt **chính sách thu nộp** (xác nhận hay hậu kiểm, số ngày quá hạn, hạn mức nợ).\n',
 }
 
-# Hỏi đáp bổ sung (tên phân hệ trong digest -> [(hỏi, đáp)]), chèn đầu mục
-EXTRA_FAQ = {
-    'Công nợ nhân viên': [
-        ('Nhân viên trả nợ cửa hàng bằng cách nào?',
-         'Có hai cách: chuyển khoản vào tài khoản của điểm bán, hoặc nộp tiền mặt cho nhân viên thu gom (hai bên ký chứng từ, chứng từ được đưa lên POS).'),
-        ('Ai gạch nợ khi nhân viên đã nộp tiền?',
-         'Hệ thống tự gạch nợ và kế toán hậu kiểm sau. Trường hợp chưa được tự gạch thì kế toán Bưu điện xã gạch nợ bằng tay trên màn hình Chi tiết công nợ nhân viên.'),
-    ],
+# Hỏi đáp / câu kiểm tra bổ sung (tên phân hệ trong digest -> danh sách), chèn đầu mục
+EXTRA_FAQ, EXTRA_QUIZ = {}, {}
+# câu hỏi đáp / kiểm tra cũ mâu thuẫn nghiệp vụ hiện hành (regex trên toàn câu, theo tên phân hệ)
+DROP_BY_PH = {}
+DROP_QA = r'(?!x)x'   # 11/12/2026: bỏ quy tắc 10/12 (giữ nguyên nội dung nợ hao hụt)
+
+# ---------------------------------------------------------------- 11/12/2026: thu nộp tiền theo nhân viên
+# Nguồn: 01. Requirements/2026-12-11_kich-ban-test-thu-nop-theo-nhan-vien.md; dữ liệu chung với bộ Drive ở ~/daotao2/doituong/thunop.py
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.expanduser('~/daotao2/doituong'))
+import thunop as _tn
+
+_G23 = 'hdsd23_cong_no_diem_ban_tinh'
+SKIP |= {(_G23, '020_duyet_chenh_lech_ket.md'), (_G23, '040_phieu_nop_tien_mat.md'),
+         (_G23, '050_tinh_nhan_tien.md'), (_G23, '060_xac_nhan_phieu_tu_ghi.md')}
+_ROLE = {'POS': 'DIEM_BAN', 'TINH': 'BUU_DIEN_TINH', 'TCT': 'TONG_CONG_TY'}
+_PH23 = 'Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty'
+
+
+def _task(i, f, order, aud, slug, kw):
+    roles = [_ROLE[a] for a in ('TCT', 'TINH', 'POS') if a in aud]
+    if 'TINH' in aud and ('xã' in f['ai_lam'].lower()):
+        roles.insert(roles.index('BUU_DIEN_TINH') + 1, 'BUU_DIEN_XA')
+    steps = '\n\n'.join(f'{k}. {x}.' if not x.endswith('.') else f'{k}. {x}' for k, x in enumerate(f['buoc'], 1))
+    notes = '\n\n'.join(f'> ⚠️ **Lưu ý:** {x}.' for x in f.get('luu_y', []))
+    menu = f['menu'].replace(' > ', ' › ')
+    return (f"---\nid: hdsd.cong_no_tinh.tn_{slug}\ntieu_de: {f['ten']}\nvai_tro: [{', '.join(roles)}]\n"
+            f"tu_khoa: [{', '.join(kw)}]\nsrs_nguon: srs23_cong_no_diem_ban_tinh#{f['ma']}\nthu_tu: {order}\n---\n\n"
+            f"**Khi nào dùng:** {f['muc_dich']}.\n\n"
+            f"**Trước khi bắt đầu:** {f['dieu_kien']}. Mở **{menu}**. Người thực hiện: {f['ai_lam']}.\n\n"
+            f"**Các bước thực hiện:**\n\n{steps}\n\n**Kết quả:** {f['ket_qua']}.\n\n{notes}\n")
+
+
+_P = [  # (luồng, thứ tự hiển thị, slug, từ khoá)
+    (dict(_tn.NEW[0]), 12, 'theo_doi', ['công nợ nhân viên', 'sổ nợ nhân viên', 'tiền mặt đang giữ', 'nợ quá hạn']),
+    (dict(_tn.NEW[1]), 14, 'ket_ca', ['kết ca', 'bàn giao ca', 'số tiền bàn giao', 'nhân viên giữ lại', 'thừa két']),
+    (dict(_tn.NEW[2]), 15, 'nhan_ca', ['mở ca', 'nhận ca', 'đếm nhận', 'bàn giao ca']),
+    (dict(_tn.NEW[3]), 16, 'phan_bo', ['chênh lệch bàn giao ca', 'phân bổ', 'cửa hàng trưởng']),
+    (dict(_tn.REWRITE[1], ma='UC-01', aud=['POS']), 20, 'chenh_lech_ket', ['chênh lệch két', 'thừa két', 'nhân viên giữ lại', 'đếm lại']),
+    (dict(_tn.REWRITE[2], ma='UC-02', aud=['POS']), 40, 'lap_phieu_nop', ['phiếu nộp tiền', 'nộp tiền của tôi', 'nộp hộ', 'ảnh bằng chứng', 'nhân viên thu tiền']),
+    (dict(_tn.REWRITE[3], ma='UC-03', aud=['TINH']), 60, 'xac_nhan_phieu_nop', ['xác nhận phiếu nộp', 'từ chối phiếu nộp', 'huỷ gạch nợ', 'phiếu tự ghi']),
+    (dict(_tn.NEW[4]), 65, 'chinh_sach', ['chính sách thu nộp', 'hậu kiểm', 'số ngày quá hạn', 'hạn mức nợ']),
+    (dict(_tn.NEW[5]), 115, 'bao_cao_thu_nop', ['báo cáo thu nộp', 'còn phải nộp', 'cảnh báo nợ quá hạn', 'vượt hạn mức']),
+    (dict(_tn.NEW[6]), 116, 'doi_chieu_tien_mat', ['đối chiếu tiền mặt', 'nợ NV phát sinh', 'chênh tiền mặt']),
+]
+# (thư mục nhóm) -> {tên tệp ảo: nội dung}; số bước 9xx để không trùng video theo khoảng bước
+EXTRA_TASKS = {_G23: {f'{901 + i}_{slug}.md': _task(i, f, order, f.pop('aud', ['POS', 'TINH', 'TCT']), slug, kw)
+                      for i, (f, order, slug, kw) in enumerate(_P)}}
+
+# chèn thêm đoạn cuối trang (thư mục nhóm, tệp) -> markdown
+APPEND = {
+    ('hdsd03b_ca_lam_viec_nhan_vien', '040_chot_ca.md'):
+        '> 💡 **Mẹo:** Tiền thực tế bạn khai **thấp hơn** tiền dự kiến thì phần chênh là tiền bạn giữ lại và **vẫn là công nợ của bạn**, '
+        'không bị coi là thiếu két; khai **cao hơn** thì sinh phiếu thừa két chờ cửa hàng trưởng. Xem '
+        '[[hdsd.cong_no_tinh.tn_ket_ca]] và [[hdsd.cong_no_tinh.tn_lap_phieu_nop]].',
 }
 
-# Bỏ câu hỏi đáp/kiểm tra mâu thuẫn nghiệp vụ trên (chỉ cấp điểm bán mới thanh toán)
-DROP_QA = r'[Cc]hỉ người dùng cấp điểm bán[^.]{0,40}mới (?:thấy nút Thanh toán|thanh toán)|có thanh toán được công nợ cho nhân viên|không thấy nút Thanh toán trên chi tiết công nợ'
+EXTRA_FAQ[_PH23] = [(x['hoi'], x['dap']) for x in _tn.FAQ]
+EXTRA_QUIZ[_PH23] = _tn.CAU_HOI
+DROP_BY_PH[_PH23] = _tn.OLD
 
 
 def scrub_bc(text):
@@ -175,4 +211,6 @@ def apply(folder, fname, text):
         if old not in text:
             raise SystemExit(f'overrides: không thấy chuỗi cần thay trong {folder}/{fname}: {old[:70]}…')
         text = text.replace(old, new)
+    if (folder, fname) in APPEND:
+        text = text.rstrip() + '\n\n' + APPEND[(folder, fname)] + '\n'
     return scrub_bc(text)

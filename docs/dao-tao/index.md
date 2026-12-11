@@ -94,13 +94,13 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     [:octicons-arrow-right-24: Xem quy trình](quy-trinh-04.md)
 
--   :material-bank-transfer:{ .lg } <span class="code">05</span> **Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty**
+-   :material-bank-transfer:{ .lg } <span class="code">05</span> **Tiền bán hàng: nhân viên → điểm bán → Bưu điện xã/tỉnh → Tổng Công ty**
 
     ---
 
-    Cuối ca chốt két, điểm bán nộp tiền về quỹ và bàn giao tiền mặt, chốt ngày; Bưu điện tỉnh xác nhận tiền thực thu, đối soát, lập lệnh nộp tiền lên Tổng Công ty; hai cấp đối soát và quyết toán công nợ nội bộ.
+    Tiền mặt bán trong ca là công nợ của nhân viên trực ca: kết ca bàn giao cho ca sau theo số đếm nhận, nhân viên lập phiếu nộp tiền, Bưu điện xã/tỉnh xác nhận thì gạch nợ; điểm bán chốt ngày; Bưu điện tỉnh đối soát, lập lệnh nộp tiền lên Tổng Công ty; hai cấp đối soát và quyết toán công nợ nội bộ.
 
-    <span class="meta">12 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
+    <span class="meta">17 bước · Tổng công ty, Bưu điện tỉnh/xã, Điểm bán</span>
 
     [:octicons-arrow-right-24: Xem quy trình](quy-trinh-05.md)
 

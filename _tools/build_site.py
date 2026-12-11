@@ -105,12 +105,14 @@ for d in sorted(os.listdir(SRC)):
          'title': TITLES[code], 'tasks': [], 'videos': []}
     g['tdir'] = os.path.join(p, 'tasks') if os.path.isdir(os.path.join(p, 'tasks')) else p
     g['sdir'] = os.path.join(p, 'screenshots')
-    for f in os.listdir(g['tdir']):
+    virt = overrides.EXTRA_TASKS.get(d, {})
+    for f in sorted(os.listdir(g['tdir'])) + sorted(virt):
         if not f.endswith('.md'):
             continue
         if (d, f) in overrides.SKIP:
             continue
-        fm, body = parse_fm(overrides.apply(d, f, open(os.path.join(g['tdir'], f), encoding='utf-8').read()))
+        raw = virt[f] if f in virt else open(os.path.join(g['tdir'], f), encoding='utf-8').read()
+        fm, body = parse_fm(overrides.apply(d, f, raw))
         mm = re.match(r'(\d+)_(.+)\.md$', f)
         t = {'fm': fm, 'body': body, 'file': f, 'step': int(mm.group(1)),
              'slug': slugify(mm.group(2)), 'group': g, 'videos': []}
@@ -519,6 +521,9 @@ if DIGEST and os.path.isdir(DIGEST):
         items = [x for x in d.get('faq', []) if not TECH.search(json.dumps(x, ensure_ascii=False))
                  and not NO_TONG.search(json.dumps(x, ensure_ascii=False))
                  and not HIST.search(json.dumps(x, ensure_ascii=False))]
+        _drop = overrides.DROP_BY_PH.get(ph)
+        if _drop is not None:
+            items = [x for x in items if not _drop.search(json.dumps(x, ensure_ascii=False))]
         items = [{'hoi': h, 'dap': a} for h, a in overrides.EXTRA_FAQ.get(ph, [])] + items
         if items:
             faq += [f'## {ph}', '']
@@ -528,6 +533,9 @@ if DIGEST and os.path.isdir(DIGEST):
         qs = [x for x in d.get('cau_hoi', []) if not TECH.search(json.dumps(x, ensure_ascii=False))
                  and not NO_TONG.search(json.dumps(x, ensure_ascii=False))
                  and not HIST.search(json.dumps(x, ensure_ascii=False))]
+        if _drop is not None:
+            qs = [x for x in qs if not _drop.search(json.dumps(x, ensure_ascii=False))]
+        qs = overrides.EXTRA_QUIZ.get(ph, []) + qs
         if qs:
             quiz.append({'ph': ph, 'qs': [{'q': clean_codes(x['hoi']), 'o': [clean_codes(x.get(k, '')) for k in 'ABCD'],
                                           'a': 'ABCD'.index(x['dap_an'].strip()[0]), 'why': clean_codes(x.get('giai_thich', ''))}

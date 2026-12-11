@@ -19,7 +19,7 @@ hide:
 
 </div>
 
-<p class="stats"><b>52</b> nhóm chức năng · <b>342</b> hướng dẫn thao tác · <b>354</b> video</p>
+<p class="stats"><b>52</b> nhóm chức năng · <b>348</b> hướng dẫn thao tác · <b>354</b> video</p>
 
 ## Đào tạo
 
@@ -65,7 +65,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    262 hướng dẫn dành cho Tổng công ty.
+    267 hướng dẫn dành cho Tổng công ty.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/tong-cong-ty.md)
 
@@ -73,7 +73,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    256 hướng dẫn dành cho bưu điện tỉnh.
+    260 hướng dẫn dành cho bưu điện tỉnh.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/buu-dien-tinh.md)
 
@@ -81,7 +81,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    165 hướng dẫn dành cho bưu điện xã.
+    168 hướng dẫn dành cho bưu điện xã.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/buu-dien-xa.md)
 
@@ -89,7 +89,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    160 hướng dẫn dành cho điểm bán.
+    166 hướng dẫn dành cho điểm bán.
 
     [:octicons-arrow-right-24: Xem danh sách](vai-tro/diem-ban.md)
 
@@ -427,9 +427,9 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    Theo dõi tổng quan công nợ nộp tiền; Duyệt chênh lệch két cuối ca; Chốt ngày và tra soát giao dịch tạm nộp
+    Theo dõi tổng quan công nợ nộp tiền; Theo dõi công nợ tiền mặt của nhân viên; Kết ca và bàn giao tiền cho ca sau
 
-    <span class="meta">11 hướng dẫn · 9 có video</span>
+    <span class="meta">17 hướng dẫn · 6 có video</span>
 
     [:octicons-arrow-right-24: Xem hướng dẫn](23-cong-no-diem-ban-tinh/index.md)
 
@@ -437,7 +437,7 @@ Hướng dẫn từng thao tác trên màn hình, xếp theo vai trò và theo m
 
     ---
 
-    Tra cứu công nợ nhân viên với cửa hàng; Xem chi tiết công nợ nhân viên với cửa hàng; Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng
+    Tra cứu công nợ nhân viên với cửa hàng; Xem chi tiết công nợ nhân viên với cửa hàng; Ghi nhận nhân viên nộp tiền trả nợ cửa hàng
 
     <span class="meta">3 hướng dẫn · 3 có video</span>
 

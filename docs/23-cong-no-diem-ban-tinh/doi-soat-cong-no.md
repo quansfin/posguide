@@ -5,7 +5,7 @@ description: "Công nợ điểm bán – tỉnh – Đối soát công nợ bá
 
 # Đối soát công nợ bán hàng theo tháng
 
-<span class="doc-code">Hướng dẫn 23.8 · Công nợ điểm bán – tỉnh</span>
+<span class="doc-code">Hướng dẫn 23.12 · Công nợ điểm bán – tỉnh</span>
 
 | Thông tin | Nội dung |
 |---|---|

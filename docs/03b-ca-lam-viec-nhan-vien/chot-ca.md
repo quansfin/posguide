@@ -89,6 +89,11 @@ Ca chuyển sang trạng thái đã chốt, số liệu bị khoá lại và h�
     Chênh lệch bằng 0 hiện màu xanh và giải trình không bắt buộc. Thấy màu đỏ là biết ngay có lệch, không cần đọc kỹ con số.
 
 
+!!! tip "Mẹo"
+
+    Tiền thực tế bạn khai **thấp hơn** tiền dự kiến thì phần chênh là tiền bạn giữ lại và **vẫn là công nợ của bạn**, không bị coi là thiếu két; khai **cao hơn** thì sinh phiếu thừa két chờ cửa hàng trưởng. Xem [Kết ca và bàn giao tiền cho ca sau](../23-cong-no-diem-ban-tinh/ket-ca.md) và [Lập phiếu nộp tiền của nhân viên](../23-cong-no-diem-ban-tinh/lap-phieu-nop.md).
+
+
 
 ---
 

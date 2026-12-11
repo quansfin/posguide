@@ -240,19 +240,23 @@ Danh sách các thao tác người dùng **Bưu điện tỉnh** thực hiện, 
 ### 23. Công nợ điểm bán – tỉnh
 
 - [Theo dõi tổng quan công nợ nộp tiền](../23-cong-no-diem-ban-tinh/tong-quan.md) :material-play-circle:{ .vid-ico title="Có video" }
+- [Theo dõi công nợ tiền mặt của nhân viên](../23-cong-no-diem-ban-tinh/theo-doi.md)
 - [Chốt ngày và tra soát giao dịch tạm nộp](../23-cong-no-diem-ban-tinh/chot-ngay.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Lập chuyến bàn giao và xác nhận thực nhận tiền mặt](../23-cong-no-diem-ban-tinh/tinh-nhan-tien.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Xác nhận phiếu nộp tiền điểm bán tự ghi](../23-cong-no-diem-ban-tinh/xac-nhan-phieu-tu-ghi.md) :material-play-circle:{ .vid-ico title="Có video" }
+- [Xác nhận hoặc từ chối phiếu nộp tiền của nhân viên](../23-cong-no-diem-ban-tinh/xac-nhan-phieu-nop.md)
+- [Cấu hình chính sách thu nộp](../23-cong-no-diem-ban-tinh/chinh-sach.md)
 - [Khai và duyệt nợ đầu kỳ của điểm bán](../23-cong-no-diem-ban-tinh/no-dau-ky.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Đối soát công nợ bán hàng theo tháng](../23-cong-no-diem-ban-tinh/doi-soat-cong-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Theo dõi nợ đơn vị vận chuyển do túi tiền lệch](../23-cong-no-diem-ban-tinh/no-don-vi-van-chuyen.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Tra cứu và in chứng từ thu, nộp tiền](../23-cong-no-diem-ban-tinh/chung-tu-thu-nop.md)
 - [Xem báo cáo công nợ nộp tiền](../23-cong-no-diem-ban-tinh/bao-cao.md) :material-play-circle:{ .vid-ico title="Có video" }
+- [Báo cáo thu nộp theo nhân viên và cảnh báo nợ](../23-cong-no-diem-ban-tinh/bao-cao-thu-nop.md)
+- [Đối chiếu tiền mặt bán hàng với công nợ nhân viên](../23-cong-no-diem-ban-tinh/doi-chieu-tien-mat.md)
 
 ### 24. Công nợ nhân viên
 
 - [Tra cứu công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
+- [Ghi nhận nhân viên nộp tiền trả nợ cửa hàng](../24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### 25. Công nợ tỉnh – Tổng công ty
 

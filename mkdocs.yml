@@ -93,7 +93,7 @@ nav:
       - "2. Đưa sản phẩm, giá bán và khuyến mại xuống quầy": dao-tao/quy-trinh-02.md
       - "3. Một ca bán hàng tại quầy": dao-tao/quy-trinh-03.md
       - "4. Đổi trả hàng cho khách": dao-tao/quy-trinh-04.md
-      - "5. Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty": dao-tao/quy-trinh-05.md
+      - "5. Tiền bán hàng: nhân viên → điểm bán → Bưu điện xã/tỉnh → Tổng Công ty": dao-tao/quy-trinh-05.md
       - "6. Đặt hàng nhà cung cấp → nhập kho → thanh toán": dao-tao/quy-trinh-06.md
       - "7. Kho: nhập, chuyển, kiểm kho và chốt tồn": dao-tao/quy-trinh-07.md
       - "8. Trả hàng nhà cung cấp": dao-tao/quy-trinh-08.md
@@ -360,21 +360,27 @@ nav:
       - "23. Công nợ điểm bán – tỉnh":
         - 23-cong-no-diem-ban-tinh/index.md
         - "Theo dõi tổng quan công nợ nộp tiền": 23-cong-no-diem-ban-tinh/tong-quan.md
-        - "Duyệt chênh lệch két cuối ca": 23-cong-no-diem-ban-tinh/duyet-chenh-lech-ket.md
+        - "Theo dõi công nợ tiền mặt của nhân viên": 23-cong-no-diem-ban-tinh/theo-doi.md
+        - "Kết ca và bàn giao tiền cho ca sau": 23-cong-no-diem-ban-tinh/ket-ca.md
+        - "Nhận ca: đếm nhận tiền bàn giao": 23-cong-no-diem-ban-tinh/nhan-ca.md
+        - "Phân bổ chênh lệch bàn giao ca": 23-cong-no-diem-ban-tinh/phan-bo.md
+        - "Xử lý phiếu chênh lệch két cuối ca": 23-cong-no-diem-ban-tinh/chenh-lech-ket.md
         - "Chốt ngày và tra soát giao dịch tạm nộp": 23-cong-no-diem-ban-tinh/chot-ngay.md
-        - "Lập và bàn giao phiếu nộp tiền mặt": 23-cong-no-diem-ban-tinh/phieu-nop-tien-mat.md
-        - "Lập chuyến bàn giao và xác nhận thực nhận tiền mặt": 23-cong-no-diem-ban-tinh/tinh-nhan-tien.md
-        - "Xác nhận phiếu nộp tiền điểm bán tự ghi": 23-cong-no-diem-ban-tinh/xac-nhan-phieu-tu-ghi.md
+        - "Lập phiếu nộp tiền của nhân viên": 23-cong-no-diem-ban-tinh/lap-phieu-nop.md
+        - "Xác nhận hoặc từ chối phiếu nộp tiền của nhân viên": 23-cong-no-diem-ban-tinh/xac-nhan-phieu-nop.md
+        - "Cấu hình chính sách thu nộp": 23-cong-no-diem-ban-tinh/chinh-sach.md
         - "Khai và duyệt nợ đầu kỳ của điểm bán": 23-cong-no-diem-ban-tinh/no-dau-ky.md
         - "Đối soát công nợ bán hàng theo tháng": 23-cong-no-diem-ban-tinh/doi-soat-cong-no.md
         - "Theo dõi nợ đơn vị vận chuyển do túi tiền lệch": 23-cong-no-diem-ban-tinh/no-don-vi-van-chuyen.md
         - "Tra cứu và in chứng từ thu, nộp tiền": 23-cong-no-diem-ban-tinh/chung-tu-thu-nop.md
         - "Xem báo cáo công nợ nộp tiền": 23-cong-no-diem-ban-tinh/bao-cao.md
+        - "Báo cáo thu nộp theo nhân viên và cảnh báo nợ": 23-cong-no-diem-ban-tinh/bao-cao-thu-nop.md
+        - "Đối chiếu tiền mặt bán hàng với công nợ nhân viên": 23-cong-no-diem-ban-tinh/doi-chieu-tien-mat.md
       - "24. Công nợ nhân viên":
         - 24-cong-no-nhan-vien/index.md
         - "Tra cứu công nợ nhân viên với cửa hàng": 24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md
         - "Xem chi tiết công nợ nhân viên với cửa hàng": 24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md
-        - "Gạch nợ khi nhân viên nộp tiền trả nợ cửa hàng": 24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md
+        - "Ghi nhận nhân viên nộp tiền trả nợ cửa hàng": 24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md
       - "25. Công nợ tỉnh – Tổng công ty":
         - 25-cong-no-tinh-va-tct/index.md
         - "Theo dõi công nợ nội bộ của các tỉnh (Tổng công ty)": 25-cong-no-tinh-va-tct/theo-doi-tct.md

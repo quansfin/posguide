@@ -5,12 +5,12 @@ description: "Công nợ điểm bán – tỉnh – Theo dõi nợ đơn vị v
 
 # Theo dõi nợ đơn vị vận chuyển do túi tiền lệch
 
-<span class="doc-code">Hướng dẫn 23.9 · Công nợ điểm bán – tỉnh</span>
+<span class="doc-code">Hướng dẫn 23.13 · Công nợ điểm bán – tỉnh</span>
 
 | Thông tin | Nội dung |
 |---|---|
 | **Khi nào dùng** | Khi cần theo dõi các khoản lệch giữa số tiền đơn vị vận chuyển giao và số Bưu điện Tỉnh đếm được ở từng túi. |
-| **Trước khi bắt đầu** | Đã có chuyến bàn giao được kiểm đếm với túi lệch (xem [Lập chuyến bàn giao và xác nhận thực nhận tiền mặt](../23-cong-no-diem-ban-tinh/tinh-nhan-tien.md)). |
+| **Trước khi bắt đầu** | Đã có chuyến bàn giao tiền qua đơn vị vận chuyển được kiểm đếm với túi lệch. Phiếu nộp tiền mới của nhân viên không dùng hình thức giao đơn vị vận chuyển — xem [Lập phiếu nộp tiền của nhân viên](../23-cong-no-diem-ban-tinh/lap-phieu-nop.md). |
 | **Ai thực hiện** | [:material-city: Bưu điện tỉnh](../vai-tro/buu-dien-tinh.md){ .role-chip } |
 
 <div class="admonition video"><p class="admonition-title">Video hướng dẫn</p><div class="video-box"><div class="video-wrap"><iframe src="https://drive.google.com/file/d/1FlXCqVIQvd8qGM7P_vg7ALWrcrVQN-Pp/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video hướng dẫn"></iframe></div><p class="video-link"><a href="https://drive.google.com/file/d/1FlXCqVIQvd8qGM7P_vg7ALWrcrVQN-Pp/view" target="_blank" rel="noopener">Mở video trên Google Drive (xem toàn màn hình / tải về)</a></p></div></div>

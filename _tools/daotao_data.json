@@ -646,43 +646,121 @@
   },
   {
    "code": "P06",
-   "ten": "Tiền bán hàng: điểm bán → Bưu điện tỉnh → Tổng Công ty",
-   "muc_tieu": "Cuối ca chốt két, điểm bán nộp tiền về quỹ và bàn giao tiền mặt, chốt ngày; Bưu điện tỉnh xác nhận tiền thực thu, đối soát, lập lệnh nộp tiền lên Tổng Công ty; hai cấp đối soát và quyết toán công nợ nội bộ.",
+   "ten": "Tiền bán hàng: nhân viên → điểm bán → Bưu điện xã/tỉnh → Tổng Công ty",
+   "muc_tieu": "Tiền mặt bán trong ca là công nợ của nhân viên trực ca: kết ca bàn giao cho ca sau theo số đếm nhận, nhân viên lập phiếu nộp tiền, Bưu điện xã/tỉnh xác nhận thì gạch nợ; điểm bán chốt ngày; Bưu điện tỉnh đối soát, lập lệnh nộp tiền lên Tổng Công ty; hai cấp đối soát và quyết toán công nợ nội bộ.",
    "buoc": [
     {
-     "nn": "17",
-     "j": 5,
-     "uc": "UC-05",
-     "ten": "Chốt ca",
-     "muc_dich": "Kết thúc ca làm việc đang mở, đối soát tiền mặt cuối ca và lập báo cáo",
-     "ai_lam": "Nhân viên thu ngân",
+     "nn": "23",
+     "j": 15,
+     "uc": "TN-05",
+     "ten": "Cấu hình chính sách thu nộp",
+     "muc_dich": "Đặt cách xác nhận phiếu nộp, số ngày quá hạn và hạn mức nợ cho các điểm bán",
+     "ai_lam": "Tổng công ty, Bưu điện tỉnh, Bưu điện xã (mỗi đơn vị cấu hình cho phạm vi của mình)",
+     "aud": [
+      "TCT",
+      "TINH"
+     ],
+     "dieu_kien": "Có quyền cấu hình chính sách thu nộp",
+     "ket_qua": "Điểm bán trong phạm vi áp dụng chính sách mới",
+     "luu_y": [
+      "Cấp thấp hơn được ưu tiên: Xã trước Tỉnh, Tỉnh trước Tổng công ty",
+      "Chưa cấp nào cấu hình: phiếu nộp phải xác nhận và không có cảnh báo nợ",
+      "Mỗi đơn vị chỉ sửa, xoá dòng cấu hình của mình; xoá dòng xã thì điểm bán theo cấu hình tỉnh"
+     ],
+     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
+    },
+    {
+     "nn": "23",
+     "j": 12,
+     "uc": "TN-02",
+     "ten": "Kết ca và bàn giao tiền cho ca sau",
+     "muc_dich": "Nhân viên kết ca, khai số tiền mặt bàn giao lại trong két cho người nhận ca sau",
+     "ai_lam": "Nhân viên bán hàng",
      "aud": [
       "POS"
      ],
-     "dieu_kien": "Có ca đang mở của nhân viên tại quầy",
-     "ket_qua": "Ca chuyển sang Đã chốt; báo cáo ca được tạo; phiếu chênh lệch (nếu có)",
+     "dieu_kien": "Nhân viên đang có ca mở",
+     "ket_qua": "Phiếu bàn giao chờ người nhận ca sau đếm nhận; tới lúc đó khoản tiền vẫn là nợ của người giao",
      "luu_y": [
-      "Kho có sản phẩm tồn âm → cảnh báo, cho phép tiếp tục",
-      "Ca lệch quỹ mà chưa nhập lý do → 'Vui lòng nhập lý do chênh lệch'",
-      "Phiếu chênh lệch không cản việc chốt ca"
+      "Khai thấp hơn sổ quỹ: phần chênh là tiền nhân viên giữ lại, vẫn là nợ của nhân viên (phiếu 'NV giữ lại — đã ghi nợ'), không bị coi là thiếu két",
+      "Khai cao hơn sổ quỹ: sinh phiếu Thừa két chờ cửa hàng trưởng xử lý",
+      "Kết ca làm tổng nợ điểm bán vượt hạn mức thì có thông báo ngay"
      ],
-     "phan_he": "Quản lý Quầy thu ngân"
+     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
+    },
+    {
+     "nn": "23",
+     "j": 13,
+     "uc": "TN-03",
+     "ten": "Nhận ca: đếm nhận tiền bàn giao",
+     "muc_dich": "Người nhận ca đếm tiền ca trước bàn giao; công nợ chuyển sang người nhận theo số đếm được",
+     "ai_lam": "Nhân viên bán hàng nhận ca",
+     "aud": [
+      "POS"
+     ],
+     "dieu_kien": "Quầy có phiếu bàn giao của ca trước chờ nhận",
+     "ket_qua": "Người giao giảm nợ, người nhận tăng nợ đúng bằng số đếm nhận; phần chênh lệch tạm ghi nợ người giao",
+     "luu_y": [
+      "Đếm nhận khác số khai giao thì chênh lệch chờ cửa hàng trưởng phân bổ",
+      "Đếm kỹ trước khi xác nhận: từ lúc này bạn chịu trách nhiệm số tiền đã nhận"
+     ],
+     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
+    },
+    {
+     "nn": "23",
+     "j": 14,
+     "uc": "TN-04",
+     "ten": "Phân bổ chênh lệch bàn giao ca",
+     "muc_dich": "Cửa hàng trưởng quyết định người giao và người nhận mỗi bên chịu bao nhiêu phần chênh lệch khi bàn giao ca",
+     "ai_lam": "Cửa hàng trưởng",
+     "aud": [
+      "POS"
+     ],
+     "dieu_kien": "Có dòng chênh lệch bàn giao ở trạng thái Chờ phân bổ",
+     "ket_qua": "Chênh lệch bàn giao được chia rõ cho từng người",
+     "luu_y": [
+      "Mỗi phần nhập từ 0 đến đúng số chênh lệch",
+      "Phân bổ lại được: hộp phân bổ hiện số lần trước, lưu xong công nợ theo phân bổ mới, không cộng dồn",
+      "Nhân viên không có quyền duyệt thì không thấy nút Phân bổ"
+     ],
+     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
     },
     {
      "nn": "23",
      "j": 1,
      "uc": "UC-01",
-     "ten": "Duyệt chênh lệch két cuối ca",
-     "muc_dich": "Quản lý điểm bán xét duyệt giải trình chênh lệch thừa/thiếu quỹ của từng ca kết",
-     "ai_lam": "Nhân viên quản lý điểm bán",
+     "ten": "Xử lý phiếu chênh lệch két cuối ca",
+     "muc_dich": "Cửa hàng trưởng xem và xử lý phiếu chênh lệch khi nhân viên kết ca khai số tiền bàn giao khác sổ quỹ quầy",
+     "ai_lam": "Cửa hàng trưởng (quản lý điểm bán)",
      "aud": [
       "POS"
      ],
-     "dieu_kien": "Ca đã kết với tiền kiểm đếm lệch tiền hệ thống; người dùng có quyền duyệt",
-     "ket_qua": "Phiếu có trạng thái duyệt cuối cùng; phiếu đã duyệt có bút toán và sổ quỹ khớp tiền đếm thực tế",
+     "dieu_kien": "Có ca đã kết với số tiền bàn giao khác sổ quỹ quầy; người dùng có quyền duyệt",
+     "ket_qua": "Phiếu thừa két được xử lý; phần tiền nhân viên giữ lại được theo dõi trên công nợ nhân viên",
      "luu_y": [
-      "Phiếu do hệ thống tự lập khi kết ca lệch tiền, không chặn kết ca",
-      "Thiếu cấu hình tài khoản: phiếu vẫn được duyệt, bút toán vào hàng đợi lỗi, hiển thị cảnh báo đỏ"
+      "Khai bàn giao thấp hơn sổ quỹ không phải thiếu két: phần còn lại là tiền nhân viên giữ, vẫn là nợ của nhân viên",
+      "Khai đúng bằng sổ quỹ thì không sinh phiếu chênh lệch nào"
+     ],
+     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
+    },
+    {
+     "nn": "23",
+     "j": 11,
+     "uc": "TN-01",
+     "ten": "Theo dõi công nợ tiền mặt của nhân viên",
+     "muc_dich": "Xem mỗi nhân viên đang nợ bao nhiêu tiền mặt bán hàng, nợ quá hạn và lịch sử phát sinh",
+     "ai_lam": "Cửa hàng trưởng, nhân viên bán hàng; Bưu điện xã, tỉnh, Tổng công ty xem trong phạm vi quản lý",
+     "aud": [
+      "TCT",
+      "TINH",
+      "POS"
+     ],
+     "dieu_kien": "Có quyền xem công nợ nhân viên",
+     "ket_qua": "Biết chính xác số tiền mặt từng nhân viên đang giữ và phải nộp",
+     "luu_y": [
+      "Chỉ tiền mặt mới vào công nợ; bán chuyển khoản, thẻ không làm tăng nợ",
+      "Hoàn tiền mặt khi trả hàng làm giảm nợ; đơn bán ngoại tuyến đồng bộ sau vẫn ghi vào đúng ca",
+      "Tổng nợ của điểm bán bằng tổng nợ các nhân viên của điểm bán đó"
      ],
      "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
     },
@@ -690,16 +768,18 @@
      "nn": "23",
      "j": 2,
      "uc": "UC-02",
-     "ten": "Nộp tiền bán hàng về quỹ điểm bán",
-     "muc_dich": "Giao dịch viên nộp tiền mặt đang giữ về quỹ tiền mặt điểm bán để giảm trách nhiệm nộp tiền",
-     "ai_lam": "Giao dịch viên, Nhân viên quản lý điểm bán",
+     "ten": "Lập phiếu nộp tiền của nhân viên",
+     "muc_dich": "Nhân viên nộp tiền mặt bán hàng đang giữ (trong két ca đang mở hoặc giữ ngoài két) để giảm công nợ của mình",
+     "ai_lam": "Nhân viên bán hàng (nộp của mình), cửa hàng trưởng (nộp hộ nhân viên)",
      "aud": [
       "POS"
      ],
-     "dieu_kien": "Giao dịch viên còn tiền mặt đang giữ",
-     "ket_qua": "Tiền mặt đang giữ giảm, quỹ tiền mặt tăng tương ứng, phiếu nộp lưu lịch sử",
+     "dieu_kien": "Nhân viên còn dư nợ; người dùng có quyền lập phiếu nộp tiền",
+     "ket_qua": "Phiếu nộp tiền ở trạng thái chờ xác nhận; nếu nộp từ két ca đang mở thì quỹ quầy giảm ngay. Công nợ chỉ giảm khi đơn vị nhận xác nhận (hoặc giảm ngay nếu chính sách đặt hậu kiểm)",
      "luu_y": [
-      "Số tiền nộp không được vượt số đang giữ hoặc nhỏ hơn/bằng 0"
+      "Số tiền phải lớn hơn 0 và không vượt Số được nộp tối đa (dư nợ trừ phiếu đang chờ xác nhận)",
+      "Bắt buộc có ảnh bằng chứng với cả ba hình thức",
+      "Nộp giữa ca không làm thiếu két khi kết ca"
      ],
      "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
     },
@@ -707,18 +787,60 @@
      "nn": "23",
      "j": 3,
      "uc": "UC-03",
-     "ten": "Lập và bàn giao phiếu nộp tiền mặt",
-     "muc_dich": "Lập phiếu nộp tiền từ két điểm bán và bàn giao cho đơn vị vận chuyển để nộp lên Bưu điện tỉnh",
-     "ai_lam": "Nhân viên quản lý điểm bán",
+     "ten": "Xác nhận hoặc từ chối phiếu nộp tiền của nhân viên",
+     "muc_dich": "Đơn vị nhận tiền kiểm tra phiếu nộp của nhân viên; xác nhận thì công nợ của nhân viên được gạch",
+     "ai_lam": "Trưởng Bưu điện xã (phiếu gửi về xã); Kế toán / lãnh đạo Bưu điện tỉnh (phiếu gửi về tỉnh)",
      "aud": [
+      "TCT",
+      "TINH"
+     ],
+     "dieu_kien": "Có phiếu nộp tiền gửi về đơn vị mình",
+     "ket_qua": "Phiếu có trạng thái Đã nhận hoặc Từ chối; công nợ nhân viên cập nhật tương ứng",
+     "luu_y": [
+      "Mỗi đơn vị chỉ thấy phiếu gửi về mình (xã thấy phiếu gửi xã, tỉnh thấy phiếu gửi tỉnh)",
+      "Số thực nhận khác số trên phiếu: từ chối để nhân viên lập lại phiếu đúng số",
+      "Từ chối phiếu nộp từ két: tiền không quay lại quỹ quầy, nhân viên vẫn nợ khoản đó"
+     ],
+     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
+    },
+    {
+     "nn": "23",
+     "j": 16,
+     "uc": "TN-06",
+     "ten": "Báo cáo thu nộp theo nhân viên và cảnh báo nợ",
+     "muc_dich": "Theo dõi theo ngày mỗi nhân viên phải nộp bao nhiêu, đã nộp bao nhiêu, còn phải nộp bao nhiêu",
+     "ai_lam": "Cửa hàng trưởng; Bưu điện xã, tỉnh, Tổng công ty",
+     "aud": [
+      "TCT",
+      "TINH",
       "POS"
      ],
-     "dieu_kien": "Điểm bán có quỹ tiền mặt gắn quầy và còn tiền chưa lập phiếu",
-     "ket_qua": "Phiếu chuyển sang trạng thái đã bàn giao với biên lai, niêm phong và bút toán; chứng từ nộp tiền nội bộ được cấp",
+     "dieu_kien": "Có quyền xem báo cáo",
+     "ket_qua": "Còn phải nộp của từng người bằng số dư nợ ở tab Công nợ nhân viên",
      "luu_y": [
-      "Tổng số thực giao phải khớp số trên biên lai đơn vị vận chuyển",
-      "Đơn vị vận chuyển không đến: bấm 'Báo không đến', tiền quay lại danh sách két cho lượt sau",
-      "Tiền giữ nguyên ngày làm việc gốc, không cộng dồn sang ngày hôm sau"
+      "Còn phải nộp = Nợ đầu kỳ + Phải nộp + Nhận bàn giao + Khác − Đã nộp",
+      "Phiếu nộp đang chờ xác nhận chưa tính vào Đã nộp",
+      "Cấp quỹ, chi quỹ và phân bổ chênh lệch bàn giao nằm ở cột Khác"
+     ],
+     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
+    },
+    {
+     "nn": "23",
+     "j": 17,
+     "uc": "TN-07",
+     "ten": "Đối chiếu tiền mặt bán hàng với công nợ nhân viên",
+     "muc_dich": "Kiểm tra tiền mặt theo hoá đơn khớp với tiền mặt đã ghi vào công nợ nhân viên",
+     "ai_lam": "Kế toán Bưu điện tỉnh, Tổng công ty",
+     "aud": [
+      "TCT",
+      "TINH"
+     ],
+     "dieu_kien": "Đơn vị có bán tiền mặt",
+     "ket_qua": "Ngày bán bình thường có Nợ NV phát sinh bằng Tiền mặt, Chênh tiền mặt bằng 0",
+     "luu_y": [
+      "Hai cột chỉ tính các ngày trước hôm nay; đơn bán hôm nay được đối chiếu vào sáng hôm sau",
+      "Cấp quỹ, chi quỹ, phiếu nộp từ két và trả hàng hoàn tiền mặt không làm lệch",
+      "Số cấp trên bằng tổng các cấp dưới"
      ],
      "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
     },
@@ -744,27 +866,7 @@
     },
     {
      "nn": "23",
-     "j": 6,
-     "uc": "UC-10",
-     "ten": "Xác nhận dòng tiền thực thu về Bưu điện tỉnh",
-     "muc_dich": "Bưu điện tỉnh lập chuyến bàn giao, kiểm đếm từng túi tiền và xác nhận thực nhận; tất toán tiền đang chuyển",
-     "ai_lam": "Kế toán Bưu điện tỉnh, Thủ quỹ Bưu điện tỉnh",
-     "aud": [
-      "TCT",
-      "TINH"
-     ],
-     "dieu_kien": "Có phiếu nộp tiền ở trạng thái đã bàn giao",
-     "ket_qua": "Chuyến đã xác nhận; phiếu chuyển sang trạng thái tỉnh đã nhận; khoản lệch ghi vào sổ nợ đơn vị vận chuyển",
-     "luu_y": [
-      "Mỗi kỳ chỉ có một chuyến còn hiệu lực; muốn lập lại phải huỷ chuyến cũ (kèm lý do)",
-      "Bỏ trống ô thực nhận là chưa đếm, không phải nhận 0 đồng",
-      "Thẻ Quét số dư tài khoản ảo chỉ để theo dõi tiền điện tử"
-     ],
-     "phan_he": "Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty"
-    },
-    {
-     "nn": "23",
-     "j": 10,
+     "j": 9,
      "uc": "UC-14/15",
      "ten": "Cấp tài khoản định danh ảo và đối soát chuyển khoản",
      "muc_dich": "Gắn tài khoản định danh ảo cho điểm bán; đối chiếu giao dịch quét mã trên 3 nguồn dữ liệu và kết luận khoản lệch",
@@ -805,7 +907,7 @@
     },
     {
      "nn": "23",
-     "j": 7,
+     "j": 6,
      "uc": "UC-11",
      "ten": "Lập và duyệt lệnh nộp tiền lên Tổng công ty",
      "muc_dich": "Chuyển tiền quyết toán từ Bưu điện tỉnh về Tổng công ty, trình duyệt và ghi nhận giao dịch ngân hàng",
@@ -824,7 +926,7 @@
     },
     {
      "nn": "23",
-     "j": 8,
+     "j": 7,
      "uc": "UC-12",
      "ten": "Đối soát và ký biên bản quyết toán nội bộ",
      "muc_dich": "So khớp năm cấu phần cuối kỳ giữa Bưu điện tỉnh và Tổng công ty, lập bút toán điều chỉnh, ký biên bản hai cấp để sinh bút toán cấn trừ",

@@ -6,7 +6,7 @@ hide:
 
 # Bài kiểm tra kiến thức
 
-Ngân hàng gồm **180 câu hỏi** trắc nghiệm theo 36 phân hệ. Chọn phân hệ (hoặc "Ngẫu nhiên tổng hợp"), trả lời rồi bấm **Chấm điểm** để xem đáp án và giải thích.
+Ngân hàng gồm **184 câu hỏi** trắc nghiệm theo 36 phân hệ. Chọn phân hệ (hoặc "Ngẫu nhiên tổng hợp"), trả lời rồi bấm **Chấm điểm** để xem đáp án và giải thích.
 
 <div id="quiz-app"><p><em>Đang tải bài kiểm tra…</em></p></div>
 

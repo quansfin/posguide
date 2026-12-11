@@ -194,14 +194,18 @@ def build(ctx, api):
                f'    <a class="md-button md-button--primary" href="../../slides/{slug}/" target="_blank">Trình chiếu</a> '
                f'<a class="md-button" href="../quiz/#dt-{slug}">Bài kiểm tra cuối</a>', '']
     pg += ['</div>', '', '## Cách trình chiếu', '',
-           '| Phím | Tác dụng |', '|---|---|',
-           '| ++right++ ++space++ ++page-down++ | Slide tiếp theo |', '| ++left++ ++page-up++ | Slide trước |',
-           '| ++f++ | Toàn màn hình |', '| ++s++ | Mở cửa sổ ghi chú cho giảng viên (thao tác chi tiết, lưu ý đầy đủ, đồng hồ) |',
-           '| ++o++ | Danh sách slide để nhảy nhanh |', '| ++p++ | In / lưu PDF (chọn khổ ngang, bỏ lề) |', '',
+           'Mở bộ slide bằng nút **Trình chiếu** ở trên. Có thể dùng bàn phím hoặc bấm các nút ở cuối màn hình slide:', '',
+           '| Muốn làm gì | Bấm phím trên bàn phím | Hoặc bấm nút trên màn hình |', '|---|---|---|',
+           '| Sang slide tiếp theo | <kbd>→</kbd> (mũi tên phải), <kbd>Space</kbd> (phím cách) hoặc <kbd>Page Down</kbd> | **▶** |',
+           '| Quay lại slide trước | <kbd>←</kbd> (mũi tên trái) hoặc <kbd>Page Up</kbd> | **◀** |',
+           '| Phóng to toàn màn hình | <kbd>F</kbd> — bấm <kbd>F</kbd> lần nữa hoặc <kbd>Esc</kbd> để thoát | **Toàn màn hình (F)** |',
+           '| Mở cửa sổ ghi chú cho giảng viên (thao tác chi tiết, lưu ý đầy đủ, đồng hồ) | <kbd>S</kbd> | **Ghi chú (S)** |',
+           '| Xem danh sách slide để nhảy nhanh tới slide cần trình bày | <kbd>O</kbd> | **☰ Mục lục** |',
+           '| In hoặc lưu thành tệp PDF (chọn khổ ngang, bỏ lề) | <kbd>P</kbd> | **PDF (P)** |', '',
            'Trên slide câu hỏi: bấm vào một phương án để hiện đáp án đúng và giải thích. '
            'Trên điện thoại/máy tính bảng: vuốt trái/phải để chuyển slide.', '',
            '!!! tip "Gửi tài liệu trước buổi học"', '',
-           '    Mở bộ slide, bấm ++p++ → **Lưu dưới dạng PDF** để có bản PDF gửi học viên.']
+           '    Mở bộ slide, bấm phím <kbd>P</kbd> (hoặc nút **PDF (P)**), ở hộp thoại in chọn **Lưu dưới dạng PDF** để có tệp PDF gửi học viên.']
     write('dao-tao/slide.md', '\n'.join(pg))
 
     # ---------------- trang quiz

@@ -8,7 +8,7 @@ Chọn vai trò của bạn để xem các thao tác bạn được phép và th
 
     ---
 
-    262 hướng dẫn
+    267 hướng dẫn
 
     [:octicons-arrow-right-24: Xem](tong-cong-ty.md)
 
@@ -16,7 +16,7 @@ Chọn vai trò của bạn để xem các thao tác bạn được phép và th
 
     ---
 
-    256 hướng dẫn
+    260 hướng dẫn
 
     [:octicons-arrow-right-24: Xem](buu-dien-tinh.md)
 
@@ -24,7 +24,7 @@ Chọn vai trò của bạn để xem các thao tác bạn được phép và th
 
     ---
 
-    165 hướng dẫn
+    168 hướng dẫn
 
     [:octicons-arrow-right-24: Xem](buu-dien-xa.md)
 
@@ -32,7 +32,7 @@ Chọn vai trò của bạn để xem các thao tác bạn được phép và th
 
     ---
 
-    160 hướng dẫn
+    166 hướng dẫn
 
     [:octicons-arrow-right-24: Xem](diem-ban.md)
 

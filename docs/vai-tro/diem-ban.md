@@ -213,16 +213,22 @@ Danh sách các thao tác người dùng **Điểm bán** thực hiện, xếp t
 ### 23. Công nợ điểm bán – tỉnh
 
 - [Theo dõi tổng quan công nợ nộp tiền](../23-cong-no-diem-ban-tinh/tong-quan.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Duyệt chênh lệch két cuối ca](../23-cong-no-diem-ban-tinh/duyet-chenh-lech-ket.md) :material-play-circle:{ .vid-ico title="Có video" }
+- [Theo dõi công nợ tiền mặt của nhân viên](../23-cong-no-diem-ban-tinh/theo-doi.md)
+- [Kết ca và bàn giao tiền cho ca sau](../23-cong-no-diem-ban-tinh/ket-ca.md)
+- [Nhận ca: đếm nhận tiền bàn giao](../23-cong-no-diem-ban-tinh/nhan-ca.md)
+- [Phân bổ chênh lệch bàn giao ca](../23-cong-no-diem-ban-tinh/phan-bo.md)
+- [Xử lý phiếu chênh lệch két cuối ca](../23-cong-no-diem-ban-tinh/chenh-lech-ket.md)
 - [Chốt ngày và tra soát giao dịch tạm nộp](../23-cong-no-diem-ban-tinh/chot-ngay.md) :material-play-circle:{ .vid-ico title="Có video" }
-- [Lập và bàn giao phiếu nộp tiền mặt](../23-cong-no-diem-ban-tinh/phieu-nop-tien-mat.md)
+- [Lập phiếu nộp tiền của nhân viên](../23-cong-no-diem-ban-tinh/lap-phieu-nop.md)
 - [Đối soát công nợ bán hàng theo tháng](../23-cong-no-diem-ban-tinh/doi-soat-cong-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Tra cứu và in chứng từ thu, nộp tiền](../23-cong-no-diem-ban-tinh/chung-tu-thu-nop.md)
+- [Báo cáo thu nộp theo nhân viên và cảnh báo nợ](../23-cong-no-diem-ban-tinh/bao-cao-thu-nop.md)
 
 ### 24. Công nợ nhân viên
 
 - [Tra cứu công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/tra-cuu-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
 - [Xem chi tiết công nợ nhân viên với cửa hàng](../24-cong-no-nhan-vien/xem-chi-tiet-cong-no-voi-cua-hang.md) :material-play-circle:{ .vid-ico title="Có video" }
+- [Ghi nhận nhân viên nộp tiền trả nợ cửa hàng](../24-cong-no-nhan-vien/ghi-nhan-nhan-vien-tra-no.md) :material-play-circle:{ .vid-ico title="Có video" }
 
 ### 26. Phiếu thu
 

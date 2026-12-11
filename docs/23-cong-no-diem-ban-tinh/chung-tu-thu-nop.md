@@ -5,7 +5,7 @@ description: "Công nợ điểm bán – tỉnh – Tra cứu và in chứng t�
 
 # Tra cứu và in chứng từ thu, nộp tiền
 
-<span class="doc-code">Hướng dẫn 23.10 · Công nợ điểm bán – tỉnh</span>
+<span class="doc-code">Hướng dẫn 23.14 · Công nợ điểm bán – tỉnh</span>
 
 | Thông tin | Nội dung |
 |---|---|

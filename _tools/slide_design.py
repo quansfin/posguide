@@ -191,8 +191,8 @@ def workflow(steps, lanes, mine, LANES, fix, H=440):
 
 
 # Nội dung không đưa vào slide đào tạo: bán chịu / bán nợ khách hàng, công nợ nhân viên
-BC_RE = re.compile(r'bán chịu|bán nợ|ghi nợ toàn bộ|thanh toán sau|công nợ khách|công nợ nhân viên|nợ nhân viên|'
-                   r'thu hồi công nợ', re.I)
+BC_RE = re.compile(r'bán chịu|bán nợ|ghi nợ toàn bộ|thanh toán sau|công nợ khách|thu hồi công nợ|nợ cửa hàng|hao hụt', re.I)
+SKIP_NN = {'24'}   # nợ hao hụt của nhân viên: chỉ ở hướng dẫn tra cứu (thu nộp tiền mặt theo nhân viên vẫn dạy)
 
 
 def is_bc(*txt):
@@ -217,7 +217,7 @@ def slide_view(procs, lanes_all):
             vp.append(None); vl.append(None); continue
         st, ls = [], []
         for k, (x, l) in enumerate(zip(p['buoc'], ln)):
-            if is_bc(x['ten'], x['muc_dich']):
+            if x.get('nn') in SKIP_NN or is_bc(x['ten'], x['muc_dich']):
                 continue
             x = dict(x, _k=k, luu_y=[y for y in x['luu_y'] if not is_bc(y)])
             st.append(x); ls.append(l)

@@ -644,13 +644,29 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ## Quản lý công nợ nộp tiền Điểm bán – Bưu điện tỉnh – Tổng công ty
 
-??? question "Kết ca lệch tiền có bị chặn không?"
+??? question "Vì sao bán hàng tiền mặt thì công nợ của tôi tăng?"
 
-    Không. Hệ thống tự lập phiếu chênh lệch két khi kết ca lệch tiền nhưng không chặn kết ca. Sổ quỹ quầy chỉ được nắn về số đếm thực tế khi quản lý duyệt giải trình.
+    Tiền mặt bán trong ca là tiền bạn đang giữ thay điểm bán, nên được ghi là công nợ của bạn. Công nợ giảm khi bạn bàn giao cho ca sau (theo số người nhận đếm được) hoặc khi phiếu nộp tiền của bạn được xác nhận.
 
-??? question "Muốn xác nhận nhận tiền từng phiếu tại Bưu điện tỉnh được không?"
+??? question "Kết ca tôi khai ít hơn số trên sổ quỹ thì có bị tính thiếu két không?"
 
-    Không. Hệ thống từ chối xác nhận lẻ từng phiếu. Bưu điện tỉnh phải lập chuyến bàn giao (thẻ Bưu điện Tỉnh nhận tiền), kiểm đếm từng túi rồi xác nhận cả chuyến để sinh bút toán ghi tiền vào quỹ.
+    Không. Phần chênh là tiền bạn giữ lại và vẫn là công nợ của bạn. Bạn lập phiếu nộp tiền cho phần này sau.
+
+??? question "Người nhận ca đếm thiếu so với số tôi khai bàn giao thì sao?"
+
+    Công nợ chuyển sang người nhận đúng bằng số họ đếm được. Phần chênh tạm ghi nợ người giao; cửa hàng trưởng sẽ phân bổ cho người giao và người nhận.
+
+??? question "Tôi nộp tiền bằng những cách nào?"
+
+    Ba cách: nộp tiền mặt trực tiếp Thủ quỹ Bưu điện xã, chuyển khoản vào tài khoản điểm bán / xã / tỉnh, hoặc nộp cho nhân viên thu tiền. Cách nào cũng phải đính kèm ảnh bằng chứng.
+
+??? question "Đã lập phiếu nộp mà công nợ chưa giảm?"
+
+    Phiếu đang chờ đơn vị nhận (Bưu điện xã hoặc tỉnh) xác nhận. Xác nhận xong công nợ mới giảm. Nếu bị từ chối, xem lý do và lập lại phiếu đúng.
+
+??? question "Ai quyết định phiếu nộp phải xác nhận hay gạch nợ ngay?"
+
+    Chính sách thu nộp do Tổng công ty, Bưu điện tỉnh hoặc Bưu điện xã cấu hình; cấp thấp hơn được ưu tiên. Chưa cấu hình thì phiếu phải được xác nhận.
 
 ??? question "Mở kỳ đối soát cần điều kiện gì?"
 
@@ -664,10 +680,6 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
     Không sửa trực tiếp. Muốn đổi phải lập bản khai điều chỉnh. Bỏ trống số nợ khác với khai bằng 0 — phải nhập rõ ràng.
 
-??? question "Tiền bàn giao cho đơn vị vận chuyển mà đơn vị vận chuyển giao thiếu thì xử lý thế nào?"
-
-    Khoản lệch giữa số điểm bán giao và số Bưu điện tỉnh đếm được là nợ của đơn vị vận chuyển, ghi vào sổ nợ đơn vị vận chuyển. Điểm bán được ghi đủ số đã giao, không chịu trách nhiệm.
-
 ??? question "Bút toán cấn trừ sinh khi nào?"
 
     Chỉ khi biên bản quyết toán nội bộ được ký đủ chữ ký lãnh đạo hai cấp (Bưu điện tỉnh ký trước, Tổng công ty ký sau). Kỳ chuyển sang trạng thái đã cấn trừ, chốt sổ.
@@ -678,17 +690,17 @@ Các câu hỏi người dùng hay gặp, xếp theo phân hệ. Bấm vào câu
 
 ## Công nợ nhân viên
 
-??? question "Nhân viên trả nợ cửa hàng bằng cách nào?"
+??? question "Tôi là quản lý cấp tỉnh, có thanh toán được công nợ cho nhân viên không?"
 
-    Có hai cách: chuyển khoản vào tài khoản của điểm bán, hoặc nộp tiền mặt cho nhân viên thu gom (hai bên ký chứng từ, chứng từ được đưa lên POS).
-
-??? question "Ai gạch nợ khi nhân viên đã nộp tiền?"
-
-    Hệ thống tự gạch nợ và kế toán hậu kiểm sau. Trường hợp chưa được tự gạch thì kế toán Bưu điện xã gạch nợ bằng tay trên màn hình Chi tiết công nợ nhân viên.
+    Không. Chỉ người dùng cấp điểm bán tại đúng điểm bán của mình mới thấy nút Thanh toán và thực hiện được. Cấp trên (xã, tỉnh, Tổng công ty) chỉ xem.
 
 ??? question "Hệ thống phân bổ tiền thanh toán như thế nào?"
 
     Khi nhập tổng tiền, hệ thống tự phân bổ vào các khoản nợ theo thứ tự phát sinh từ cũ đến mới. Có thể sửa tay số tiền trả của từng khoản, hệ thống sẽ tự cập nhật lại ô tổng tiền.
+
+??? question "Tại sao tôi không thấy nút Thanh toán trên chi tiết công nợ?"
+
+    Hai trường hợp: (1) Nhân viên không còn khoản nợ nào chưa thanh toán → nút bị khóa; (2) Bạn là người dùng cấp trên điểm bán → chỉ xem, không có nút Thanh toán.
 
 ## Công nợ nội bộ giữa Bưu điện tỉnh và Tổng công ty
 
