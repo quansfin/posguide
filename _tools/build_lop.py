@@ -1,7 +1,7 @@
 """Trang lớp đào tạo theo ngày (agenda + slide PDF). Được build_daotao.py gọi khi sinh lại site.
 Chạy riêng: python _tools/build_lop.py <thư mục site>
 
-Tệp PDF đặt sẵn ở docs/dao-tao/tai-lieu/ (không có lời giảng, không có slide chờ duyệt)."""
+Tệp PDF đặt sẵn ở docs/dao-tao/tai-lieu/ (đủ 63 slide, không có lời giảng)."""
 import pathlib
 import sys
 
@@ -45,9 +45,9 @@ def page():
          '| Thời gian | Nội dung | Đơn vị thực hiện | Xem trước, ôn lại |', '|---|---|---|---|']
     for gio, nd, dv, links in AGENDA:
         p.append(f'| {gio.replace("–", "&#8288;–&#8288;")} | {nd} | {dv} | ' + '<br>'.join(f'[{t}]({u})' for t, u in links) + ' |')
-    p += ['', '!!! note "Phần kế hoạch thí điểm, báo lỗi và chuyển sang PRS"', '',
-          '    Nội dung chi tiết của các phần này được trình bày tại lớp, không có trong tệp slide trên trang này. '
-          'Vì vậy số trang trong slide có vài chỗ không liên tục.', '']
+    p += ['', '!!! note "Kế hoạch thí điểm, báo lỗi và chuyển sang PRS"', '',
+          '    Xem slide 4 (nguyên tắc thí điểm), slide 51–53 (xử lý sự cố, báo lỗi, ba cấp hỗ trợ) '
+          'và slide 54–55 (chuyển sang PRS).', '']
     return '\n'.join(p)
 
 
