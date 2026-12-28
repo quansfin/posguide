@@ -48,6 +48,14 @@ Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ 
 
     [:octicons-arrow-right-24: Mở slide](slide.md)
 
+-   :material-calendar-check:{ .lg } **Lớp đào tạo ngày 08/01/2027**
+
+    ---
+
+    Chương trình trong ngày, slide bài giảng (PDF) và bài đọc theo từng phần.
+
+    [:octicons-arrow-right-24: Xem chương trình](lop-08-01-2027.md)
+
 </div>
 
 ## Các quy trình nghiệp vụ E2E

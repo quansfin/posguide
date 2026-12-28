@@ -86,6 +86,7 @@ nav:
   - Trang chủ: index.md
   - Đào tạo:
     - "Giới thiệu": dao-tao/index.md
+    - "Lớp ngày 08/01/2027": dao-tao/lop-08-01-2027.md
     - "Tổng quan hệ thống": dao-tao/tong-quan.md
     - "Lộ trình học": dao-tao/lo-trinh.md
     - "Quy trình E2E":

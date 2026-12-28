@@ -249,6 +249,7 @@ def build(ctx):
                 f'    <span class="meta">{n} bước · ' + ', '.join(SHORT[r] for r in roles) + '</span>', '',
                 f'    [:octicons-arrow-right-24: Xem quy trình]({prefix}{slug}.md)', '']
 
+    import build_lop
     idx = ['---', 'title: Đào tạo', '---', '', '# Tài liệu đào tạo hệ thống POS', '',
            'Phần này dành cho **học viên**: đọc theo thứ tự để hiểu hệ thống trước, rồi đi qua từng quy trình nghiệp vụ '
            'từ đầu đến cuối (E2E). Khi cần cách bấm cụ thể, mỗi bước đều có liên kết sang **hướng dẫn chi tiết** (có ảnh và video).', '',
@@ -268,6 +269,7 @@ def build(ctx):
            '-   :material-presentation-play:{ .lg } **Slide trình chiếu**', '', '    ---', '',
            '    Bộ slide cho giảng viên theo từng đối tượng: Điểm bán, Bưu điện tỉnh/xã, Tổng công ty.', '',
            '    [:octicons-arrow-right-24: Mở slide](slide.md)', '',
+           *build_lop.CARD,
            '</div>', '', '## Các quy trình nghiệp vụ E2E', '', '<div class="grid cards" markdown>', '']
     for pp in proc_pages:
         idx += proc_card(*pp)
@@ -468,9 +470,10 @@ Các chức năng của hệ thống xếp theo 8 mảng; bấm vào tên nhóm 
 [Tiếp theo: Lộ trình học theo vai trò :material-arrow-right:](lo-trinh.md){{ .md-button .md-button--primary }}
 '''
     write('dao-tao/tong-quan.md', tq)
+    write(f'dao-tao/{build_lop.SLUG}.md', build_lop.page())
     import build_slides
     build_slides.build(ctx, {'procs': procs, 'fix': fix, 'links_for': links_for, 'LANES': LANES,
                              'LANE_ORDER': LANE_ORDER, 'lane_of': lane_of, 'proc_pages': proc_pages})
-    return [('Giới thiệu', 'dao-tao/index.md'), ('Tổng quan hệ thống', 'dao-tao/tong-quan.md'),
+    return [('Giới thiệu', 'dao-tao/index.md'), build_lop.NAV, ('Tổng quan hệ thống', 'dao-tao/tong-quan.md'),
             ('Lộ trình học', 'dao-tao/lo-trinh.md'), ('Quy trình E2E', nav),
             ('Slide trình chiếu', 'dao-tao/slide.md'), ('Quiz theo quy trình', 'dao-tao/quiz.md')]
