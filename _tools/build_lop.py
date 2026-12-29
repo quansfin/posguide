@@ -1,13 +1,27 @@
 """Trang lớp đào tạo theo ngày (agenda + slide PDF). Được build_daotao.py gọi khi sinh lại site.
 Chạy riêng: python _tools/build_lop.py <thư mục site>
 
-Tệp PDF đặt sẵn ở docs/dao-tao/tai-lieu/ (đủ 72 slide, không có lời giảng)."""
+Tệp PDF đặt sẵn ở docs/dao-tao/tai-lieu/ (đủ 72 slide và 10 tệp theo phần, không có lời giảng)."""
 import pathlib
 import sys
 
 SLUG = 'lop-08-01-2027'
 NAV = ('Lớp ngày 08/01/2027', f'dao-tao/{SLUG}.md')
 PDF = 'tai-lieu/slide-dao-tao-pos-08-01-2027.pdf'
+# Slide tách theo phần: giờ bắt đầu trong chương trình -> (tệp, nhãn, slide đầu, slide cuối)
+PDIR = 'tai-lieu/lop-08-01-2027/'
+PHAN = {
+    '08:00': ('phan-0-mo-dau', 'Mở đầu', 1, 4),
+    '08:20': ('phan-1-gioi-thieu-quan-tri', 'Phần 1', 5, 12),
+    '09:15': ('phan-2-ban-hang-thanh-toan-hoa-don', 'Phần 2', 13, 28),
+    '11:15': ('phan-3-hang-hoa-gia-khuyen-mai', 'Phần 3', 29, 34),
+    '13:15': ('phan-4-mua-hang-kho', 'Phần 4', 35, 43),
+    '14:15': ('phan-5-doi-soat-cong-no', 'Phần 5', 44, 52),
+    '15:00': ('phan-6-bao-cao', 'Phần 6', 53, 57),
+    '15:30': ('phan-7-bao-loi-chuyen-prs', 'Phần 7', 58, 63),
+    '16:00': ('phan-8-thuc-hanh-kiem-tra', 'Phần 8', 64, 67),
+    '16:45': ('phan-9-tong-ket-tai-lieu', 'Phần 9', 68, 72),
+}
 
 QT = 'quy-trinh-{:02d}.md'
 AGENDA = [
@@ -35,19 +49,28 @@ CARD = ['-   :material-calendar-check:{ .lg } **Lớp đào tạo ngày 08/01/20
         f'    [:octicons-arrow-right-24: Xem chương trình]({SLUG}.md)', '']
 
 
+def o_slide(gio):
+    x = PHAN.get(gio[:5])
+    if not x:
+        return ''
+    f, ten, a, b = x
+    return f'[:material-file-pdf-box: {ten}]({PDIR}{f}.pdf){{ target="_blank" }}<br>slide {a}–{b}'
+
+
 def page():
     p = ['---', 'title: Lớp đào tạo ngày 08/01/2027', 'hide:', '  - toc', '---', '',
          '# Lớp đào tạo POS ngày 08/01/2027', '',
          '**Thời gian:** 07:30 – 17:15, ngày 08/01/2027<br>',
          '**Địa điểm:** Tổng công ty Bưu điện Việt Nam', '',
-         f'[:material-file-pdf-box: Mở slide bài giảng (PDF)]({PDF}){{ .md-button .md-button--primary target="_blank" }}', '',
+         f'[:material-file-pdf-box: Mở toàn bộ slide (PDF, 72 trang)]({PDF}){{ .md-button .md-button--primary target="_blank" }}', '',
          '## Chương trình trong ngày', '',
-         '| Thời gian | Nội dung | Đơn vị thực hiện | Xem trước, ôn lại |', '|---|---|---|---|']
+         'Bấm vào từng mục ở cột **Slide** để mở riêng slide của phần đó.', '',
+         '| Thời gian | Nội dung | Đơn vị thực hiện | Slide | Xem trước, ôn lại |', '|---|---|---|---|---|']
     for gio, nd, dv, links in AGENDA:
-        p.append(f'| {gio.replace("–", "&#8288;–&#8288;")} | {nd} | {dv} | ' + '<br>'.join(f'[{t}]({u})' for t, u in links) + ' |')
+        p.append(f'| {gio.replace("–", "&#8288;–&#8288;")} | {nd} | {dv} | {o_slide(gio)} | ' + '<br>'.join(f'[{t}]({u})' for t, u in links) + ' |')
     p += ['', '!!! note "Kế hoạch thí điểm, báo lỗi và chuyển sang PRS"', '',
-          '    Xem slide 4 (nguyên tắc thí điểm), slide 59–61 (xử lý sự cố, báo lỗi, ba cấp hỗ trợ) '
-          'và slide 62–63 (chuyển sang PRS).', '']
+          f'    Xem [Mở đầu]({PDIR}phan-0-mo-dau.pdf){{ target="_blank" }} (nguyên tắc thí điểm) và '
+          f'[Phần 7]({PDIR}phan-7-bao-loi-chuyen-prs.pdf){{ target="_blank" }} (xử lý sự cố, báo lỗi, ba cấp hỗ trợ, chuyển sang PRS).', '']
     return '\n'.join(p)
 
 
