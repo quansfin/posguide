@@ -40,13 +40,23 @@ AGENDA = [
     ('15:00–15:30', 'Phân hệ Báo cáo quản trị', 'Nhà thầu; TT QT&PTSP', [('Chỉ tiêu và báo cáo', QT.format(12))]),
     ('15:30–16:00', 'Cách báo lỗi, chuyển sang phần mềm PRS khi có sự cố', 'TT QT&PTSP; TT CNTT; Nhà thầu', []),
     ('16:00–16:45', 'Thực hành tổng hợp theo các tình huống bán hàng thực tế, kiểm tra thao tác cơ bản, giải đáp vướng mắc', 'Nhà thầu; TT QT&PTSP',
-     [('Quiz ôn tập', 'quiz.md')]),
+     [('Tất cả bài quiz', 'quiz.md')]),
     ('16:45–17:15', 'Tổng kết lớp học, hướng dẫn truy cập tài liệu điện tử và video hướng dẫn', 'TT QT&PTSP', []),
 ]
 
 CARD = ['-   :material-calendar-check:{ .lg } **Lớp đào tạo ngày 08/01/2027**', '', '    ---', '',
         '    Chương trình trong ngày, slide bài giảng (PDF) và bài đọc theo từng phần.', '',
         f'    [:octicons-arrow-right-24: Xem chương trình]({SLUG}.md)', '']
+
+
+# Quiz từng phần: giờ bắt đầu -> (mã bài, nhãn)
+QUIZ = {h: (f'lop-{i}', f'Quiz&nbsp;phần&nbsp;{i}') for i, h in enumerate(('08:20', '09:15', '11:15', '13:15', '14:15', '15:00', '15:30'), 1)}
+QUIZ['16:00'] = ('lop-cuoi', 'Bài cuối lớp (20 câu)')
+
+
+def o_quiz(gio):
+    x = QUIZ.get(gio[:5])
+    return f'[:material-checkbox-marked-circle-outline: {x[1]}](quiz.md#{x[0]})' if x else ''
 
 
 def o_slide(gio):
@@ -64,10 +74,10 @@ def page():
          '**Địa điểm:** Tổng công ty Bưu điện Việt Nam', '',
          f'[:material-file-pdf-box: Mở toàn bộ slide (PDF, 72 trang)]({PDF}){{ .md-button .md-button--primary target="_blank" }}', '',
          '## Chương trình trong ngày', '',
-         'Bấm vào từng mục ở cột **Slide** để mở riêng slide của phần đó.', '',
-         '| Thời gian | Nội dung | Đơn vị thực hiện | Slide | Xem trước, ôn lại |', '|---|---|---|---|---|']
+         'Bấm vào từng mục ở cột **Slide** để mở riêng slide của phần đó. Học xong phần nào, làm quiz của phần đó ở cột **Quiz**.', '',
+         '| Thời gian | Nội dung | Đơn vị thực hiện | Slide | Quiz | Xem trước, ôn lại |', '|---|---|---|---|---|---|']
     for gio, nd, dv, links in AGENDA:
-        p.append(f'| {gio.replace("–", "&#8288;–&#8288;")} | {nd} | {dv} | {o_slide(gio)} | ' + '<br>'.join(f'[{t}]({u})' for t, u in links) + ' |')
+        p.append(f'| {gio.replace("–", "&#8288;–&#8288;")} | {nd} | {dv} | {o_slide(gio)} | {o_quiz(gio)} | ' + '<br>'.join(f'[{t}]({u})' for t, u in links) + ' |')
     p += ['', '!!! note "Kế hoạch thí điểm, báo lỗi và chuyển sang PRS"', '',
           f'    Xem [Mở đầu]({PDIR}phan-0-mo-dau.pdf){{ target="_blank" }} (nguyên tắc thí điểm) và '
           f'[Phần 7]({PDIR}phan-7-bao-loi-chuyen-prs.pdf){{ target="_blank" }} (xử lý sự cố, báo lỗi, ba cấp hỗ trợ, chuyển sang PRS).', '']

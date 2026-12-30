@@ -165,6 +165,8 @@ def build(ctx, api):
         bank = json.loads(t[t.index('['):t.rindex(']') + 1])
     lanes_all = [[lane_of(p['code'], s) for s in p['buoc']] for p in procs]
     quiz = make_quiz(procs, lanes_all, fix, bank)
+    import quiz_lop
+    quiz_lop.sua_ngan_hang(quiz)
     import slide_design
     # đánh dấu nội dung bán chịu / công nợ nhân viên: không lấy vào slide và bài kiểm tra cuối
     for p, qz in zip(procs, quiz):
@@ -175,6 +177,7 @@ def build(ctx, api):
                 q['x'] = 1
     meta = {'auds': [{'code': c, 'slug': sl, 'ten': nm} for c, sl, nm, _ in AUDS], 'procs': quiz}
     write('javascripts/quiz-e2e-data.js', 'window.QUIZ_E2E=' + json.dumps(meta, ensure_ascii=False, separators=(',', ':')) + ';')
+    write('javascripts/quiz-lop-data.js', quiz_lop._js('QUIZ_LOP', quiz_lop.du_lieu_lop()))
     nq = sum(len(p['qs']) for p in quiz)
 
     # ---------------- slide theo đối tượng (bố cục trực quan: _tools/slide_design.py)
@@ -210,10 +213,12 @@ def build(ctx, api):
 
     # ---------------- trang quiz
     qz = ['---', 'title: Quiz theo quy trình', 'hide:', '  - toc', '---', '', '# Quiz theo quy trình và theo đối tượng', '',
+          '**Lớp ngày 08/01/2027:** chọn quiz của từng phần học (8–10 câu) hoặc bài cuối lớp (20 câu).', '',
           f'Ngân hàng **{nq} câu hỏi** gắn với 12 quy trình nghiệp vụ. Chọn **bài kiểm tra cuối** của đối tượng mình (20 câu) '
           'hoặc quiz của **một quy trình** (10 câu). Đạt khi đúng từ **80%**. Làm xong có thể **tải kết quả** để gửi giảng viên.', '',
           '<div id="qe-app"><p><em>Đang tải quiz…</em></p></div>', '',
           '<script src="../../javascripts/quiz-e2e-data.js"></script>',
+          '<script src="../../javascripts/quiz-lop-data.js"></script>',
           '<script src="../../javascripts/quiz-e2e.js"></script>']
     write('dao-tao/quiz.md', '\n'.join(qz))
     return {'quiz': quiz, 'nq': nq, 'stats': stats}

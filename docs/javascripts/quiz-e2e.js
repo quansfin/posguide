@@ -1,15 +1,21 @@
 /* Quiz theo quy trình / theo đối tượng. Dữ liệu: window.QUIZ_E2E (quiz-e2e-data.js, sinh tự động).
-   Địa chỉ: #qt-06 = quiz quy trình 6 (10 câu); #dt-diem-ban | #dt-tinh | #dt-tct = bài cuối theo đối tượng (20 câu). */
+   Địa chỉ: #qt-06 = quiz quy trình 6 (10 câu); #dt-diem-ban | #dt-tinh | #dt-tct = bài cuối theo đối tượng (20 câu);
+   #lop-1 … #lop-7 = quiz từng phần lớp 08/01/2027, #lop-cuoi = bài cuối lớp (quiz-lop-data.js). */
 (function () {
-  var D = window.QUIZ_E2E, app = document.getElementById('qe-app');
+  var D = window.QUIZ_E2E, L = window.QUIZ_LOP, app = document.getElementById('qe-app');
   if (!D || !app) return;
   var PASS = 0.8, KEY = 'pos-quiz-history';
+  // Địa chỉ web app Apps Script nhận điểm (kết thúc bằng /exec). Để trống = không gửi, quiz chạy như trước.
+  var GUI_URL = '', CHO = 'pos-quiz-cho-gui', dangGui = false;
   function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : s; return d.innerHTML; }
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 
-  var opts = '<optgroup label="Bài kiểm tra cuối theo đối tượng (20 câu)">' + D.auds.map(function (a) {
+  var opts = (L ? '<optgroup label="' + esc(L.ten) + '">' + L.phan.map(function (p) {
+    return '<option value="lop-' + p.i + '">Phần ' + p.i + '. ' + esc(p.ten) + '</option>'; }).join('') +
+    '<option value="lop-cuoi">Bài cuối lớp – 20 câu, đủ 7 phần</option></optgroup>' : '') +
+    '<optgroup label="Bài kiểm tra cuối theo đối tượng (20 câu)">' + D.auds.map(function (a) {
     return '<option value="dt-' + a.slug + '">Bài cuối – ' + esc(a.ten) + '</option>'; }).join('') + '</optgroup>' +
     '<optgroup label="Quiz theo quy trình (10 câu)">' + D.procs.map(function (p) {
       var n = ('0' + p.i).slice(-2);
@@ -18,15 +24,34 @@
   app.innerHTML =
     '<div class="qz-bar qe-who"><label>Họ tên <input id="qe-name" value="' + esc(me.name || '') + '"></label>' +
     '<label>Đơn vị <input id="qe-unit" value="' + esc(me.unit || '') + '"></label></div>' +
+    (GUI_URL ? '<p><small>Khi bấm Chấm điểm, họ tên, đơn vị, tên bài, điểm và thời gian được gửi cho ban tổ chức lớp học.</small></p>' : '') +
     '<div class="qz-bar"><label>Bài: <select id="qe-sel">' + opts + '</select></label>' +
     '<button class="md-button" id="qe-new">Làm bài mới</button></div>' +
     '<div id="qe-list"></div>' +
     '<p><button class="md-button md-button--primary" id="qe-check">Chấm điểm</button> ' +
     '<button class="md-button" id="qe-dl" style="display:none">Tải kết quả (CSV)</button></p>' +
-    '<div id="qe-score"></div><div id="qe-hist"></div>';
+    '<div id="qe-score"></div><div id="qe-gui" role="status"></div><div id="qe-hist"></div>';
   var sel = document.getElementById('qe-sel'), cur = [], checked = false;
 
+  // lấy lần lượt mỗi nhóm một câu cho đủ n, không lấy câu trùng nội dung
+  function chia(qs, n) {
+    var out = [], co = {}, round = 0;
+    while (out.length < n && qs.some(function (l) { return l.length > round; })) {
+      shuffle(qs).forEach(function (l) {
+        var q = l[round];
+        if (q && out.length < n && !co[q.q]) { co[q.q] = 1; out.push(q); }
+      });
+      round++;
+    }
+    return out;
+  }
+
   function pool(v) {
+    if (v === 'lop-cuoi') return { title: 'Bài cuối lớp 08/01/2027', n: 20, qs: chia(L.phan.map(function (p) { return shuffle(p.qs.slice()); }), 20) };
+    if (v.indexOf('lop-') === 0) {
+      var ph = L.phan[parseInt(v.slice(4), 10) - 1];
+      return { title: 'Lớp 08/01/2027 – Phần ' + ph.i + '. ' + ph.ten, n: ph.qs.length, qs: ph.qs };
+    }
     if (v.indexOf('qt-') === 0) {
       var p = D.procs[parseInt(v.slice(3), 10) - 1];
       var qq = p.x ? p.qs.slice() : p.qs.filter(function (q) { return !q.x; });
@@ -40,12 +65,7 @@
       var mine = p.qs.filter(function (q) { return !q.x && q.aud.indexOf(a.code) >= 0; });
       if (mine.length) qs.push(shuffle(mine).slice(0, 4));
     });
-    var out = [], round = 0;
-    while (out.length < 20 && qs.some(function (l) { return l.length > round; })) {
-      shuffle(qs).forEach(function (l) { if (l[round] && out.length < 20) out.push(l[round]); });
-      round++;
-    }
-    return { title: 'Bài kiểm tra cuối – ' + a.ten, n: 20, qs: out };
+    return { title: 'Bài kiểm tra cuối – ' + a.ten, n: 20, qs: chia(qs, 20) };
   }
 
   function render() {
@@ -57,6 +77,7 @@
     });
     cur.title = P.title; checked = false;
     document.getElementById('qe-score').innerHTML = '';
+    if (!dangGui) bao('');
     document.getElementById('qe-dl').style.display = 'none';
     document.getElementById('qe-list').innerHTML = '<h3>' + esc(P.title) + '</h3>' + cur.map(function (q, i) {
       return '<div class="qz" data-a="' + q.a + '"><p class="qz-q">Câu ' + (i + 1) + '. ' + esc(q.q) + '</p>' +
@@ -65,7 +86,36 @@
     }).join('');
   }
 
+  function bao(s, thuLai) {
+    var b = document.getElementById('qe-gui');
+    b.innerHTML = s ? '<p>' + esc(s) + (thuLai ? ' <button class="md-button" id="qe-thu">Gửi lại</button>' : '') + '</p>' : '';
+    if (thuLai) document.getElementById('qe-thu').onclick = guiHet;
+  }
+  // Gửi lần lượt các lượt làm còn chờ trên máy này; lỗi mạng thì giữ lại để gửi sau.
+  function guiHet() {
+    var ds = load(CHO, []);
+    if (!GUI_URL || dangGui || !ds.length) return;
+    dangGui = true; bao('Đang gửi kết quả…');
+    var x = ds[0], ctl = new AbortController(), hen = setTimeout(function () { ctl.abort(); }, 30000);
+    // text/plain để trình duyệt không gửi yêu cầu thăm dò mà Apps Script không trả lời được
+    fetch(GUI_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(x), signal: ctl.signal })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok && r.loi === 'he_thong') throw new Error(r.loi);
+        save(CHO, load(CHO, []).filter(function (y) { return y.ma !== x.ma; }));
+        dangGui = false;
+        if (load(CHO, []).length) guiHet();
+        else bao(r.ok ? 'Đã gửi kết quả cho ban tổ chức.' : 'Kết quả không được nhận. Hãy bấm Tải kết quả và gửi tệp cho giảng viên.');
+      })
+      .catch(function () { dangGui = false; bao('Chưa gửi được kết quả. Kết quả vẫn được giữ trên máy này.', true); })
+      .then(function () { clearTimeout(hen); });
+  }
+
   function check() {
+    if (GUI_URL && !checked) {
+      var thieu = ['qe-name', 'qe-unit'].filter(function (i) { return !document.getElementById(i).value.trim(); })[0];
+      if (thieu) { alert('Vui lòng nhập họ tên và đơn vị trước khi chấm điểm.'); document.getElementById(thieu).focus(); return; }
+    }
     var boxes = document.querySelectorAll('#qe-list .qz'), ok = 0, blank = 0;
     boxes.forEach(function (b, i) {
       var c = b.querySelector('input:checked');
@@ -90,6 +140,12 @@
       var h = load(KEY, []);
       h.unshift({ t: new Date().toLocaleString('vi-VN'), bai: cur.title, diem: ok + '/' + boxes.length, pct: pct, dat: pass });
       save(KEY, h.slice(0, 30));
+      if (GUI_URL) {
+        var cho = load(CHO, []);
+        cho.push({ ma: Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 12), ten: who.name, don_vi: who.unit, bai: cur.title, dung: ok, tong: boxes.length });
+        save(CHO, cho.slice(-30));
+        guiHet();
+      }
     }
     checked = true; hist();
     document.getElementById('qe-score').scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -123,10 +179,11 @@
     var h = location.hash.slice(1);
     if (h && sel.querySelector('option[value="' + h + '"]')) sel.value = h;
   }
+  sel.value = 'dt-diem-ban';
   sel.onchange = render;
   document.getElementById('qe-new').onclick = render;
   document.getElementById('qe-check').onclick = check;
   document.getElementById('qe-dl').onclick = csv;
   window.addEventListener('hashchange', function () { fromHash(); render(); });
-  fromHash(); render(); hist();
+  fromHash(); render(); hist(); guiHet();
 })();
